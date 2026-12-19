@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { useEffect, useRef, useState } from 'react'
 import { pageShellClass } from '../../utils/layout'
 import { HOME_NAV_SECTIONS, PORTFOLIO } from '../../config/appConfig'
 import { scrollToSection } from '../../utils/scroll'
@@ -26,14 +26,64 @@ function MoonIcon() {
   )
 }
 
+function MenuIcon({ open }) {
+  return (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+      {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
+    </svg>
+  )
+}
+
+const focusRing = 'focus-visible:outline-2 focus-visible:outline-offset-2'
+
 export default function HomeNavbar() {
   const { theme, isDark, toggleMode } = usePortfolioTheme()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const headerRef = useRef(null)
+  const menuButtonRef = useRef(null)
+
+  useEffect(() => {
+    if (!menuOpen) return
+    const onKey = (e) => {
+      if (e.key === 'Escape') {
+        setMenuOpen(false)
+        menuButtonRef.current?.focus()
+      }
+    }
+    const onPointer = (e) => {
+      if (!headerRef.current?.contains(e.target)) setMenuOpen(false)
+    }
+    const onResize = () => window.matchMedia('(min-width: 768px)').matches && setMenuOpen(false)
+    document.addEventListener('keydown', onKey)
+    document.addEventListener('pointerdown', onPointer)
+    window.addEventListener('resize', onResize)
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      document.removeEventListener('pointerdown', onPointer)
+      window.removeEventListener('resize', onResize)
+    }
+  }, [menuOpen])
+
+  const goTo = (id) => {
+    setMenuOpen(false)
+    scrollToSection(id)
+  }
+
+  const linkProps = (id) => ({
+    type: 'button',
+    onClick: () => goTo(id),
+    style: { color: theme.textMuted, outlineColor: theme.accent },
+    onMouseEnter: (e) => {
+      e.currentTarget.style.color = theme.text
+    },
+    onMouseLeave: (e) => {
+      e.currentTarget.style.color = theme.textMuted
+    },
+  })
 
   return (
-    <motion.nav
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 0.5 }}
+    <header
+      ref={headerRef}
       className="sticky top-0 z-50 w-full border-b shadow-sm transition-colors duration-300"
       style={{
         backgroundColor: theme.navBg,
@@ -52,7 +102,8 @@ export default function HomeNavbar() {
             e.preventDefault()
             scrollToTop()
           }}
-          className="flex min-w-0 items-center gap-2.5 transition-opacity hover:opacity-80 sm:gap-3"
+          className={`flex min-w-0 items-center gap-2.5 rounded-xl transition-opacity hover:opacity-80 sm:gap-3 ${focusRing}`}
+          style={{ outlineColor: theme.accent }}
         >
           <div
             className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-white sm:h-11 sm:w-11 ${metaTextClass} font-bold`}
@@ -61,7 +112,7 @@ export default function HomeNavbar() {
             {PORTFOLIO.shortName}
           </div>
           <div className="min-w-0 space-y-0.5 text-left">
-            <span className="block truncate text-base font-semibold leading-tight" style={{ color: theme.text }}>
+            <span className="block text-base font-semibold leading-tight" style={{ color: theme.text }}>
               {PORTFOLIO.name}
             </span>
             <span
@@ -78,36 +129,53 @@ export default function HomeNavbar() {
             type="button"
             onClick={toggleMode}
             aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-            className="glass-button glass-button-hover flex h-10 w-10 shrink-0 items-center justify-center rounded-full"
-            style={{ color: theme.text }}
+            className={`glass-button glass-button-hover flex h-10 w-10 shrink-0 items-center justify-center rounded-full ${focusRing}`}
+            style={{ color: theme.text, outlineColor: theme.accent }}
           >
             {isDark ? <SunIcon /> : <MoonIcon />}
           </button>
 
-          <nav
-            className="flex max-w-[48vw] items-center justify-end gap-4 overflow-x-auto scrollbar-hide sm:max-w-none sm:gap-6 lg:gap-7"
-            aria-label="Page sections"
+          <button
+            ref={menuButtonRef}
+            type="button"
+            onClick={() => setMenuOpen((open) => !open)}
+            aria-expanded={menuOpen}
+            aria-controls="home-mobile-nav"
+            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+            className={`glass-button glass-button-hover flex h-10 w-10 shrink-0 items-center justify-center rounded-full md:hidden ${focusRing}`}
+            style={{ color: theme.text, outlineColor: theme.accent }}
           >
+            <MenuIcon open={menuOpen} />
+          </button>
+
+          <nav className="hidden items-center gap-6 md:flex lg:gap-7" aria-label="Page sections">
             {HOME_NAV_SECTIONS.map(({ id, label }) => (
-              <button
-                key={id}
-                type="button"
-                onClick={() => scrollToSection(id)}
-                className={`shrink-0 uppercase transition-colors ${navLinkClass}`}
-                style={{ color: theme.textMuted }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.color = theme.text
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.color = theme.textMuted
-                }}
-              >
+              <button key={id} {...linkProps(id)} className={`shrink-0 rounded uppercase transition-colors ${navLinkClass} ${focusRing}`}>
                 {label}
               </button>
             ))}
           </nav>
         </div>
       </div>
-    </motion.nav>
+
+      {menuOpen && (
+        <nav
+          id="home-mobile-nav"
+          aria-label="Page sections"
+          className="border-t md:hidden"
+          style={{ borderColor: theme.navBorder }}
+        >
+          <ul className={`${pageShellClass} flex flex-col py-2`}>
+            {HOME_NAV_SECTIONS.map(({ id, label }) => (
+              <li key={id}>
+                <button {...linkProps(id)} className={`w-full rounded-lg py-3 text-left uppercase transition-colors ${navLinkClass} ${focusRing}`}>
+                  {label}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+    </header>
   )
 }
