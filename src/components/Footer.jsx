@@ -133,7 +133,7 @@ export default function Footer({ currentApp }) {
           </FooterColumn>
 
           <FooterColumn title="Support">
-            <FooterLink href="/">All Apps</FooterLink>
+            <FooterLink href="/en/projects/">All Apps</FooterLink>
             <FooterLink href={privacyUrl}>Privacy Policy</FooterLink>
             <FooterLink href={termsUrl}>Terms of Use</FooterLink>
           </FooterColumn>

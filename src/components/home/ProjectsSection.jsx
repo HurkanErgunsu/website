@@ -10,8 +10,10 @@ import {
   sectionTitleClass,
 } from '../../utils/typography'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
+import { LANG } from '../../routes'
 
-export default function ProjectsSection({ onSelectApp }) {
+export default function ProjectsSection({ asPage = false }) {
+  const Heading = asPage ? 'h1' : 'h2'
   const apps = Object.entries(APPS_DATA)
   const { theme } = usePortfolioTheme()
 
@@ -25,9 +27,9 @@ export default function ProjectsSection({ onSelectApp }) {
         className={pageShellClass}
       >
         <motion.div variants={fadeInUp} className="mb-5 max-w-2xl text-left sm:mb-6">
-          <h2 className={sectionTitleClass} style={{ color: theme.text }}>
+          <Heading className={sectionTitleClass} style={{ color: theme.text }}>
             Projects
-          </h2>
+          </Heading>
           <p className={`mt-2.5 ${contentDescriptionClass}`} style={{ color: theme.textMuted }}>
             Indie mobile apps I designed, built, and shipped.
           </p>
@@ -36,16 +38,15 @@ export default function ProjectsSection({ onSelectApp }) {
         <div className="grid items-start gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {apps.map(([key, app]) => {
             const comingSoon = app.status === 'coming-soon'
-            const Card = comingSoon ? motion.article : motion.button
+            const Card = comingSoon ? motion.article : motion.a
             return (
               <Card
                 key={key}
                 {...(comingSoon
                   ? {}
                   : {
-                      type: 'button',
+                      href: `/${LANG}/projects/${key}/`,
                       whileHover: { y: -5, scale: 1.015 },
-                      onClick: () => onSelectApp(key),
                     })}
                 variants={fadeInUp}
                 transition={{ type: 'spring', stiffness: 380, damping: 24 }}

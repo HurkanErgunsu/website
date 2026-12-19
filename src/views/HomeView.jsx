@@ -6,8 +6,34 @@ import ExperienceSection from '../components/home/ExperienceSection'
 import SkillsSection from '../components/home/SkillsSection'
 import EducationSection from '../components/home/EducationSection'
 import ProjectsSection from '../components/home/ProjectsSection'
+import { LANG } from '../routes'
+import { pageShellClass, sectionClass } from '../utils/layout'
+import { buttonTextClass, contentDescriptionClass, sectionTitleClass } from '../utils/typography'
 
-function HomeContent({ onSelectApp }) {
+function NotFound({ theme }) {
+  return (
+    <section className={`${sectionClass} min-h-[50svh]`}>
+      <div className={pageShellClass}>
+        <h1 className={sectionTitleClass} style={{ color: theme.text }}>
+          Page not found
+        </h1>
+        <p className={`mt-3 ${contentDescriptionClass}`} style={{ color: theme.textMuted }}>
+          This page doesn&apos;t exist or has moved.
+        </p>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <a href={`/${LANG}/`} className={`glass-button glass-button-hover rounded-xl px-5 py-2.5 ${buttonTextClass}`}>
+            Home
+          </a>
+          <a href={`/${LANG}/projects/`} className={`glass-button glass-button-hover rounded-xl px-5 py-2.5 ${buttonTextClass}`}>
+            Projects
+          </a>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+function HomeContent({ view }) {
   const { mode, theme } = usePortfolioTheme()
 
   const cssVars =
@@ -41,14 +67,18 @@ function HomeContent({ onSelectApp }) {
         color: theme.text,
       }}
     >
-      <HomeNavbar />
+      <HomeNavbar onHome={view === 'home'} />
 
       <main>
-        <PortfolioHero />
-        <ExperienceSection />
-        <SkillsSection />
-        <EducationSection />
-        <ProjectsSection onSelectApp={onSelectApp} />
+        {view === 'home' && (
+          <>
+            <PortfolioHero />
+            <ExperienceSection />
+            <SkillsSection />
+            <EducationSection />
+          </>
+        )}
+        {view === 'notfound' ? <NotFound theme={theme} /> : <ProjectsSection asPage={view === 'projects'} />}
       </main>
 
       <HomeFooter />
@@ -56,10 +86,10 @@ function HomeContent({ onSelectApp }) {
   )
 }
 
-export default function HomeView({ onSelectApp }) {
+export default function HomeView({ view }) {
   return (
     <PortfolioThemeProvider>
-      <HomeContent onSelectApp={onSelectApp} />
+      <HomeContent view={view} />
     </PortfolioThemeProvider>
   )
 }

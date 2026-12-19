@@ -84,3 +84,14 @@ button:disabled,
     48px 48px,
     48px 48px;
 }
+
+/* Anchor jumps land below the sticky header; no smooth scroll for reduced motion. */
+section[id], footer[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

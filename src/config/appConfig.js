@@ -215,8 +215,8 @@ export const APPS_DATA = {
     links: {
       appStore: 'https://apps.apple.com/de/app/bubble-level-angle-finder/id6762563537',
       playStore: 'https://play.google.com/store/apps/details?id=com.ergunsu.bubblelevel',
-      privacyPolicy: '/apps/bubble-level/privacy/index.html',
-      termsOfService: '/apps/bubble-level/terms/index.html',
+      privacyPolicy: '/en/projects/bubble-level/privacy/',
+      termsOfService: '/en/projects/bubble-level/terms/',
       tiktok: null,
       instagram: null,
       facebook: null,
@@ -321,8 +321,8 @@ export const APPS_DATA = {
     links: {
       appStore: 'https://apps.apple.com/de/app/pdf-converter-docs-images/id6761284464',
       playStore: 'https://play.google.com/store/apps/details?id=com.ergunsu.pdfconverter',
-      privacyPolicy: '/apps/pdf-converter/privacy/index.html',
-      termsOfService: '/apps/pdf-converter/terms/index.html',
+      privacyPolicy: '/en/projects/pdf-converter/privacy/',
+      termsOfService: '/en/projects/pdf-converter/terms/',
       tiktok: null,
       instagram: null,
       facebook: null,
@@ -440,8 +440,8 @@ export const APPS_DATA = {
     links: {
       appStore: 'https://apps.apple.com/app/planly-planner-shared-lists/id6761867070',
       playStore: 'https://play.google.com/store/apps/details?id=com.ergunsu.planner',
-      privacyPolicy: '/apps/planner/privacy/index.html',
-      termsOfService: '/apps/planner/terms/index.html',
+      privacyPolicy: '/en/projects/planner/privacy/',
+      termsOfService: '/en/projects/planner/terms/',
       tiktok: null,
       instagram: null,
       facebook: null,
@@ -519,8 +519,8 @@ export const APPS_DATA = {
     },
   },
 
-  'water-tracker': {
-    id: 'water-tracker',
+  'water-sync': {
+    id: 'water-sync',
     // 'coming-soon' hides the landing page and disables its card; set 'released' once store links exist
     status: 'coming-soon',
     name: 'WaterSync: Water Tracker',
@@ -563,8 +563,8 @@ export const APPS_DATA = {
       // TODO: replace with live store URLs when available
       appStore: '',
       playStore: '',
-      privacyPolicy: '/apps/water-tracker/privacy/index.html',
-      termsOfService: '/apps/water-tracker/terms/index.html',
+      privacyPolicy: '/en/projects/water-sync/privacy/',
+      termsOfService: '/en/projects/water-sync/terms/',
       tiktok: null,
       instagram: null,
       facebook: null,

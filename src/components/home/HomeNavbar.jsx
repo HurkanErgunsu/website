@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { pageShellClass } from '../../utils/layout'
 import { HOME_NAV_SECTIONS, PORTFOLIO } from '../../config/appConfig'
-import { scrollToSection } from '../../utils/scroll'
+import { LANG } from '../../routes'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 import { metaTextClass, navLinkClass } from '../../utils/typography'
 
@@ -36,7 +36,7 @@ function MenuIcon({ open }) {
 
 const focusRing = 'focus-visible:outline-2 focus-visible:outline-offset-2'
 
-export default function HomeNavbar() {
+export default function HomeNavbar({ onHome = true }) {
   const { theme, isDark, toggleMode } = usePortfolioTheme()
   const [menuOpen, setMenuOpen] = useState(false)
   const headerRef = useRef(null)
@@ -64,14 +64,9 @@ export default function HomeNavbar() {
     }
   }, [menuOpen])
 
-  const goTo = (id) => {
-    setMenuOpen(false)
-    scrollToSection(id)
-  }
-
   const linkProps = (id) => ({
-    type: 'button',
-    onClick: () => goTo(id),
+    href: onHome ? `#${id}` : `/${LANG}/#${id}`,
+    onClick: () => setMenuOpen(false),
     style: { color: theme.textMuted, outlineColor: theme.accent },
     onMouseEnter: (e) => {
       e.currentTarget.style.color = theme.text
@@ -97,8 +92,9 @@ export default function HomeNavbar() {
     >
       <div className={`${pageShellClass} flex h-[4.5rem] items-center justify-between gap-4 sm:h-20`}>
         <a
-          href="/"
+          href={`/${LANG}/`}
           onClick={(e) => {
+            if (!onHome) return
             e.preventDefault()
             scrollToTop()
           }}
@@ -150,9 +146,9 @@ export default function HomeNavbar() {
 
           <nav className="hidden items-center gap-6 md:flex lg:gap-7" aria-label="Page sections">
             {HOME_NAV_SECTIONS.map(({ id, label }) => (
-              <button key={id} {...linkProps(id)} className={`shrink-0 rounded uppercase transition-colors ${navLinkClass} ${focusRing}`}>
+              <a key={id} {...linkProps(id)} className={`shrink-0 rounded uppercase transition-colors ${navLinkClass} ${focusRing}`}>
                 {label}
-              </button>
+              </a>
             ))}
           </nav>
         </div>
@@ -168,9 +164,9 @@ export default function HomeNavbar() {
           <ul className={`${pageShellClass} flex flex-col py-2`}>
             {HOME_NAV_SECTIONS.map(({ id, label }) => (
               <li key={id}>
-                <button {...linkProps(id)} className={`w-full rounded-lg py-3 text-left uppercase transition-colors ${navLinkClass} ${focusRing}`}>
+                <a {...linkProps(id)} className={`block w-full rounded-lg py-3 text-left uppercase transition-colors ${navLinkClass} ${focusRing}`}>
                   {label}
-                </button>
+                </a>
               </li>
             ))}
           </ul>
