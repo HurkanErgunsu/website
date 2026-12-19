@@ -1,0 +1,575 @@
+{
+  "ui": {
+    "langName": "Türkçe",
+    "languageLabel": "Dil",
+    "header": {
+      "role": "Yazılım Mühendisi",
+      "openMenu": "Menüyü aç",
+      "closeMenu": "Menüyü kapat",
+      "toLight": "Açık temaya geç",
+      "toDark": "Koyu temaya geç",
+      "sectionsLabel": "Sayfa bölümleri"
+    },
+    "hero": {
+      "tags": "Tutkulu · Sonuç odaklı · Yenilikçi",
+      "downloadCv": "CV'yi indir",
+      "viewProjects": "Projeleri gör"
+    },
+    "sections": {
+      "experience": "Deneyim",
+      "skills": "Yetenekler",
+      "education": "Eğitim",
+      "academic": "Akademik",
+      "languageCourses": "Dil kursları",
+      "projects": "Projeler",
+      "projectsIntro": "Tasarlayıp geliştirdiğim ve yayınladığım bağımsız mobil uygulamalar.",
+      "comingSoon": "Çok yakında",
+      "viewDetails": "Detayları gör",
+      "detailsSoon": "Detaylar yakında"
+    },
+    "contact": {
+      "title": "İletişim",
+      "intro": "Konum: {location}. Yeni fırsatlara ve iş birliklerine açığım.",
+      "emailLabel": "E-posta:",
+      "projectsButton": "Projeler",
+      "rights": "Tüm hakları saklıdır."
+    },
+    "form": {
+      "firstName": "Ad",
+      "lastName": "Soyad",
+      "email": "E-posta",
+      "subject": "Konu",
+      "message": "Mesaj",
+      "firstNamePlaceholder": "Ayşe",
+      "lastNamePlaceholder": "Yılmaz",
+      "emailPlaceholder": "ayse@example.com",
+      "subjectPlaceholder": "Nasıl yardımcı olabilirim?",
+      "messagePlaceholder": "Aklından geçenleri yaz...",
+      "send": "Mesaj Gönder",
+      "sending": "Gönderiliyor...",
+      "success": "Teşekkürler! En kısa sürede sana dönüş yapacağım.",
+      "error": "Mesajın gönderilemedi. Lütfen tekrar dene ya da şu adrese e-posta gönder: {email}",
+      "noForm": "Bana e-posta gönder: {email}"
+    },
+    "app": {
+      "getInTouch": "Bize ulaş",
+      "getInTouchIntro": "Soruların, geri bildirimlerin veya iş birliği fikirlerin mi var? Senden haber almak isteriz.",
+      "whyTitle": "Neden {name}?",
+      "whyIntro": "Öne çıkanlar bir bakışta — gereksiz laf yok, sadece bu uygulamayı indirmeye değer kılan şeyler.",
+      "faqTitle": "Sıkça Sorulan Sorular",
+      "faqIntro": "{name} hakkında en çok sorulan sorulara kısa yanıtlar.",
+      "visualsTitle": "Uygulamayı iş başında gör",
+      "download": "İndir",
+      "navLabel": "Sayfa bölümleri",
+      "nav": {
+        "visuals": "Ekranlar",
+        "features": "Özellikler",
+        "faq": "SSS",
+        "contact": "İletişim"
+      },
+      "footerProduct": "Ürün",
+      "footerSupport": "Destek",
+      "allApps": "Tüm Uygulamalar",
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Koşulları"
+    },
+    "badges": {
+      "appStore": "App Store'dan indir",
+      "googlePlay": "Google Play'den edinin",
+      "googlePlaySoon": "Google Play — Çok Yakında",
+      "comingSoon": "Çok Yakında"
+    },
+    "pages": {
+      "projectsTitle": "Projeler",
+      "notFoundTitle": "Sayfa bulunamadı",
+      "notFoundText": "Bu sayfa mevcut değil veya taşınmış.",
+      "home": "Ana Sayfa"
+    },
+    "legal": {
+      "privacyTitle": "Gizlilik Politikası",
+      "termsTitle": "Kullanım Koşulları",
+      "back": "Geri",
+      "translationNotice": "Bu metin kolaylık sağlamak amacıyla sunulan bir çeviridir; herhangi bir farklılık durumunda İngilizce sürüm esas alınır."
+    }
+  },
+  "portfolio": {
+    "role": "Teknik Bilgisayar Bilimleri Öğrencisi | Web ve Mobil Uygulama Geliştirici",
+    "tagline": "Leibniz University Hannover'da Teknik Bilgisayar Bilimleri öğrencisiyim; yazılım geliştiriyor ve kendi uygulamalarımı yayınlıyorum. Temiz mimariyle mobil ve platformlar arası geliştirmeye odaklanıyorum. Kullanıcı odaklı, yüksek performanslı ve ölçeklenebilir ürünler beni motive ediyor.",
+    "location": "Hannover, Almanya",
+    "logoAlt": "Turan Hürkan Ergünsu",
+    "portraitAlt": "Turan Hürkan Ergünsu'nun portresi",
+    "experience": [
+      {
+        "id": "dunkin",
+        "role": "Ekip Üyesi — Barista / Satış",
+        "company": "Dunkin' Donuts",
+        "period": "01/2025 — Günümüz",
+        "city": "Oberhausen",
+        "country": "Almanya",
+        "employmentType": "Yarı zamanlı",
+        "description": "İçecek hazırlama, müşteri hizmetleri, satış ve mağaza operasyonlarına odaklanan yan iş.",
+        "details": [
+          "Kahve ve diğer içecekleri hazırlama, tezgâhta misafirlere yardımcı olma.",
+          "Satışa destek olma, depo ve stok alanlarını düzenli tutma.",
+          "Güvenilir hizmete odaklanan, tempolu bir ekip ortamında çalışma."
+        ]
+      },
+      {
+        "id": "drdfleet-toloka",
+        "role": "Öğrenci Stajyer — Yazılım Geliştirme",
+        "company": "DRDFleet & Toloka AI",
+        "period": "10/2023 — 07/2024",
+        "city": "İstanbul",
+        "country": "Türkiye",
+        "employmentType": "Yarı zamanlı",
+        "description": "Yazılım geliştirme, veri kalitesi ve raporlama çözümlerine odaklanan Werkstudent (çalışan öğrenci) pozisyonu.",
+        "details": [
+          "Veri kalitesine güçlü bir şekilde odaklanarak kapsamlı veri analizleri üzerinde çalıştı.",
+          "Analiz ve raporlama çözümlerinin tasarımına katkıda bulundu.",
+          "DRD Fleet Leasing — Duyarlı (responsive) sayfalar geliştirip modernize etti, API/veritabanı veri akışlarını yönetti ve projenin canlıya alınmasına yardımcı oldu (HTML, CSS, Bootstrap, JavaScript, jQuery, Vue, PHP, SQL, MySQL).",
+          "Toloka AI — Python ile prompt geliştirmeye ve yapay zekânın kullanıcı girdilerine verdiği yanıtların iyileştirilmesine katkıda bulundu."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "id": "luh-ti",
+        "title": "Teknik Bilgisayar Bilimleri (Lisans, B.Sc.)",
+        "place": "Leibniz University Hannover",
+        "period": "Günümüz",
+        "detail": "Şu anda LUH'de Technische Informatik okuyor. Uygulamalı yazılım geliştirmenin yanı sıra bilgisayar biliminin temellerine odaklanıyor."
+      },
+      {
+        "id": "atasehir",
+        "title": "Anadolu Lisesi Diploması",
+        "place": "Ataşehir Anadolu Lisesi",
+        "period": "08/2017 — 07/2021",
+        "detail": "Anadolu lisesini genel üniversiteye giriş yeterliliğiyle tamamladı. 80,65 / 100 diploma notuyla mezun oldu."
+      }
+    ],
+    "furtherEducation": [
+      {
+        "id": "telc-c1",
+        "title": "telc Deutsch C1 Hochschule",
+        "place": "Resmi dil sertifikası",
+        "period": "01/2026",
+        "detail": "Akademik Almanca için telc Deutsch C1 Hochschule sertifikasını aldı. Sınavı Yeterli (Ausreichend) notuyla geçti."
+      },
+      {
+        "id": "american-culture",
+        "title": "İngilizce kursları (B1 — C1)",
+        "place": "American Culture Language School",
+        "period": "2017 — 2018",
+        "detail": "B1'den C1'e kadar yapılandırılmış İngilizce kurslarını tamamladı. Sonraki akademik ve teknik iletişim için güçlü bir temel oluşturdu."
+      }
+    ],
+    "skills": {
+      "languages": [
+        {
+          "name": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "name": "İngilizce",
+          "level": "B1/B2"
+        },
+        {
+          "name": "Almanca",
+          "level": "C1"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Frontend",
+          "items": [
+            "JavaScript (ES6+)",
+            "React",
+            "React Native",
+            "HTML5",
+            "CSS3"
+          ]
+        },
+        {
+          "title": "Backend & Veritabanı",
+          "items": [
+            "Node.js",
+            "Python",
+            "PHP",
+            "SQL (MySQL, PostgreSQL)"
+          ]
+        },
+        {
+          "title": "Cloud & BaaS",
+          "items": [
+            "AWS (EC2, S3, CDN)",
+            "Supabase",
+            "Firebase"
+          ]
+        },
+        {
+          "title": "Araçlar",
+          "items": [
+            "Docker",
+            "Git",
+            "MS Office"
+          ]
+        }
+      ]
+    }
+  },
+  "nav": {
+    "experience": "Deneyim",
+    "skills": "Yetenekler",
+    "education": "Eğitim",
+    "projects": "Projeler",
+    "contact": "İletişim"
+  },
+  "apps": {
+    "bubble-level": {
+      "name": "Precise Bubble Level",
+      "shortName": "Bubble Level",
+      "slogan": "4 ölçüm modu, gerçek zamanlı hassasiyet ve dokunsal geri bildirim — %100 çevrimdışı.",
+      "hero": {
+        "badge": "Precise Bubble Level artık iOS ve Android'de!",
+        "headline": [
+          [
+            {
+              "text": "Gerçek zamanlı ",
+              "accent": true
+            },
+            {
+              "text": "hassasiyet",
+              "accent": true
+            }
+          ],
+          [
+            {
+              "text": " her yüzeyde.",
+              "accent": false
+            }
+          ]
+        ],
+        "description": "Dört akıllı ölçüm modu, kalibrasyon ve tam düzlüğü yakaladığında dokunsal geri bildirim. İvmeölçer ve jiroskop verileri birleştirilir — hesap yok, internet yok, her yerde sadece doğru sonuçlar."
+      },
+      "trustLine": "★ App Store'da 4,8 puan • Artık Google Play'de • %100 Güvenli ve Çevrimdışı",
+      "visualsDescription": "Gerçek uygulama ekranlarına göz at — hassas ölçüm, kalibrasyon ve tüm modlar, çevrimdışı öncelikli, özenle tasarlanmış bir deneyimde.",
+      "footerDescription": "Gerçek zamanlı hassasiyet ve dokunsal geri bildirim sunan dört akıllı ölçüm modu — tamamen çevrimdışı, hesap gerekmez.",
+      "logoAlt": "Precise Bubble Level uygulama simgesi",
+      "tldrCards": [
+        {
+          "icon": "📐",
+          "title": "4 Ölçüm Modu",
+          "description": "XY kare, yatay tüp, dikey tüp ve hepsi bir arada kokpit — her açı ve yüzey için tasarlandı."
+        },
+        {
+          "icon": "🎯",
+          "title": "Gerçek Zamanlı Hassasiyet",
+          "description": "İvmeölçer + jiroskop füzyonu; kalibrasyon, eksen kilidi ve düzlükte ±0,35° dokunsal geri bildirim."
+        },
+        {
+          "icon": "📴",
+          "title": "%100 Çevrimdışı",
+          "description": "Hesap gerekmez. Tüm sensör işlemleri cihazında gerçekleşir — her yerde, her zaman çalışır."
+        },
+        {
+          "icon": "✨",
+          "title": "Reklamsız Seçenek",
+          "description": "Temel ölçüm özellikleri ücretsiz. Reklamları kaldırmak ve bağımsız geliştirmeyi desteklemek için tek seferlik yükseltme yap."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Su terazisini nasıl kalibre ederim?",
+          "answer": "Telefonunu düz olduğundan emin olduğun bir yüzeye koy, ardından halka tamamlanana kadar Kalibre Et düğmesine basılı tut. Uygulama bu referans değeri sonraki tüm ölçümler için kaydeder."
+        },
+        {
+          "question": "Hangi ölçüm modları var?",
+          "answer": "Precise Bubble Level; XY kare, yatay tüp, dikey tüp ve hepsi bir arada kokpit görünümü sunar. Projene uygun modu araç çubuğundan seçebilirsin."
+        },
+        {
+          "question": "Uygulama internet bağlantısı gerektiriyor mu?",
+          "answer": "Hayır. Ölçüm tamamen çevrimdışı çalışır. İnternet yalnızca isteğe bağlı reklamlar ve uygulama içi satın alımlar için kullanılır."
+        },
+        {
+          "question": "Reklamları nasıl kaldırabilirim?",
+          "answer": "Reklamsız sürümü App Store veya Google Play üzerinden satın almak için Ayarlar'daki yükseltme seçeneğine dokun. Satın alımlarını aynı ekrandan istediğin zaman geri yükleyebilirsin."
+        },
+        {
+          "question": "Destek ekibine nasıl ulaşabilirim?",
+          "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder. Genellikle 48 saat içinde yanıt veriyoruz."
+        }
+      ],
+      "contact": {
+        "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
+      },
+      "screenshotLabels": [
+        "Ana Sayfa",
+        "Ayarlar Sayfası"
+      ]
+    },
+    "pdf-converter": {
+      "name": "File2PDF: PDF Converter",
+      "shortName": "File2PDF",
+      "slogan": "Fotoğrafları ve belgeleri PDF'e dönüştür — kamera, galeri, Word, Excel ve daha fazlası. Tümü cihazında işlenir.",
+      "hero": {
+        "badge": "File2PDF artık App Store'da!",
+        "headline": [
+          [
+            {
+              "text": "Profesyonel ",
+              "accent": true
+            },
+            {
+              "text": "PDF'ler",
+              "accent": true
+            }
+          ],
+          [
+            {
+              "text": " doğrudan fotoğraflarından.",
+              "accent": false
+            }
+          ]
+        ],
+        "description": "Fişleri tara, galeriden görsel seç ya da Word ve Excel dosyalarını içe aktar. Sayfaları birleştir, formatı seç ve dışa aktar — her şey cihazında yerel olarak işlenir. Dosyaların telefonundan asla çıkmaz."
+      },
+      "trustLine": "%100 Cihaz İçi İşleme • Dosyaların telefonundan asla çıkmaz",
+      "visualsDescription": "Gerçek uygulama ekranlarına göz at — belge içe aktarma, sayfa düzenleme ve dışa aktarma, hızlı ve cihaz içi bir iş akışında.",
+      "footerDescription": "Fotoğrafları ve ofis belgelerini telefonunda PDF'e dönüştür — birleştirme, biçimlendirme ve dışa aktarma tamamen cihazında yapılır.",
+      "logoAlt": "File2PDF: PDF Converter uygulama simgesi",
+      "tldrCards": [
+        {
+          "icon": "📷",
+          "title": "Kamera, Galeri ve Belgeler",
+          "description": "Fişleri ve notları tara, kitaplığından fotoğraf seç ya da Word, Excel, PowerPoint, metin ve görsel dosyalarını içe aktar."
+        },
+        {
+          "icon": "📄",
+          "title": "Sayfaları Birleştir ve Sırala",
+          "description": "Birden fazla kaynağı tek bir PDF'te birleştir. Dışa aktarmadan önce sayfaları basılı tutup sürükleyerek yeniden sırala."
+        },
+        {
+          "icon": "⚙️",
+          "title": "PDF'ini Biçimlendir",
+          "description": "Sayfa boyutunu (Orijinal, A4, US Letter), yönlendirmeyi, kenar boşluklarını ve 300 DPI'ya kadar dışa aktarma kalitesini seç."
+        },
+        {
+          "icon": "🔒",
+          "title": "%100 Cihaz İçi",
+          "description": "Tüm dönüştürme işlemleri telefonunda yapılır. Belgelerin hiçbir sunucuya yüklenmez."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Dosyalarım bir sunucuya yükleniyor mu?",
+          "answer": "Hayır. PDF Converter her şeyi cihazında yerel olarak işler. Fotoğrafların ve belgelerin telefonundan asla çıkmaz."
+        },
+        {
+          "question": "Hangi dosya türlerini dönüştürebilirim?",
+          "answer": "Görseller (JPEG, PNG, GIF, WebP, AVIF, HEIC, Live Photos) ile .txt, .html, .csv, .docx, .xlsx ve .pptx dosyaları."
+        },
+        {
+          "question": "Ücretsiz sürüm ile Plus arasındaki fark nedir?",
+          "answer": "Ücretsiz kullanıcılar PDF başına en fazla 3 sayfa ekleyebilir, düşük kalitede (~150 DPI) dışa aktarabilir ve küçük bir filigran görebilir. Plus ile sınırsız sayfa, orta ve yüksek kalite (~300 DPI'ya kadar) ve reklamsız bir deneyimin kilidi açılır."
+        },
+        {
+          "question": "Sayfaları yeniden sıralayabilir veya silebilir miyim?",
+          "answer": "Evet. Düzenleyicide herhangi bir sayfayı basılı tutup sürükleyerek yeniden sıralayabilirsin. Dışa aktarmadan önce bir sayfayı kaldırmak için küçük resmin üzerindeki ×'e dokun."
+        },
+        {
+          "question": "Plus satın alımımı nasıl geri yüklerim?",
+          "answer": "Ayarlar'ı aç ve Satın Alımları Geri Yükle'ye dokun. Aboneliğin App Store veya Google Play üzerinden yönetilir."
+        },
+        {
+          "question": "Destek ekibine nasıl ulaşabilirim?",
+          "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder. Ayarlar'daki Yardım Al seçeneğini de kullanabilirsin."
+        }
+      ],
+      "contact": {
+        "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
+      },
+      "screenshotLabels": [
+        "Belgeler",
+        "Sayfaları Düzenle",
+        "Biçim",
+        "Dışa Aktar",
+        "Paylaş ve Kaydet",
+        "Dışa Aktarma Kalitesi"
+      ]
+    },
+    "planner": {
+      "name": "Planly: Smart Planner",
+      "shortName": "Planly",
+      "slogan": "Gününü tarzla düzenle — günlük görevler, takvim planlama, akıllı hatırlatıcılar ve ana ekran widget'ları tek bir şık planlayıcıda.",
+      "hero": {
+        "badge": "Planly artık App Store'da!",
+        "headline": [
+          [
+            {
+              "text": "Gününü Planly ile",
+              "accent": false
+            }
+          ],
+          [
+            {
+              "text": "profesyonelce",
+              "accent": true
+            },
+            {
+              "text": " düzenle.",
+              "accent": false
+            }
+          ]
+        ],
+        "description": "Günlük görevler, takvim planlama, akıllı hatırlatıcılar ve ana ekran widget'ları tek bir şık planlayıcıda. Verilerin şifrelenir ve cihazında saklanır — isteğe bağlı iCloud yedeklemesi ve bulut senkronizasyonu ile."
+      },
+      "trustLine": "Cihazında şifreli • Sabah özeti ve günlük değerlendirme hatırlatıcıları",
+      "visualsDescription": "Gerçek uygulama ekranlarına göz at — günlük planlama, takvim planlama ve akıllı hatırlatıcılar, özenle tasarlanmış bir planlayıcı deneyiminde.",
+      "footerDescription": "Gününü görevler, takvim planlama, akıllı hatırlatıcılar ve widget'larla düzenle — şifrelenmiş ve cihazında saklanır.",
+      "logoAlt": "Planly: Smart Planner uygulama simgesi",
+      "tldrCards": [
+        {
+          "icon": "☀️",
+          "title": "Bugün Bir Bakışta",
+          "description": "İlerleme halkası, motive edici selamlamalar ve kategori filtreleri — açık, geciken ve tamamlanan görevleri bir bakışta gör."
+        },
+        {
+          "icon": "📅",
+          "title": "Takvim ve Kategoriler",
+          "description": "Tam takvim ile görevlerini günlere yay. Kişisel, Sağlık, Doğum Günü, Odak ve İş etiketleriyle düzenle."
+        },
+        {
+          "icon": "🔔",
+          "title": "Akıllı Hatırlatıcılar",
+          "description": "Zamanlı görev hatırlatmaları, saat 9:00'da sabah özeti, 20:30'da günlük değerlendirme ve özelleştirilebilir 35 bildirim sesi."
+        },
+        {
+          "icon": "📱",
+          "title": "Widget'lar ve Yedekleme",
+          "description": "iOS ve Android'de ana ekran widget'ları, isteğe bağlı iCloud yedeklemesi ve planlayıcını her zaman yanında tutan bulut senkronizasyonu."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Planly nedir?",
+          "answer": "Planly; ilerleme takibi, kategori filtreleri, akıllı hatırlatıcılar, takvim planlama ve ana ekran widget'ları sunan, görevler ve etkinlikler için bir günlük planlayıcıdır."
+        },
+        {
+          "question": "Ücretsiz sürüm ile Plus arasındaki fark nedir?",
+          "answer": "Ücretsiz sürümde günde en fazla 8 görev ekleyebilir ve temel kategorilerle yaklaşık 11 gün sonrasına kadar plan yapabilirsin. Plus ile sınırsız görev, sınırsız ileri tarihli planlama, Takvim sekmesinin tamamı, Odak ve İş kategorileri ile süre ve önem derecesi gibi daha zengin görev ayrıntılarının kilidi açılır."
+        },
+        {
+          "question": "Verilerim nerede saklanıyor?",
+          "answer": "Planlayıcı verilerin şifrelenir ve cihazında saklanır. İsteğe bağlı iCloud Drive yedeklemesi ve bulut senkronizasyonunu Ayarlar'dan açabilirsin."
+        },
+        {
+          "question": "Bildirimler nasıl çalışıyor?",
+          "answer": "Planly zamanlı görevlerden önce sana hatırlatma yapabilir, saat 9:00'da sabah özeti ve 20:30'da günlük değerlendirme gönderebilir. Ayarlar'dan 35 bildirim sesi arasından seçim yapabilirsin."
+        },
+        {
+          "question": "Ana ekran widget'ları var mı?",
+          "answer": "Evet. iOS'ta Bugünkü İlerleme, Sıradaki Görev, Sıradaki Görevler ve Yaklaşan Görevler widget'ları bulunur. Android'de ise bir Etkinlik Merkezi (Event Hub) widget'ı vardır."
+        },
+        {
+          "question": "Plus satın alımımı nasıl geri yüklerim?",
+          "answer": "Ayarlar'ı aç ve Satın Alımı Geri Yükle'ye dokun. Aboneliğin App Store veya Google Play üzerinden yönetilir."
+        },
+        {
+          "question": "Destek ekibine nasıl ulaşabilirim?",
+          "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder. Ayarlar'daki Yardım Al seçeneğini de kullanabilirsin."
+        }
+      ],
+      "contact": {
+        "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
+      },
+      "screenshotLabels": [
+        "Bugünün Planı",
+        "Takvim",
+        "Ayarlar"
+      ]
+    },
+    "water-sync": {
+      "name": "WaterSync: Water Tracker",
+      "shortName": "WaterSync",
+      "slogan": "Sirkadiyen su takibi — sıvı alımını biyolojik saatinle uyumlu hale getir, odağını artır ve uykunu koru.",
+      "hero": {
+        "badge": "WaterSync artık iOS ve Android'de!",
+        "headline": [
+          [
+            {
+              "text": "Günlük su tüketimini",
+              "accent": false
+            }
+          ],
+          [
+            {
+              "text": "sirkadiyen ritminle yönet.",
+              "accent": true
+            }
+          ]
+        ],
+        "description": "Ne zaman su içeceğini tahmin etmeye son. WaterSync sıvı alımını Sabah, Öğleden Sonra ve Akşam biyolojik evreleriyle uyumlu hale getirir — böylece gün boyunca zinde kalırsın, melatonin yükselirken de uykunu korursun."
+      },
+      "trustLine": "Bilimsel temelli zaman aralıkları • Su, çay ve kahve için net denge • iOS ve Android",
+      "visualsDescription": "Gerçek uygulama ekranlarına göz at — günlük ilerleme, sirkadiyen zaman aralıkları, analizler ve ayarlar, sade bir su takibi deneyiminde.",
+      "footerDescription": "Akıllı içme aralıkları, içecek bazında net sıvı dengesi ve uzun vadeli analizlerle sirkadiyen su takibi — iOS ve Android'de.",
+      "logoAlt": "WaterSync: Water Tracker uygulama simgesi",
+      "tldrCards": [
+        {
+          "icon": "🕐",
+          "title": "Akıllı İçme Aralıkları",
+          "description": "Her saati aynı saymak yerine uyku-uyanıklık döngüne uyum sağlayan, sana özel Sabah, Öğleden Sonra ve Akşam aralıkları."
+        },
+        {
+          "icon": "🧬",
+          "title": "Sirkadiyen Optimizasyon",
+          "description": "Sirkadiyen ritmi ve melatonin artışını hesaba katan su tüketimi önerileri — uyku düzenini korumak için akşamları ölçülü yudumlar."
+        },
+        {
+          "icon": "📊",
+          "title": "Detaylı Analizler",
+          "description": "Su, çay ve kahve için günlük, haftalık, aylık ve yıllık raporlar — içecek katsayılarıyla hesaplanan gerçek net sıvı dengesiyle."
+        },
+        {
+          "icon": "⚙️",
+          "title": "Özel Hedefler ve Temalar",
+          "description": "Günlük hedeflerini, bildirimlerini ve Açık/Koyu temayı yaşam tarzına göre ayarla."
+        }
+      ],
+      "faq": [
+        {
+          "question": "WaterSync'i sıradan su takip uygulamalarından farklı kılan ne?",
+          "answer": "Sıradan hatırlatıcılar her saati aynı sayar. WaterSync ise gününü biyolojik evrelere ayırır ve melatonin yükseldikçe önerilerini uyarlar; böylece öğleden sonra yaşanan enerji düşüşlerini ve gece geç saatlerdeki uyku bozulmalarını önlemeye yardımcı olur."
+        },
+        {
+          "question": "WaterSync sadece sade suyu mu sayıyor?",
+          "answer": "Hayır. Çay ve kahve gibi içecekler için hidrasyon katsayılarını hesaba katar; böylece net sıvı dengen yalnızca sudan fazlasını yansıtır."
+        },
+        {
+          "question": "Hedefleri ve bildirimleri özelleştirebilir miyim?",
+          "answer": "Evet. Günlük hedefini ve bildirim tercihlerini belirleyebilir, Ayarlar'dan Açık ve Koyu tema arasında geçiş yapabilirsin."
+        },
+        {
+          "question": "WaterSync tıbbi tavsiye veriyor mu?",
+          "answer": "Hayır. İçerik ve özellikler yalnızca bilgilendirme amaçlıdır; profesyonel tıbbi tavsiye, teşhis veya tedavi yerine geçmez. Sağlıkla ilgili kararlar vermeden önce mutlaka yetkin bir sağlık uzmanına danış."
+        },
+        {
+          "question": "Gizlilik Politikası ve Kullanım Koşullarını nerede bulabilirim?",
+          "answer": "Uygulama Ayarları'ndan Gizlilik veya Kullanım Koşulları'nı aç ya da bu sayfadaki yasal bağlantıları ziyaret et. App Store üzerinden yapılan indirmelerde Apple'ın Standart EULA'sı da geçerlidir."
+        },
+        {
+          "question": "Destek ekibine nasıl ulaşabilirim?",
+          "answer": "Cihaz modelini ve sorunun kısa bir açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder. Ayarlar'daki Yardım Al seçeneğini de kullanabilirsin."
+        }
+      ],
+      "contact": {
+        "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
+      },
+      "screenshotLabels": [
+        "Bugün",
+        "Analizler",
+        "Ayarlar"
+      ]
+    }
+  }
+}

@@ -1,0 +1,575 @@
+{
+  "ui": {
+    "langName": "Deutsch",
+    "languageLabel": "Sprache",
+    "header": {
+      "role": "Softwareentwickler",
+      "openMenu": "Menü öffnen",
+      "closeMenu": "Menü schließen",
+      "toLight": "Zum hellen Modus wechseln",
+      "toDark": "Zum dunklen Modus wechseln",
+      "sectionsLabel": "Seitenbereiche"
+    },
+    "hero": {
+      "tags": "Leidenschaftlich · Ergebnisorientiert · Innovativ",
+      "downloadCv": "Lebenslauf herunterladen",
+      "viewProjects": "Projekte ansehen"
+    },
+    "sections": {
+      "experience": "Berufserfahrung",
+      "skills": "Kenntnisse",
+      "education": "Ausbildung",
+      "academic": "Akademisch",
+      "languageCourses": "Sprachkurse",
+      "projects": "Projekte",
+      "projectsIntro": "Eigene Mobile-Apps – selbst entworfen, entwickelt und veröffentlicht.",
+      "comingSoon": "Demnächst",
+      "viewDetails": "Details ansehen",
+      "detailsSoon": "Details folgen"
+    },
+    "contact": {
+      "title": "Kontakt",
+      "intro": "Ansässig in {location}. Offen für neue Möglichkeiten und Kooperationen.",
+      "emailLabel": "E-Mail:",
+      "projectsButton": "Projekte",
+      "rights": "Alle Rechte vorbehalten."
+    },
+    "form": {
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "email": "E-Mail",
+      "subject": "Betreff",
+      "message": "Nachricht",
+      "firstNamePlaceholder": "Erika",
+      "lastNamePlaceholder": "Mustermann",
+      "emailPlaceholder": "erika@example.com",
+      "subjectPlaceholder": "Wie kann ich dir helfen?",
+      "messagePlaceholder": "Erzähl mir, worum es geht …",
+      "send": "Nachricht senden",
+      "sending": "Wird gesendet …",
+      "success": "Danke! Ich melde mich bald bei dir.",
+      "error": "Deine Nachricht konnte nicht gesendet werden. Bitte versuch es noch einmal oder schreib eine E-Mail an {email}.",
+      "noForm": "Schreib mir an {email}"
+    },
+    "app": {
+      "getInTouch": "Kontakt aufnehmen",
+      "getInTouchIntro": "Fragen, Feedback oder Ideen für eine Zusammenarbeit? Wir freuen uns, von dir zu hören.",
+      "whyTitle": "Warum {name}?",
+      "whyIntro": "Das Wichtigste auf einen Blick – ohne Schnickschnack, nur das, was diese App den Download wert macht.",
+      "faqTitle": "Häufig gestellte Fragen",
+      "faqIntro": "Schnelle Antworten auf die Fragen, die uns zu {name} am häufigsten gestellt werden.",
+      "visualsTitle": "Die App in Aktion",
+      "download": "Herunterladen",
+      "navLabel": "Seitenbereiche",
+      "nav": {
+        "visuals": "Screenshots",
+        "features": "Funktionen",
+        "faq": "FAQ",
+        "contact": "Kontakt"
+      },
+      "footerProduct": "Produkt",
+      "footerSupport": "Support",
+      "allApps": "Alle Apps",
+      "privacy": "Datenschutzerklärung",
+      "terms": "Nutzungsbedingungen"
+    },
+    "badges": {
+      "appStore": "Laden im App Store",
+      "googlePlay": "Jetzt bei Google Play",
+      "googlePlaySoon": "Google Play – demnächst verfügbar",
+      "comingSoon": "Demnächst verfügbar"
+    },
+    "pages": {
+      "projectsTitle": "Projekte",
+      "notFoundTitle": "Seite nicht gefunden",
+      "notFoundText": "Diese Seite existiert nicht oder wurde verschoben.",
+      "home": "Startseite"
+    },
+    "legal": {
+      "privacyTitle": "Datenschutzerklärung",
+      "termsTitle": "Nutzungsbedingungen",
+      "back": "Zurück",
+      "translationNotice": "Diese Übersetzung wird Ihnen nur zur besseren Verständlichkeit bereitgestellt; rechtlich maßgeblich ist ausschließlich die englische Fassung."
+    }
+  },
+  "portfolio": {
+    "role": "Student der Technischen Informatik | Web- & Mobile-App-Entwickler",
+    "tagline": "Student der Technischen Informatik an der Leibniz Universität Hannover, der Software entwickelt und eigene Apps veröffentlicht. Mein Schwerpunkt liegt auf Mobile- und Cross-Platform-Entwicklung mit sauberer Architektur. Mich treiben nutzerzentrierte, performante und skalierbare Produkte an.",
+    "location": "Hannover, Deutschland",
+    "logoAlt": "Turan Hürkan Ergünsu",
+    "portraitAlt": "Porträt von Turan Hürkan Ergünsu",
+    "experience": [
+      {
+        "id": "dunkin",
+        "role": "Teammitglied – Barista / Verkauf",
+        "company": "Dunkin' Donuts",
+        "period": "01/2025 — Heute",
+        "city": "Oberhausen",
+        "country": "Deutschland",
+        "employmentType": "Teilzeit",
+        "description": "Nebenjob mit Schwerpunkt auf Getränken, Kundenservice, Verkauf und Filialbetrieb.",
+        "details": [
+          "Zubereitung von Kaffee und anderen Getränken sowie Betreuung der Gäste an der Theke.",
+          "Unterstützung im Verkauf und Ordnung in Lager- und Vorratsbereichen.",
+          "Arbeit in einem schnelllebigen Teamumfeld mit Fokus auf zuverlässigen Service."
+        ]
+      },
+      {
+        "id": "drdfleet-toloka",
+        "role": "Werkstudent – Softwareentwicklung",
+        "company": "DRDFleet & Toloka AI",
+        "period": "10/2023 — 07/2024",
+        "city": "Istanbul",
+        "country": "Türkei",
+        "employmentType": "Teilzeit",
+        "description": "Werkstudententätigkeit mit Schwerpunkt auf Softwareentwicklung, Datenqualität und Reporting-Lösungen.",
+        "details": [
+          "Tiefgehende Datenanalysen mit besonderem Fokus auf Datenqualität.",
+          "Mitwirkung an der Konzeption von Analyse- und Reporting-Lösungen.",
+          "DRD Fleet Leasing – Entwicklung und Modernisierung responsiver Seiten, Umsetzung von Datenflüssen zwischen API und Datenbank sowie Unterstützung beim Live-Deployment des Projekts (HTML, CSS, Bootstrap, JavaScript, jQuery, Vue, PHP, SQL, MySQL).",
+          "Toloka AI – Mitarbeit mit Python an der Prompt-Entwicklung und an der Verbesserung von KI-Antworten auf Nutzereingaben."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "id": "luh-ti",
+        "title": "B.Sc. Technische Informatik",
+        "place": "Leibniz Universität Hannover",
+        "period": "Heute",
+        "detail": "Derzeit Studium der Technischen Informatik an der LUH. Schwerpunkt auf den Grundlagen der Informatik, ergänzt durch praktische Softwareentwicklung."
+      },
+      {
+        "id": "atasehir",
+        "title": "Abschluss der Anadolu-Oberschule",
+        "place": "Ataşehir Anadolu Lisesi",
+        "period": "08/2017 — 07/2021",
+        "detail": "Abschluss der Anadolu-Oberschule mit allgemeiner Hochschulzugangsberechtigung. Abschlussnote: 80,65 / 100."
+      }
+    ],
+    "furtherEducation": [
+      {
+        "id": "telc-c1",
+        "title": "telc Deutsch C1 Hochschule",
+        "place": "Offizielles Sprachzertifikat",
+        "period": "01/2026",
+        "detail": "Erwerb des Zertifikats telc Deutsch C1 Hochschule für akademisches Deutsch. Mit der Note „Ausreichend“ bestanden."
+      },
+      {
+        "id": "american-culture",
+        "title": "Englischkurse (B1 — C1)",
+        "place": "American Culture Language School",
+        "period": "2017 — 2018",
+        "detail": "Aufbauende Englischkurse von B1 bis C1 absolviert. Damit eine solide Grundlage für spätere akademische und technische Kommunikation geschaffen."
+      }
+    ],
+    "skills": {
+      "languages": [
+        {
+          "name": "Türkisch",
+          "level": "Muttersprache"
+        },
+        {
+          "name": "Englisch",
+          "level": "B1/B2"
+        },
+        {
+          "name": "Deutsch",
+          "level": "C1"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Frontend",
+          "items": [
+            "JavaScript (ES6+)",
+            "React",
+            "React Native",
+            "HTML5",
+            "CSS3"
+          ]
+        },
+        {
+          "title": "Backend & Datenbanken",
+          "items": [
+            "Node.js",
+            "Python",
+            "PHP",
+            "SQL (MySQL, PostgreSQL)"
+          ]
+        },
+        {
+          "title": "Cloud & BaaS",
+          "items": [
+            "AWS (EC2, S3, CDN)",
+            "Supabase",
+            "Firebase"
+          ]
+        },
+        {
+          "title": "Tools",
+          "items": [
+            "Docker",
+            "Git",
+            "MS Office"
+          ]
+        }
+      ]
+    }
+  },
+  "nav": {
+    "experience": "Erfahrung",
+    "skills": "Kenntnisse",
+    "education": "Ausbildung",
+    "projects": "Projekte",
+    "contact": "Kontakt"
+  },
+  "apps": {
+    "bubble-level": {
+      "name": "Precise Bubble Level",
+      "shortName": "Bubble Level",
+      "slogan": "4 Messmodi, Präzision in Echtzeit & haptisches Feedback – 100 % offline.",
+      "hero": {
+        "badge": "Precise Bubble Level gibt es jetzt für iOS & Android!",
+        "headline": [
+          [
+            {
+              "text": "Präzision ",
+              "accent": true
+            },
+            {
+              "text": "in Echtzeit",
+              "accent": true
+            }
+          ],
+          [
+            {
+              "text": " auf jeder Oberfläche.",
+              "accent": false
+            }
+          ]
+        ],
+        "description": "Vier smarte Messmodi, Kalibrierung und haptisches Feedback, sobald alles im Lot ist. Beschleunigungssensor und Gyroskop arbeiten zusammen – ohne Konto, ohne Internet, einfach genaue Ergebnisse, überall."
+      },
+      "trustLine": "★ 4,8 Bewertung im App Store • Jetzt bei Google Play • 100 % sicher & offline",
+      "visualsDescription": "Wisch dich durch echte App-Screens – präzises Nivellieren, Kalibrierung und alle Modi in einem durchdachten Offline-first-Erlebnis.",
+      "footerDescription": "Vier smarte Messmodi mit Präzision in Echtzeit und haptischem Feedback – komplett offline, kein Konto nötig.",
+      "logoAlt": "App-Symbol von Precise Bubble Level",
+      "tldrCards": [
+        {
+          "icon": "📐",
+          "title": "4 Messmodi",
+          "description": "XY-Quadrat, horizontale Libelle, vertikale Libelle und All-in-one-Cockpit – für jeden Winkel und jede Oberfläche."
+        },
+        {
+          "icon": "🎯",
+          "title": "Präzision in Echtzeit",
+          "description": "Beschleunigungssensor + Gyroskop kombiniert, mit Kalibrierung, Achsensperre und haptischem Feedback bei ±0,35°, wenn alles im Lot ist."
+        },
+        {
+          "icon": "📴",
+          "title": "100 % offline",
+          "description": "Kein Konto nötig. Alle Sensordaten werden direkt auf deinem Gerät verarbeitet – funktioniert überall und jederzeit."
+        },
+        {
+          "icon": "✨",
+          "title": "Werbefrei möglich",
+          "description": "Die Grundfunktionen sind kostenlos. Mit einem einmaligen Upgrade entfernst du die Werbung und unterstützt unabhängige Entwicklung."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Wie kalibriere ich die Wasserwaage?",
+          "answer": "Leg dein Smartphone auf eine zuverlässig ebene Fläche und halte dann die Schaltfläche „Kalibrieren“ gedrückt, bis der Ring vollständig ist. Die App speichert diesen Ausgangswert für alle weiteren Messungen."
+        },
+        {
+          "question": "Welche Messmodi gibt es?",
+          "answer": "Precise Bubble Level bietet XY-Quadrat, horizontale Libelle, vertikale Libelle und eine All-in-one-Cockpit-Ansicht. Über die Symbolleiste wechselst du je nach Projekt den Modus."
+        },
+        {
+          "question": "Braucht die App eine Internetverbindung?",
+          "answer": "Nein. Das Messen funktioniert komplett offline. Das Internet wird nur für optionale Werbung und In-App-Käufe genutzt."
+        },
+        {
+          "question": "Wie entferne ich die Werbung?",
+          "answer": "Tippe in den Einstellungen auf die Upgrade-Option, um die werbefreie Version über den App Store oder Google Play zu kaufen. Über denselben Bildschirm kannst du Käufe jederzeit wiederherstellen."
+        },
+        {
+          "question": "Wie erreiche ich den Support?",
+          "answer": "Schreib uns an ergunsu.apps@gmail.com und nenne dein Gerätemodell sowie eine Beschreibung des Problems. In der Regel antworten wir innerhalb von 48 Stunden."
+        }
+      ],
+      "contact": {
+        "successMessage": "Danke! Wir melden uns bald bei dir."
+      },
+      "screenshotLabels": [
+        "Startseite",
+        "Einstellungen"
+      ]
+    },
+    "pdf-converter": {
+      "name": "File2PDF: PDF Converter",
+      "shortName": "File2PDF",
+      "slogan": "Mach aus Fotos und Dokumenten PDFs – per Kamera, aus der Galerie, aus Word, Excel & mehr. Verarbeitet direkt auf deinem Gerät.",
+      "hero": {
+        "badge": "File2PDF gibt es jetzt im App Store!",
+        "headline": [
+          [
+            {
+              "text": "Professionelle ",
+              "accent": true
+            },
+            {
+              "text": "PDFs",
+              "accent": true
+            }
+          ],
+          [
+            {
+              "text": " aus deinen Fotos.",
+              "accent": false
+            }
+          ]
+        ],
+        "description": "Scanne Belege, wähle Bilder aus deiner Galerie oder importiere Word- und Excel-Dateien. Seiten zusammenführen, Format wählen und exportieren – alles wird lokal auf deinem Gerät verarbeitet. Deine Dateien verlassen nie dein Smartphone."
+      },
+      "trustLine": "100 % Verarbeitung auf dem Gerät • Deine Dateien verlassen nie dein Smartphone",
+      "visualsDescription": "Wisch dich durch echte App-Screens – Dokumente importieren, Seiten bearbeiten und exportieren in einem schnellen Ablauf direkt auf dem Gerät.",
+      "footerDescription": "Mach aus Fotos und Office-Dokumenten PDFs auf deinem Smartphone – zusammengeführt, formatiert und lokal auf deinem Gerät exportiert.",
+      "logoAlt": "App-Symbol von File2PDF: PDF Converter",
+      "tldrCards": [
+        {
+          "icon": "📷",
+          "title": "Kamera, Galerie & Dokumente",
+          "description": "Fotografiere Belege und Notizen, wähle Fotos aus deiner Mediathek oder importiere Word-, Excel-, PowerPoint-, Text- und Bilddateien."
+        },
+        {
+          "icon": "📄",
+          "title": "Seiten zusammenführen & sortieren",
+          "description": "Kombiniere mehrere Quellen zu einem PDF. Halte eine Seite gedrückt, um sie vor dem Export per Drag-and-drop neu anzuordnen."
+        },
+        {
+          "icon": "⚙️",
+          "title": "Dein PDF formatieren",
+          "description": "Wähle Seitengröße (Original, A4, US Letter), Ausrichtung, Ränder und Exportqualität bis 300 DPI."
+        },
+        {
+          "icon": "🔒",
+          "title": "100 % auf dem Gerät",
+          "description": "Die gesamte Umwandlung passiert auf deinem Smartphone. Deine Dokumente werden nie auf einen Server hochgeladen."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Werden meine Dateien auf einen Server hochgeladen?",
+          "answer": "Nein. PDF Converter verarbeitet alles lokal auf deinem Gerät. Deine Fotos und Dokumente verlassen nie dein Smartphone."
+        },
+        {
+          "question": "Welche Dateitypen kann ich umwandeln?",
+          "answer": "Bilder (JPEG, PNG, GIF, WebP, AVIF, HEIC, Live Photos) sowie .txt-, .html-, .csv-, .docx-, .xlsx- und .pptx-Dateien."
+        },
+        {
+          "question": "Was ist der Unterschied zwischen der kostenlosen Version und Plus?",
+          "answer": "In der kostenlosen Version kannst du bis zu 3 Seiten pro PDF verwenden und in niedriger Qualität (~150 DPI) exportieren; eventuell erscheint ein kleines Wasserzeichen. Plus schaltet unbegrenzt viele Seiten, mittlere und hohe Qualität (bis ~300 DPI) und ein werbefreies Erlebnis frei."
+        },
+        {
+          "question": "Kann ich Seiten neu anordnen oder entfernen?",
+          "answer": "Ja. Halte im Editor eine beliebige Seite gedrückt, um sie zu verschieben und neu anzuordnen. Tippe auf das × an einer Miniatur, um eine Seite vor dem Export zu entfernen."
+        },
+        {
+          "question": "Wie stelle ich meinen Plus-Kauf wieder her?",
+          "answer": "Öffne die Einstellungen und tippe auf „Käufe wiederherstellen“. Dein Abo wird über den App Store oder Google Play verwaltet."
+        },
+        {
+          "question": "Wie erreiche ich den Support?",
+          "answer": "Schreib uns an ergunsu.apps@gmail.com und nenne dein Gerätemodell sowie eine Beschreibung des Problems. Du kannst auch „Hilfe erhalten“ in den Einstellungen nutzen."
+        }
+      ],
+      "contact": {
+        "successMessage": "Danke! Wir melden uns bald bei dir."
+      },
+      "screenshotLabels": [
+        "Dokumente",
+        "Seiten bearbeiten",
+        "Format",
+        "Export",
+        "Teilen & Speichern",
+        "Exportqualität"
+      ]
+    },
+    "planner": {
+      "name": "Planly: Smart Planner",
+      "shortName": "Planly",
+      "slogan": "Organisiere deinen Tag mit Stil – Tagesaufgaben, Kalenderplanung, smarte Erinnerungen und Homescreen-Widgets in einem schönen Planer.",
+      "hero": {
+        "badge": "Planly gibt es jetzt im App Store!",
+        "headline": [
+          [
+            {
+              "text": "Organisiere deinen Tag",
+              "accent": false
+            }
+          ],
+          [
+            {
+              "text": "professionell",
+              "accent": true
+            },
+            {
+              "text": " mit Planly.",
+              "accent": false
+            }
+          ]
+        ],
+        "description": "Tagesaufgaben, Kalenderplanung, smarte Erinnerungen und Homescreen-Widgets in einem schönen Planer. Deine Daten werden verschlüsselt auf deinem Gerät gespeichert – mit optionalem iCloud-Backup und Cloud-Synchronisierung."
+      },
+      "trustLine": "Verschlüsselt auf deinem Gerät • Erinnerungen für Morgenüberblick & Tagesrückblick",
+      "visualsDescription": "Wisch dich durch echte App-Screens – Tagesplanung, Kalenderplanung und smarte Erinnerungen in einem durchdachten Planer.",
+      "footerDescription": "Organisiere deinen Tag mit Aufgaben, Kalenderplanung, smarten Erinnerungen und Widgets – verschlüsselt und auf deinem Gerät gespeichert.",
+      "logoAlt": "App-Symbol von Planly: Smart Planner",
+      "tldrCards": [
+        {
+          "icon": "☀️",
+          "title": "Dein Tag auf einen Blick",
+          "description": "Fortschrittsring, motivierende Begrüßungen und Kategoriefilter – sieh auf einen Blick, was offen, überfällig und erledigt ist."
+        },
+        {
+          "icon": "📅",
+          "title": "Kalender & Kategorien",
+          "description": "Plane Aufgaben über mehrere Tage im vollständigen Kalender. Organisiere sie mit den Labels Persönlich, Wellness, Geburtstag, Fokus und Arbeit."
+        },
+        {
+          "icon": "🔔",
+          "title": "Smarte Erinnerungen",
+          "description": "Zeitgesteuerte Erinnerungen an Aufgaben, ein Morgenüberblick um 9:00 Uhr, ein Tagesrückblick um 20:30 Uhr und 35 anpassbare Benachrichtigungstöne."
+        },
+        {
+          "icon": "📱",
+          "title": "Widgets & Backup",
+          "description": "Homescreen-Widgets für iOS und Android, optionales iCloud-Backup und Cloud-Synchronisierung, damit dein Planer immer dabei ist."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Was ist Planly?",
+          "answer": "Planly ist ein Tagesplaner für Aufgaben und Termine – mit Fortschrittsanzeige, Kategoriefiltern, smarten Erinnerungen, Kalenderplanung und Homescreen-Widgets."
+        },
+        {
+          "question": "Was ist der Unterschied zwischen der kostenlosen Version und Plus?",
+          "answer": "Die kostenlose Version umfasst bis zu 8 Aufgaben pro Tag und eine Vorausplanung von etwa 11 Tagen mit Basiskategorien. Plus schaltet unbegrenzt viele Aufgaben, unbegrenzte Vorausplanung, den vollständigen Kalender-Tab, die Kategorien Fokus & Arbeit sowie ausführlichere Aufgabendetails wie Dauer und Wichtigkeit frei."
+        },
+        {
+          "question": "Wo werden meine Daten gespeichert?",
+          "answer": "Deine Planerdaten werden verschlüsselt auf deinem Gerät gespeichert. Ein optionales iCloud-Drive-Backup und Cloud-Synchronisierung findest du in den Einstellungen."
+        },
+        {
+          "question": "Wie funktionieren die Benachrichtigungen?",
+          "answer": "Planly kann dich vor zeitgebundenen Aufgaben erinnern, dir um 9:00 Uhr einen Morgenüberblick und um 20:30 Uhr einen Tagesrückblick schicken. In den Einstellungen kannst du aus 35 Benachrichtigungstönen wählen."
+        },
+        {
+          "question": "Gibt es Homescreen-Widgets?",
+          "answer": "Ja. Unter iOS gibt es die Widgets „Today Progress“, „Next Task“, „Next Tasks“ und „Upcoming Tasks“. Unter Android gibt es das Widget „Event Hub“."
+        },
+        {
+          "question": "Wie stelle ich meinen Plus-Kauf wieder her?",
+          "answer": "Öffne die Einstellungen und tippe auf „Kauf wiederherstellen“. Dein Abo wird über den App Store oder Google Play verwaltet."
+        },
+        {
+          "question": "Wie erreiche ich den Support?",
+          "answer": "Schreib uns an ergunsu.apps@gmail.com und nenne dein Gerätemodell sowie eine Beschreibung des Problems. Du kannst auch „Hilfe erhalten“ in den Einstellungen nutzen."
+        }
+      ],
+      "contact": {
+        "successMessage": "Danke! Wir melden uns bald bei dir."
+      },
+      "screenshotLabels": [
+        "Tagesplaner",
+        "Kalender",
+        "Einstellungen"
+      ]
+    },
+    "water-sync": {
+      "name": "WaterSync: Water Tracker",
+      "shortName": "WaterSync",
+      "slogan": "Zirkadianer Trink-Tracker – stimme deine Flüssigkeitszufuhr auf deine innere Uhr ab, um fokussierter zu sein und deinen Schlaf zu schützen.",
+      "hero": {
+        "badge": "WaterSync gibt es jetzt für iOS & Android!",
+        "headline": [
+          [
+            {
+              "text": "Trink jeden Tag richtig –",
+              "accent": false
+            }
+          ],
+          [
+            {
+              "text": "im Einklang mit deinem zirkadianen Rhythmus.",
+              "accent": true
+            }
+          ]
+        ],
+        "description": "Schluss mit Rätselraten, wann du trinken solltest. WaterSync stimmt deine Flüssigkeitszufuhr auf die biologischen Phasen Morgen, Nachmittag und Abend ab – so bleibst du tagsüber konzentriert und schützt deinen Schlaf, wenn das Melatonin ansteigt."
+      },
+      "trustLine": "Wissenschaftlich fundierte Zeitfenster • Nettobilanz aus Wasser, Tee & Kaffee • iOS & Android",
+      "visualsDescription": "Wisch dich durch echte App-Screens – Tagesfortschritt, zirkadiane Zeitfenster, Statistiken und Einstellungen in einem aufgeräumten Trink-Tracker.",
+      "footerDescription": "Zirkadianes Trink-Tracking mit smarten Trinkfenstern, Netto-Flüssigkeitsbilanz für Getränke und langfristigen Statistiken – für iOS und Android.",
+      "logoAlt": "App-Symbol von WaterSync: Water Tracker",
+      "tldrCards": [
+        {
+          "icon": "🕐",
+          "title": "Smarte Trinkfenster",
+          "description": "Persönliche Zeitfenster für Morgen, Nachmittag und Abend, die sich an deinen Schlaf-Wach-Rhythmus anpassen, statt jede Stunde gleich zu behandeln."
+        },
+        {
+          "icon": "🧬",
+          "title": "Zirkadiane Optimierung",
+          "description": "Trink-Empfehlungen, die deinen zirkadianen Rhythmus und den Melatoninanstieg berücksichtigen – maßvolles Trinken am Abend schützt deine Schlafarchitektur."
+        },
+        {
+          "icon": "📊",
+          "title": "Ausführliche Statistiken",
+          "description": "Tages-, Wochen-, Monats- und Jahresberichte für Wasser, Tee und Kaffee – mit echter Netto-Flüssigkeitsbilanz dank Getränkekoeffizienten."
+        },
+        {
+          "icon": "⚙️",
+          "title": "Eigene Ziele & Designs",
+          "description": "Lege Tagesziele, Benachrichtigungen und helles oder dunkles Design passend zu deinem Alltag fest."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Was unterscheidet WaterSync von gewöhnlichen Trink-Apps?",
+          "answer": "Gewöhnliche Erinnerungen behandeln jede Stunde gleich. WaterSync teilt deinen Tag in biologische Phasen ein und passt die Empfehlungen an, wenn das Melatonin ansteigt – das hilft, Leistungstiefs am Nachmittag und Schlafstörungen in der Nacht vorzubeugen."
+        },
+        {
+          "question": "Zählt WaterSync nur reines Wasser?",
+          "answer": "Nein. Für Getränke wie Tee und Kaffee werden Hydrationskoeffizienten berücksichtigt, sodass deine Netto-Flüssigkeitsbilanz mehr als nur Wasser abbildet."
+        },
+        {
+          "question": "Kann ich Ziele und Benachrichtigungen anpassen?",
+          "answer": "Ja. In den Einstellungen legst du dein Tagesziel und deine Benachrichtigungen fest und wechselst zwischen hellem und dunklem Design."
+        },
+        {
+          "question": "Ist WaterSync eine medizinische Beratung?",
+          "answer": "Nein. Inhalte und Funktionen dienen ausschließlich der Information und stellen keine professionelle medizinische Beratung, Diagnose oder Behandlung dar. Wende dich vor gesundheitlichen Entscheidungen immer an qualifiziertes medizinisches Fachpersonal."
+        },
+        {
+          "question": "Wo finde ich die Datenschutzerklärung und die Nutzungsbedingungen?",
+          "answer": "Öffne „Datenschutz“ oder „Nutzungsbedingungen“ in den Einstellungen der App oder nutze die Rechtslinks auf dieser Seite. Für Downloads aus dem App Store gilt außerdem Apples Standard-EULA."
+        },
+        {
+          "question": "Wie erreiche ich den Support?",
+          "answer": "Schreib uns an ergunsu.apps@gmail.com und nenne dein Gerätemodell sowie eine kurze Beschreibung des Problems. Du kannst auch „Hilfe erhalten“ in den Einstellungen nutzen."
+        }
+      ],
+      "contact": {
+        "successMessage": "Danke! Wir melden uns bald bei dir."
+      },
+      "screenshotLabels": [
+        "Heute",
+        "Statistiken",
+        "Einstellungen"
+      ]
+    }
+  }
+}
