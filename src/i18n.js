@@ -27,10 +27,18 @@ export function buildContent(lang, raw) {
 /** Page title for a route, in its language. */
 export function pageTitle(route, content) {
   const { portfolio, ui, apps } = content
-  if (route.view === 'app') return apps[route.appId].name
+  if (route.view === 'app') return `${apps[route.appId].name} — ${portfolio.name}`
   if (route.view === 'projects') return `${ui.pages.projectsTitle} — ${portfolio.name}`
   if (route.view === 'notfound') return `${ui.pages.notFoundTitle} — ${portfolio.name}`
-  return portfolio.name
+  return `${portfolio.name} — ${ui.header.role}`
+}
+
+/** Meta description for a route, in its language. */
+export function pageDescription(route, content) {
+  const { ui, apps } = content
+  if (route.view === 'app') return apps[route.appId].slogan
+  if (route.view === 'projects') return ui.meta.projectsDescription
+  return ui.meta.homeDescription
 }
 
 const ContentContext = createContext(null)

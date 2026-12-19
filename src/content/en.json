@@ -90,6 +90,13 @@
       "termsTitle": "Terms & Conditions",
       "back": "Back",
       "translationNotice": ""
+    },
+    "meta": {
+      "homeDescription": "Turan Hürkan Ergünsu — Technical Computer Science student at Leibniz University Hannover and indie developer of iOS and Android apps.",
+      "projectsDescription": "Indie iOS and Android apps by Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF and Planly, with WaterSync coming soon.",
+      "privacyDescription": "Privacy policy for the {app} mobile app by Turan Hürkan Ergünsu.",
+      "termsDescription": "Terms and conditions for the {app} mobile app by Turan Hürkan Ergünsu.",
+      "breadcrumb": "Breadcrumb"
     }
   },
   "portfolio": {
