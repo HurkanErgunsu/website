@@ -275,7 +275,6 @@ export const APPS_DATA = {
       },
     ],
     contact: {
-      submitEndpoint: '',
       successMessage: "Thanks! We'll get back to you soon.",
     },
   },
@@ -395,7 +394,6 @@ export const APPS_DATA = {
       },
     ],
     contact: {
-      submitEndpoint: '',
       successMessage: "Thanks! We'll get back to you soon.",
     },
   },
@@ -517,13 +515,14 @@ export const APPS_DATA = {
       },
     ],
     contact: {
-      submitEndpoint: '',
       successMessage: "Thanks! We'll get back to you soon.",
     },
   },
 
   'water-tracker': {
     id: 'water-tracker',
+    // 'coming-soon' hides the landing page and disables its card; set 'released' once store links exist
+    status: 'coming-soon',
     name: 'WaterSync: Water Tracker',
     shortName: 'WaterSync',
     slogan:
@@ -634,7 +633,6 @@ export const APPS_DATA = {
       },
     ],
     contact: {
-      submitEndpoint: '',
       successMessage: "Thanks! We'll get back to you soon.",
     },
   },

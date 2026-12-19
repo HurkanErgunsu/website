@@ -6,6 +6,7 @@ import {
   buttonTextClass,
   contentDescriptionClass,
   contentTitleClass,
+  metaTextClass,
   sectionTitleClass,
 } from '../../utils/typography'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
@@ -33,36 +34,56 @@ export default function ProjectsSection({ onSelectApp }) {
         </motion.div>
 
         <div className="grid items-start gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
-          {apps.map(([key, app]) => (
-            <motion.button
-              key={key}
-              type="button"
-              variants={fadeInUp}
-              whileHover={{ y: -5, scale: 1.015 }}
-              transition={{ type: 'spring', stiffness: 380, damping: 24 }}
-              onClick={() => onSelectApp(key)}
-              className="glass-panel glass-button-hover flex w-full flex-col overflow-hidden rounded-2xl p-5 text-left shadow-none transition-[border-color,background-color,box-shadow] duration-200 hover:shadow-lg hover:shadow-black/20"
-            >
-              <img
-                src={app.logo}
-                alt={app.logoAlt}
-                className="h-12 w-12 rounded-xl object-cover shadow-md"
-                style={{ boxShadow: `0 0 0 1px ${theme.border}` }}
-                draggable={false}
-              />
-              <h3 className={`mt-4 ${contentTitleClass}`} style={{ color: theme.text }}>
-                {app.name}
-              </h3>
-              <p className={`mt-1.5 flex-1 ${contentDescriptionClass}`} style={{ color: theme.textMuted }}>
-                {app.slogan}
-              </p>
-              <span
-                className={`glass-button mt-7 w-full rounded-xl px-4 py-2.5 text-center ${buttonTextClass}`}
+          {apps.map(([key, app]) => {
+            const comingSoon = app.status === 'coming-soon'
+            const Card = comingSoon ? motion.article : motion.button
+            return (
+              <Card
+                key={key}
+                {...(comingSoon
+                  ? {}
+                  : {
+                      type: 'button',
+                      whileHover: { y: -5, scale: 1.015 },
+                      onClick: () => onSelectApp(key),
+                    })}
+                variants={fadeInUp}
+                transition={{ type: 'spring', stiffness: 380, damping: 24 }}
+                className={`glass-panel flex w-full flex-col overflow-hidden rounded-2xl p-5 text-left shadow-none transition-[border-color,background-color,box-shadow] duration-200 ${comingSoon ? '' : 'glass-button-hover hover:shadow-lg hover:shadow-black/20 focus-visible:outline-2 focus-visible:outline-offset-2'}`}
+                style={{ outlineColor: theme.accent }}
               >
-                View details
-              </span>
-            </motion.button>
-          ))}
+                <div className="flex items-start justify-between gap-3">
+                  <img
+                    src={app.logo}
+                    alt={app.logoAlt}
+                    className="h-12 w-12 rounded-xl object-cover shadow-md"
+                    style={{ boxShadow: `0 0 0 1px ${theme.border}` }}
+                    draggable={false}
+                  />
+                  {comingSoon && (
+                    <span
+                      className={`rounded-full border px-2.5 py-1 ${metaTextClass}`}
+                      style={{ color: theme.text, borderColor: theme.chipBorder, backgroundColor: theme.chipBg }}
+                    >
+                      Coming soon
+                    </span>
+                  )}
+                </div>
+                <h3 className={`mt-4 ${contentTitleClass}`} style={{ color: theme.text }}>
+                  {app.name}
+                </h3>
+                <p className={`mt-1.5 flex-1 ${contentDescriptionClass}`} style={{ color: theme.textMuted }}>
+                  {app.slogan}
+                </p>
+                <span
+                  className={`glass-button mt-7 w-full rounded-xl px-4 py-2.5 text-center ${buttonTextClass} ${comingSoon ? 'opacity-60' : ''}`}
+                  aria-hidden={comingSoon || undefined}
+                >
+                  {comingSoon ? 'Details soon' : 'View details'}
+                </span>
+              </Card>
+            )
+          })}
         </div>
       </motion.div>
     </section>

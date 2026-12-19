@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, MotionConfig, motion } from 'framer-motion'
 import { APPS_DATA, PORTFOLIO } from './config/appConfig'
 import HomeView from './views/HomeView'
 import AppLanding from './views/AppLanding'
 
 function getAppIdFromUrl() {
   const appId = new URLSearchParams(window.location.search).get('app')
-  return appId && APPS_DATA[appId] ? appId : null
+  return appId && APPS_DATA[appId] && APPS_DATA[appId].status !== 'coming-soon' ? appId : null
 }
 
 function setAppInUrl(appId) {
@@ -45,7 +45,9 @@ export default function App() {
   }, [activeAppId])
 
   return (
-    <AnimatePresence mode="wait">
+    <MotionConfig reducedMotion="user">
+    {/* initial={false}: first paint is fully visible; fades only on view switches */}
+    <AnimatePresence mode="wait" initial={false}>
       {activeAppId ? (
         <motion.div
           key={activeAppId}
@@ -68,5 +70,6 @@ export default function App() {
         </motion.div>
       )}
     </AnimatePresence>
+    </MotionConfig>
   )
 }
