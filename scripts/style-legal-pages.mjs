@@ -1,11 +1,11 @@
 import fs from 'node:fs'
 import path from 'node:path'
 
-const ROOT = path.resolve(import.meta.dirname, '../public/apps')
+const ROOT = path.resolve(import.meta.dirname, '../public/en/projects')
 const APPS = ['bubble-level', 'pdf-converter', 'planner']
 const TYPES = ['privacy', 'terms']
 
-const BACK_LINK = (appId) => `<a class="legal-back" href="/?app=${appId}" aria-label="Back to app">
+const BACK_LINK = (appId) => `<a class="legal-back" href="/en/projects/${appId}/" aria-label="Back to app">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M19 12H5"></path>
           <path d="M12 19l-7-7 7-7"></path>
@@ -36,8 +36,8 @@ const HEAD = (title, appId) => `<!DOCTYPE html>
 function foot(type) {
   const crossLink =
     type === 'privacy'
-      ? '<a class="legal-footer-link" href="../terms/index.html">Terms & Conditions</a>'
-      : '<a class="legal-footer-link" href="../privacy/index.html">Privacy Policy</a>'
+      ? '<a class="legal-footer-link" href="../terms/">Terms & Conditions</a>'
+      : '<a class="legal-footer-link" href="../privacy/">Privacy Policy</a>'
 
   return `    </article>
     <footer class="legal-footer">
