@@ -1,5 +1,12 @@
 # Changelog
 
+## Phase 5 — Structured data, llms.txt, answer-first copy (2026-12-19)
+- JSON-LD `@graph` on every page: Person/WebSite/ProfilePage on home, MobileApplication + FAQPage + BreadcrumbList on app pages, WebPage + BreadcrumbList on projects and legal pages. The build checks it parses and only marks up visible text.
+- `/llms.txt` (llmstxt.org format, links in all three languages) and `/llms-full.txt` (plain-text English content).
+- Each app page opens with a 40–60-word "What is {App}?" paragraph; the home hero starts with a factual bio sentence.
+- FAQ answers and experience details are now in the static HTML (they were only rendered when expanded).
+- "Last updated" dates (from git) on app and legal pages, also as `dateModified`.
+
 ## Phase 4 — Technical SEO (2026-12-19)
 - Every page has a unique title (≤ 60 chars) and meta description (≤ 155), canonical, Open Graph (incl. 1200×630 image, locale and alternates), Twitter card and theme-color. The build fails if a limit is broken.
 - OG images, `favicon.ico` and manifest icons are generated at build time (`scripts/assets.mjs`, sharp).
