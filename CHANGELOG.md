@@ -1,5 +1,11 @@
 # Changelog
 
+## Phase 3 — English, German, Turkish (2026-12-19)
+- All copy moved to `src/content/{en,de,tr}.json` and `src/content/legal/{lang}/`; components hold no hard-coded text. Each page loads only its own language.
+- Every page exists under `/en/`, `/de/` and `/tr/` with correct `<html lang>`, self-canonical and hreflang alternates (+ `x-default` → English).
+- Language switcher (header, mobile menu, footers, legal pages) keeps you on the same page and remembers the choice; `/` sends you to that language, otherwise `/en/`. No IP or browser-language redirects.
+- German and Turkish legal pages are marked REVIEW REQUIRED in the source and show a note that the English version prevails.
+
 ## Phase 2 — Static rendering and real URLs (2026-12-19)
 - Every page ships full HTML: `npm run build` prerenders `/en/`, `/en/projects/`, and each released app at `/en/projects/{slug}/`, then hydrates React on the client.
 - Legal pages moved to `/en/projects/{slug}/{privacy|terms}/`; WaterSync's slug is now `water-sync`.
