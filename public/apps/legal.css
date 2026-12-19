@@ -217,3 +217,27 @@ a:hover {
   white-space: nowrap;
   border: 0;
 }
+
+.legal-breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.legal-breadcrumbs li + li::before {
+  content: '/';
+  margin-right: 0.5rem;
+}
+
+.legal-breadcrumbs a {
+  color: inherit;
+}
+
+.legal-breadcrumbs [aria-current='page'] {
+  color: #0f172a;
+}

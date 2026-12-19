@@ -10,6 +10,7 @@ import {
 } from '../../utils/typography'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 import { useContent } from '../../i18n'
+import Breadcrumbs from '../Breadcrumbs'
 
 export default function ProjectsSection({ asPage = false }) {
   const Heading = asPage ? 'h1' : 'h2'
@@ -26,6 +27,14 @@ export default function ProjectsSection({ asPage = false }) {
         viewport={viewportOnce}
         className={pageShellClass}
       >
+        {asPage && (
+          <Breadcrumbs
+            className="mb-6"
+            color={theme.textMuted}
+            currentColor={theme.text}
+            items={[{ label: ui.pages.home, href: `/${lang}/` }, { label: ui.pages.projectsTitle }]}
+          />
+        )}
         <motion.div variants={fadeInUp} className="mb-5 max-w-2xl text-left sm:mb-6">
           <Heading className={sectionTitleClass} style={{ color: theme.text }}>
             {ui.sections.projects}

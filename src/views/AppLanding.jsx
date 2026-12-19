@@ -6,8 +6,12 @@ import TldrSection from '../components/TldrSection'
 import FaqSection from '../components/FaqSection'
 import ContactForm from '../components/ContactForm'
 import Footer from '../components/Footer'
+import Breadcrumbs from '../components/Breadcrumbs'
+import { useContent } from '../i18n'
+import { pageShellClass } from '../utils/layout'
 
 export default function AppLanding({ currentApp }) {
+  const { lang, ui } = useContent()
   return (
     <div
       className="min-h-svh"
@@ -19,6 +23,16 @@ export default function AppLanding({ currentApp }) {
     >
       <Navbar currentApp={currentApp} />
       <main>
+        <Breadcrumbs
+          className={`${pageShellClass} pt-5`}
+          color={currentApp.theme.textMuted}
+          currentColor={currentApp.theme.text}
+          items={[
+            { label: ui.pages.home, href: `/${lang}/` },
+            { label: ui.pages.projectsTitle, href: `/${lang}/projects/` },
+            { label: currentApp.shortName ?? currentApp.name },
+          ]}
+        />
         <Hero currentApp={currentApp} />
         <VisualsSection currentApp={currentApp} />
         <TldrSection currentApp={currentApp} />
