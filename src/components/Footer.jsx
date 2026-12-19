@@ -1,6 +1,8 @@
 import { motion } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../utils/motion'
-import { APP_NAV_SECTIONS, scrollToSection } from '../utils/scroll'
+import { APP_SECTION_IDS, scrollToSection } from '../utils/scroll'
+import { useContent } from '../i18n'
+import LanguageSwitcher from './LanguageSwitcher'
 import { footerClass, footerContainerClass, footerDividerClass } from '../utils/layout'
 import { contentDescriptionClass } from '../utils/typography'
 import AppLogo from './AppLogo'
@@ -83,8 +85,9 @@ function FooterLink({ children, onClick, href }) {
 
 export default function Footer({ currentApp }) {
   const { links } = currentApp
-  const privacyUrl = `/apps/${currentApp.id}/privacy/index.html`
-  const termsUrl = `/apps/${currentApp.id}/terms/index.html`
+  const { lang, ui } = useContent()
+  const privacyUrl = `/${lang}/projects/${currentApp.id}/privacy/`
+  const termsUrl = `/${lang}/projects/${currentApp.id}/terms/`
   const year = new Date().getFullYear()
 
   return (
@@ -124,18 +127,18 @@ export default function Footer({ currentApp }) {
             )}
           </div>
 
-          <FooterColumn title="Product">
-            {APP_NAV_SECTIONS.map(({ id, label }) => (
+          <FooterColumn title={ui.app.footerProduct}>
+            {APP_SECTION_IDS.map((id) => (
               <FooterLink key={id} onClick={() => scrollToSection(id)}>
-                {label}
+                {ui.app.nav[id]}
               </FooterLink>
             ))}
           </FooterColumn>
 
-          <FooterColumn title="Support">
-            <FooterLink href="/en/projects/">All Apps</FooterLink>
-            <FooterLink href={privacyUrl}>Privacy Policy</FooterLink>
-            <FooterLink href={termsUrl}>Terms of Use</FooterLink>
+          <FooterColumn title={ui.app.footerSupport}>
+            <FooterLink href={`/${lang}/projects/`}>{ui.app.allApps}</FooterLink>
+            <FooterLink href={privacyUrl}>{ui.app.privacy}</FooterLink>
+            <FooterLink href={termsUrl}>{ui.app.terms}</FooterLink>
           </FooterColumn>
         </motion.div>
 
@@ -157,8 +160,10 @@ export default function Footer({ currentApp }) {
             </SocialIcon>
           </div>
 
+          <LanguageSwitcher color="#a1a1aa" activeColor="#ffffff" />
+
           <p className={`${contentDescriptionClass} text-zinc-500`}>
-            &copy; {year} {currentApp.name}. All rights reserved.
+            &copy; {year} {currentApp.name}. {ui.contact.rights}
           </p>
         </motion.div>
       </motion.div>

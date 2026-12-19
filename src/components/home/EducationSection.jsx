@@ -8,7 +8,7 @@ import {
   metaTextClass,
   sectionTitleClass,
 } from '../../utils/typography'
-import { PORTFOLIO } from '../../config/appConfig'
+import { useContent } from '../../i18n'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 
 function EducationCard({ item, theme }) {
@@ -44,6 +44,7 @@ function EducationCard({ item, theme }) {
 
 export default function EducationSection() {
   const { theme } = usePortfolioTheme()
+  const { ui, portfolio } = useContent()
 
   return (
     <section id="education" className={sectionClass}>
@@ -59,15 +60,15 @@ export default function EducationSection() {
           className={`${sectionTitleClass} mb-5 text-left sm:mb-6`}
           style={{ color: theme.text }}
         >
-          Education
+          {ui.sections.education}
         </motion.h2>
 
         <motion.div variants={fadeInUp} className="space-y-3">
           <h3 className={`${metaTextClass} uppercase tracking-[0.1em]`} style={{ color: theme.textMuted }}>
-            Academic
+            {ui.sections.academic}
           </h3>
           <div className="grid gap-4 sm:grid-cols-2 sm:gap-5">
-            {PORTFOLIO.education.map((item) => (
+            {portfolio.education.map((item) => (
               <EducationCard key={item.id} item={item} theme={theme} />
             ))}
           </div>
@@ -75,10 +76,10 @@ export default function EducationSection() {
 
         <motion.div variants={fadeInUp} className="mt-10 space-y-3 sm:mt-12">
           <h3 className={`${metaTextClass} uppercase tracking-[0.1em]`} style={{ color: theme.textMuted }}>
-            Language courses
+            {ui.sections.languageCourses}
           </h3>
           <div className="grid gap-4 sm:grid-cols-2 sm:gap-5">
-            {PORTFOLIO.furtherEducation.map((item) => (
+            {portfolio.furtherEducation.map((item) => (
               <EducationCard key={item.id} item={item} theme={theme} />
             ))}
           </div>

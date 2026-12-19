@@ -9,7 +9,8 @@ const DIST = path.join(ROOT, 'dist')
 const SSR_DIR = path.join(ROOT, 'dist-ssr')
 const ORIGIN = 'https://ergunsu.com'
 
-const { render, ROUTES, NOT_FOUND } = await import(path.join(SSR_DIR, 'entry-server.js'))
+const { render, renderLegal, ROUTES, LANGS, LEGAL_TYPES, APPS_DATA } = await import(path.join(SSR_DIR, 'entry-server.js'))
+const LEGAL_DIR = path.join(ROOT, 'src/content/legal')
 const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8')
 assert.ok(template.includes('<div id="root"></div>'), 'index.html must contain an empty #root')
 
@@ -22,12 +23,13 @@ function write(urlPath, html) {
   fs.writeFileSync(file, html)
 }
 
-function page(pathname, title) {
-  const body = render(pathname)
-  assert.ok(body.length > 1000, `prerender of ${pathname} looks empty`)
+function page(pathname) {
+  const { html, lang, title, head } = render(pathname)
+  assert.ok(html.length > 1000, `prerender of ${pathname} looks empty`)
   return template
-    .replace('<div id="root"></div>', `<div id="root">${body}</div>`)
-    .replace(/<title>.*?<\/title>/, `<title>${escapeHtml(title)}</title>`)
+    .replace('<html lang="en">', `<html lang="${lang}">`)
+    .replace('<div id="root"></div>', `<div id="root">${html}</div>`)
+    .replace(/<title>.*?<\/title>/, `<title>${title}</title>\n    ${head}`)
 }
 
 /** GitHub Pages has no server redirects: canonical + instant meta refresh + JS, with a visible link. */
@@ -50,10 +52,22 @@ function redirectPage(to, script = `location.replace(${JSON.stringify(to)} + loc
 }
 
 // 1. Real pages
-for (const [pathname, route] of Object.entries(ROUTES)) write(pathname, page(pathname, route.title))
-write('404.html', page('/404/', NOT_FOUND.title))
+for (const pathname of Object.keys(ROUTES)) write(pathname, page(pathname))
+write('404.html', page('/404/'))
 
-// 2. Old legal URLs (may be linked from store listings)
+// 2. Legal pages: every app × type × language (translations are required, not optional)
+for (const lang of LANGS) {
+  for (const slug of Object.keys(APPS_DATA)) {
+    for (const type of LEGAL_TYPES) {
+      const src = path.join(LEGAL_DIR, lang, slug, `${type}.html`)
+      // The REVIEW REQUIRED marker is for the owner, not for visitors.
+      const body = fs.readFileSync(src, 'utf8').replace(/<!--\s*REVIEW REQUIRED[\s\S]*?-->\s*/, '')
+      write(`/${lang}/projects/${slug}/${type}/`, renderLegal(lang, slug, type, body))
+    }
+  }
+}
+
+// 3. Old legal URLs (may be linked from store listings)
 const OLD_SLUGS = { 'bubble-level': 'bubble-level', 'pdf-converter': 'pdf-converter', planner: 'planner', 'water-tracker': 'water-sync' }
 for (const [oldSlug, newSlug] of Object.entries(OLD_SLUGS)) {
   for (const type of ['privacy', 'terms']) {
@@ -63,11 +77,11 @@ for (const [oldSlug, newSlug] of Object.entries(OLD_SLUGS)) {
   }
 }
 
-// 3. "/" → /en/, and old /?app={slug} links → the app page (or the project index if it has none)
+// 4. "/" → saved language (or /en/), and old /?app={slug} links → the app page (or the project index if it has none)
 const appPages = Object.keys(ROUTES).filter((p) => p.startsWith('/en/projects/') && p !== '/en/projects/')
-const rootScript = `var a=new URLSearchParams(location.search).get('app');var al=${JSON.stringify({ 'water-tracker': 'water-sync' })};var pages=${JSON.stringify(appPages)};
-if(a){a=al[a]||a;var p='/en/projects/'+a+'/';location.replace(pages.indexOf(p)>-1?p:'/en/projects/')}else{location.replace('/en/'+location.hash)}`
+const rootScript = `var a=new URLSearchParams(location.search).get('app');var al=${JSON.stringify({ 'water-tracker': 'water-sync' })};var pages=${JSON.stringify(appPages)};var langs=${JSON.stringify(LANGS)};
+if(a){a=al[a]||a;var p='/en/projects/'+a+'/';location.replace(pages.indexOf(p)>-1?p:'/en/projects/')}else{var l=null;try{l=localStorage.getItem('lang')}catch(e){}location.replace('/'+(langs.indexOf(l)>-1?l:'en')+'/'+location.hash)}`
 write('/', redirectPage('/en/', rootScript))
 
 fs.rmSync(SSR_DIR, { recursive: true, force: true })
-console.log(`prerendered ${Object.keys(ROUTES).length} pages + 404, ${Object.keys(OLD_SLUGS).length * 2} legal redirects, root redirect`)
+console.log(`prerendered ${Object.keys(ROUTES).length} pages + 404, ${LANGS.length * Object.keys(APPS_DATA).length * LEGAL_TYPES.length} legal pages, ${Object.keys(OLD_SLUGS).length * 2} legal redirects, root redirect`)

@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { pageShellClass } from '../../utils/layout'
-import { HOME_NAV_SECTIONS, PORTFOLIO } from '../../config/appConfig'
-import { LANG } from '../../routes'
+import { HOME_SECTION_IDS } from '../../config/appConfig'
+import { useContent } from '../../i18n'
+import LanguageSwitcher from '../LanguageSwitcher'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 import { metaTextClass, navLinkClass } from '../../utils/typography'
 
@@ -38,6 +39,7 @@ const focusRing = 'focus-visible:outline-2 focus-visible:outline-offset-2'
 
 export default function HomeNavbar({ onHome = true }) {
   const { theme, isDark, toggleMode } = usePortfolioTheme()
+  const { lang, ui, nav, portfolio } = useContent()
   const [menuOpen, setMenuOpen] = useState(false)
   const headerRef = useRef(null)
   const menuButtonRef = useRef(null)
@@ -65,7 +67,7 @@ export default function HomeNavbar({ onHome = true }) {
   }, [menuOpen])
 
   const linkProps = (id) => ({
-    href: onHome ? `#${id}` : `/${LANG}/#${id}`,
+    href: onHome ? `#${id}` : `/${lang}/#${id}`,
     onClick: () => setMenuOpen(false),
     style: { color: theme.textMuted, outlineColor: theme.accent },
     onMouseEnter: (e) => {
@@ -92,7 +94,7 @@ export default function HomeNavbar({ onHome = true }) {
     >
       <div className={`${pageShellClass} flex h-[4.5rem] items-center justify-between gap-4 sm:h-20`}>
         <a
-          href={`/${LANG}/`}
+          href={`/${lang}/`}
           onClick={(e) => {
             if (!onHome) return
             e.preventDefault()
@@ -105,17 +107,17 @@ export default function HomeNavbar({ onHome = true }) {
             className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-white sm:h-11 sm:w-11 ${metaTextClass} font-bold`}
             style={{ backgroundColor: theme.accent }}
           >
-            {PORTFOLIO.shortName}
+            {portfolio.shortName}
           </div>
           <div className="min-w-0 space-y-0.5 text-left">
             <span className="block text-base font-semibold leading-tight" style={{ color: theme.text }}>
-              {PORTFOLIO.name}
+              {portfolio.name}
             </span>
             <span
               className="hidden truncate text-sm font-normal leading-tight sm:block"
               style={{ color: theme.textMuted }}
             >
-              Software Engineer
+              {ui.header.role}
             </span>
           </div>
         </a>
@@ -124,7 +126,7 @@ export default function HomeNavbar({ onHome = true }) {
           <button
             type="button"
             onClick={toggleMode}
-            aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+            aria-label={isDark ? ui.header.toLight : ui.header.toDark}
             className={`glass-button glass-button-hover flex h-10 w-10 shrink-0 items-center justify-center rounded-full ${focusRing}`}
             style={{ color: theme.text, outlineColor: theme.accent }}
           >
@@ -137,17 +139,19 @@ export default function HomeNavbar({ onHome = true }) {
             onClick={() => setMenuOpen((open) => !open)}
             aria-expanded={menuOpen}
             aria-controls="home-mobile-nav"
-            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+            aria-label={menuOpen ? ui.header.closeMenu : ui.header.openMenu}
             className={`glass-button glass-button-hover flex h-10 w-10 shrink-0 items-center justify-center rounded-full md:hidden ${focusRing}`}
             style={{ color: theme.text, outlineColor: theme.accent }}
           >
             <MenuIcon open={menuOpen} />
           </button>
 
-          <nav className="hidden items-center gap-6 md:flex lg:gap-7" aria-label="Page sections">
-            {HOME_NAV_SECTIONS.map(({ id, label }) => (
+          <LanguageSwitcher className="hidden md:block" color={theme.textMuted} activeColor={theme.text} />
+
+          <nav className="hidden items-center gap-6 md:flex lg:gap-7" aria-label={ui.header.sectionsLabel}>
+            {HOME_SECTION_IDS.map((id) => (
               <a key={id} {...linkProps(id)} className={`shrink-0 rounded uppercase transition-colors ${navLinkClass} ${focusRing}`}>
-                {label}
+                {nav[id]}
               </a>
             ))}
           </nav>
@@ -155,22 +159,24 @@ export default function HomeNavbar({ onHome = true }) {
       </div>
 
       {menuOpen && (
-        <nav
+        <div
           id="home-mobile-nav"
-          aria-label="Page sections"
           className="border-t md:hidden"
           style={{ borderColor: theme.navBorder }}
         >
+          <nav aria-label={ui.header.sectionsLabel}>
           <ul className={`${pageShellClass} flex flex-col py-2`}>
-            {HOME_NAV_SECTIONS.map(({ id, label }) => (
+            {HOME_SECTION_IDS.map((id) => (
               <li key={id}>
                 <a {...linkProps(id)} className={`block w-full rounded-lg py-3 text-left uppercase transition-colors ${navLinkClass} ${focusRing}`}>
-                  {label}
+                  {nav[id]}
                 </a>
               </li>
             ))}
           </ul>
-        </nav>
+          </nav>
+          <LanguageSwitcher className={`${pageShellClass} pb-3`} color={theme.textMuted} activeColor={theme.text} />
+        </div>
       )}
     </header>
   )

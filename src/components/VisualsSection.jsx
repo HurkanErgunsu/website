@@ -4,9 +4,11 @@ import { getSectionBackgrounds } from '../utils/theme'
 import { sectionClass } from '../utils/layout'
 import { sectionTitleClass, subtitleTextClass } from '../utils/typography'
 import ScreenshotGallery from './ScreenshotGallery'
+import { useContent } from '../i18n'
 
 export default function VisualsSection({ currentApp }) {
   const { theme } = currentApp
+  const { ui } = useContent()
   const { white } = getSectionBackgrounds(theme)
 
   return (
@@ -24,7 +26,7 @@ export default function VisualsSection({ currentApp }) {
       >
         <motion.div variants={fadeInUp} className="px-6 text-center sm:px-8">
           <h2 className={sectionTitleClass} style={{ color: theme.text }}>
-            See it in action
+            {ui.app.visualsTitle}
           </h2>
           <p
             className={`mx-auto mt-3 max-w-2xl ${subtitleTextClass}`}

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { PORTFOLIO } from '../config/appConfig'
+import { useContent } from '../i18n'
 import { fadeInUp, staggerContainer, viewportOnce } from '../utils/motion'
 import { getSectionBackgrounds } from '../utils/theme'
 import { sectionPaddedClass } from '../utils/layout'
@@ -27,16 +28,31 @@ const initialForm = {
 export function ContactFields({ source, accent, textColor, successMessage }) {
   const [form, setForm] = useState(initialForm)
   const [status, setStatus] = useState('idle')
+  const { ui } = useContent()
+  const t = ui.form
   const mailto = `mailto:${PORTFOLIO.email}`
+  const emailLink = (
+    <a href={mailto} className="underline underline-offset-2">
+      {PORTFOLIO.email}
+    </a>
+  )
+  // Strings like "Email me at {email}" become text + link.
+  const withEmail = (str) => {
+    const [before, after = ''] = str.split('{email}')
+    return (
+      <>
+        {before}
+        {emailLink}
+        {after}
+      </>
+    )
+  }
 
   if (!WEB3FORMS_KEY) {
     // No key configured: never show a form that cannot deliver.
     return (
       <p className={contentDescriptionClass} style={{ color: textColor }}>
-        Email me at{' '}
-        <a href={mailto} className="font-semibold underline underline-offset-4" style={{ color: accent }}>
-          {PORTFOLIO.email}
-        </a>
+        {withEmail(t.noForm)}
       </p>
     )
   }
@@ -114,12 +130,12 @@ export function ContactFields({ source, accent, textColor, successMessage }) {
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-4">
       <div className="grid gap-4 sm:grid-cols-2">
-        {field('firstName', 'First Name', { placeholder: 'Jane', autoComplete: 'given-name' })}
-        {field('lastName', 'Last Name', { placeholder: 'Doe', autoComplete: 'family-name' })}
+        {field('firstName', t.firstName, { placeholder: t.firstNamePlaceholder, autoComplete: 'given-name' })}
+        {field('lastName', t.lastName, { placeholder: t.lastNamePlaceholder, autoComplete: 'family-name' })}
       </div>
-      {field('email', 'Email', { type: 'email', placeholder: 'jane@example.com', autoComplete: 'email' })}
-      {field('subject', 'Subject', { placeholder: 'How can I help?' })}
-      {field('message', 'Message', { as: 'textarea', placeholder: "Tell me what's on your mind..." })}
+      {field('email', t.email, { type: 'email', placeholder: t.emailPlaceholder, autoComplete: 'email' })}
+      {field('subject', t.subject, { placeholder: t.subjectPlaceholder })}
+      {field('message', t.message, { as: 'textarea', placeholder: t.messagePlaceholder })}
 
       {/* Honeypot: hidden from people and assistive tech; bots tick it. */}
       <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} aria-hidden="true" autoComplete="off" />
@@ -132,22 +148,14 @@ export function ContactFields({ source, accent, textColor, successMessage }) {
         className="mt-2 rounded-xl px-6 py-3.5 text-sm font-semibold text-white shadow-lg transition-shadow hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60"
         style={{ backgroundColor: accent, boxShadow: `0 8px 24px ${accent}40`, outlineColor: accent }}
       >
-        {status === 'sending' ? 'Sending...' : 'Send Message'}
+        {status === 'sending' ? t.sending : t.send}
       </motion.button>
 
       <p role="status" aria-live="polite" className="text-center text-sm">
         {status === 'success' && (
-          <span className="text-emerald-600">{successMessage ?? "Thanks! I'll get back to you soon."}</span>
+          <span className="text-emerald-600">{successMessage ?? t.success}</span>
         )}
-        {status === 'error' && (
-          <span className="text-red-600">
-            Your message could not be sent. Please try again or email{' '}
-            <a href={mailto} className="underline underline-offset-2">
-              {PORTFOLIO.email}
-            </a>
-            .
-          </span>
-        )}
+        {status === 'error' && <span className="text-red-600">{withEmail(t.error)}</span>}
       </p>
     </form>
   )
@@ -155,6 +163,7 @@ export function ContactFields({ source, accent, textColor, successMessage }) {
 
 export default function ContactForm({ currentApp }) {
   const { theme, contact } = currentApp
+  const { ui } = useContent()
   const { white } = getSectionBackgrounds(theme)
 
   return (
@@ -168,10 +177,10 @@ export default function ContactForm({ currentApp }) {
       >
         <motion.div variants={fadeInUp} className="mb-8 text-center">
           <h2 className={sectionTitleClass} style={{ color: theme.text }}>
-            Get in touch
+            {ui.app.getInTouch}
           </h2>
           <p className={`mt-3 ${subtitleTextClass}`} style={{ color: theme.text }}>
-            Questions, feedback, or partnership ideas? We&apos;d love to hear from you.
+            {ui.app.getInTouchIntro}
           </p>
         </motion.div>
 

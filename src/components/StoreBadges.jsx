@@ -1,3 +1,4 @@
+import { useContent } from '../i18n'
 const BADGES = {
   appStore: '/badges/app-store.svg',
   googlePlay: '/badges/google-play.png',
@@ -19,6 +20,7 @@ const badgeSizes = {
 }
 
 function AppStoreBadge({ href, size = 'md', available = true }) {
+  const t = useContent().ui.badges
   if (!available) return null
 
   const boxClass = badgeSizes[size]?.appStore ?? badgeSizes.md.appStore
@@ -28,12 +30,12 @@ function AppStoreBadge({ href, size = 'md', available = true }) {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Download on the App Store"
+      aria-label={t.appStore}
       className={`inline-flex shrink-0 items-center justify-center transition-transform hover:scale-105 active:scale-95 ${boxClass}`}
     >
       <img
         src={BADGES.appStore}
-        alt="Download on the App Store"
+        alt={t.appStore}
         className="h-full w-full object-contain object-center"
         draggable={false}
       />
@@ -42,12 +44,13 @@ function AppStoreBadge({ href, size = 'md', available = true }) {
 }
 
 function PlayStoreBadge({ href, size = 'md', available = true, accentColor }) {
+  const t = useContent().ui.badges
   const boxClass = badgeSizes[size]?.playStore ?? badgeSizes.md.playStore
 
   const image = (
     <img
       src={BADGES.googlePlay}
-      alt="Get it on Google Play"
+      alt={t.googlePlay}
       className={`h-full w-full object-contain object-center ${available ? '' : 'opacity-40 grayscale'}`}
       draggable={false}
     />
@@ -59,7 +62,7 @@ function PlayStoreBadge({ href, size = 'md', available = true, accentColor }) {
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Get it on Google Play"
+        aria-label={t.googlePlay}
         className={`inline-flex shrink-0 items-center justify-center transition-transform hover:scale-105 active:scale-95 ${boxClass}`}
       >
         {image}
@@ -70,7 +73,7 @@ function PlayStoreBadge({ href, size = 'md', available = true, accentColor }) {
   return (
     <div className={`relative inline-flex shrink-0 ${boxClass}`}>
       <span
-        aria-label="Google Play — Coming Soon"
+        aria-label={t.googlePlaySoon}
         className={`inline-flex h-full w-full cursor-not-allowed items-center justify-center ${boxClass}`}
       >
         {image}
@@ -79,7 +82,7 @@ function PlayStoreBadge({ href, size = 'md', available = true, accentColor }) {
         className="pointer-events-none absolute -right-1 -top-2 rounded px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-white sm:text-[10px]"
         style={{ backgroundColor: accentColor }}
       >
-        Coming Soon
+        {t.comingSoon}
       </span>
     </div>
   )

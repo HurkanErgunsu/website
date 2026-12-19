@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion'
 import { PORTFOLIO } from '../../config/appConfig'
+import { fmt, useContent } from '../../i18n'
+import LanguageSwitcher from '../LanguageSwitcher'
 import { fadeInUp, staggerContainer, viewportOnce } from '../../utils/motion'
 import { footerClass, footerContainerClass, footerDividerClass } from '../../utils/layout'
 import { buttonTextClass, contentDescriptionClass, sectionTitleClass } from '../../utils/typography'
@@ -57,6 +59,7 @@ function SocialLink({ href, label, Icon }) {
 export default function HomeFooter() {
   const year = new Date().getFullYear()
   const { theme } = usePortfolioTheme()
+  const { ui, portfolio } = useContent()
 
   return (
     <footer
@@ -76,13 +79,13 @@ export default function HomeFooter() {
       >
         <motion.div variants={fadeInUp} className="max-w-2xl text-left">
           <h2 className={sectionTitleClass} style={{ color: theme.text }}>
-            Contact
+            {ui.contact.title}
           </h2>
           <p className={`mt-1.5 ${contentDescriptionClass}`} style={{ color: theme.footerText }}>
-            Based in {PORTFOLIO.location}. Open to opportunities and collaborations.
+            {fmt(ui.contact.intro, { location: portfolio.location })}
           </p>
           <p className={`mt-3 ${contentDescriptionClass}`} style={{ color: theme.text }}>
-            Email:{' '}
+            {ui.contact.emailLabel}{' '}
             <a
               href={`mailto:${PORTFOLIO.email}`}
               className="font-semibold underline underline-offset-4"
@@ -99,14 +102,14 @@ export default function HomeFooter() {
               className={`inline-flex items-center justify-center rounded-xl px-5 py-2.5 text-white shadow-lg shadow-blue-500/20 transition hover:brightness-110 ${buttonTextClass}`}
               style={{ backgroundColor: theme.accent }}
             >
-              Download CV
+              {ui.hero.downloadCv}
             </a>
             <button
               type="button"
               onClick={() => scrollToSection('projects')}
               className={`glass-button glass-button-hover inline-flex items-center justify-center rounded-xl px-5 py-2.5 ${buttonTextClass}`}
             >
-              Projects
+              {ui.contact.projectsButton}
             </button>
           </div>
         </motion.div>
@@ -131,8 +134,10 @@ export default function HomeFooter() {
             ))}
           </div>
 
+          <LanguageSwitcher color={theme.footerText} activeColor={theme.text} />
+
           <p className={contentDescriptionClass} style={{ color: theme.footerText }}>
-            &copy; {year} {PORTFOLIO.name}. All rights reserved.
+            &copy; {year} {portfolio.name}. {ui.contact.rights}
           </p>
         </motion.div>
       </motion.div>

@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion'
-import { APPS_DATA } from '../../config/appConfig'
 import { fadeInUp, staggerContainer, viewportOnce } from '../../utils/motion'
 import { pageShellClass, sectionClass } from '../../utils/layout'
 import {
@@ -10,11 +9,12 @@ import {
   sectionTitleClass,
 } from '../../utils/typography'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
-import { LANG } from '../../routes'
+import { useContent } from '../../i18n'
 
 export default function ProjectsSection({ asPage = false }) {
   const Heading = asPage ? 'h1' : 'h2'
-  const apps = Object.entries(APPS_DATA)
+  const { lang, ui, apps: appsById } = useContent()
+  const apps = Object.entries(appsById)
   const { theme } = usePortfolioTheme()
 
   return (
@@ -28,10 +28,10 @@ export default function ProjectsSection({ asPage = false }) {
       >
         <motion.div variants={fadeInUp} className="mb-5 max-w-2xl text-left sm:mb-6">
           <Heading className={sectionTitleClass} style={{ color: theme.text }}>
-            Projects
+            {ui.sections.projects}
           </Heading>
           <p className={`mt-2.5 ${contentDescriptionClass}`} style={{ color: theme.textMuted }}>
-            Indie mobile apps I designed, built, and shipped.
+            {ui.sections.projectsIntro}
           </p>
         </motion.div>
 
@@ -45,7 +45,7 @@ export default function ProjectsSection({ asPage = false }) {
                 {...(comingSoon
                   ? {}
                   : {
-                      href: `/${LANG}/projects/${key}/`,
+                      href: `/${lang}/projects/${key}/`,
                       whileHover: { y: -5, scale: 1.015 },
                     })}
                 variants={fadeInUp}
@@ -66,7 +66,7 @@ export default function ProjectsSection({ asPage = false }) {
                       className={`rounded-full border px-2.5 py-1 ${metaTextClass}`}
                       style={{ color: theme.text, borderColor: theme.chipBorder, backgroundColor: theme.chipBg }}
                     >
-                      Coming soon
+                      {ui.sections.comingSoon}
                     </span>
                   )}
                 </div>
@@ -80,7 +80,7 @@ export default function ProjectsSection({ asPage = false }) {
                   className={`glass-button mt-7 w-full rounded-xl px-4 py-2.5 text-center ${buttonTextClass} ${comingSoon ? 'opacity-60' : ''}`}
                   aria-hidden={comingSoon || undefined}
                 >
-                  {comingSoon ? 'Details soon' : 'View details'}
+                  {comingSoon ? ui.sections.detailsSoon : ui.sections.viewDetails}
                 </span>
               </Card>
             )

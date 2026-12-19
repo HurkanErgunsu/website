@@ -4,9 +4,11 @@ import { getSectionBackgrounds } from '../utils/theme'
 import { sectionPaddedClass } from '../utils/layout'
 import { sectionTitleClass, subtitleTextClass } from '../utils/typography'
 import Accordion from './Accordion'
+import { fmt, useContent } from '../i18n'
 
 export default function FaqSection({ currentApp }) {
   const { theme } = currentApp
+  const { ui } = useContent()
   const { white } = getSectionBackgrounds(theme)
 
   return (
@@ -24,10 +26,10 @@ export default function FaqSection({ currentApp }) {
       >
         <motion.div variants={fadeInUp} className="mb-8 text-center">
           <h2 className={sectionTitleClass} style={{ color: theme.text }}>
-            Frequently Asked Questions
+            {ui.app.faqTitle}
           </h2>
           <p className={`mt-3 ${subtitleTextClass}`} style={{ color: theme.text }}>
-            Quick answers to the things people ask us most about {currentApp.name}.
+            {fmt(ui.app.faqIntro, { name: currentApp.name })}
           </p>
         </motion.div>
 

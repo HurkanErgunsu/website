@@ -4,9 +4,11 @@ import { getSectionBackgrounds } from '../utils/theme'
 import { sectionClass } from '../utils/layout'
 import { sectionTitleClass, subtitleTextClass } from '../utils/typography'
 import BentoGrid from './BentoGrid'
+import { fmt, useContent } from '../i18n'
 
 export default function TldrSection({ currentApp }) {
   const { theme } = currentApp
+  const { ui } = useContent()
   const cards = currentApp.tldrCards ?? []
   const { white } = getSectionBackgrounds(theme)
 
@@ -27,14 +29,13 @@ export default function TldrSection({ currentApp }) {
       >
         <motion.div variants={fadeInUp} className="mb-8 text-center">
           <h2 className={sectionTitleClass} style={{ color: theme.text }}>
-            Why {currentApp.name}?
+            {fmt(ui.app.whyTitle, { name: currentApp.name })}
           </h2>
           <p
             className={`mx-auto mt-3 max-w-2xl ${subtitleTextClass}`}
             style={{ color: theme.text }}
           >
-            The essentials at a glance — no fluff, just what makes this app worth
-            downloading.
+            {ui.app.whyIntro}
           </p>
         </motion.div>
 

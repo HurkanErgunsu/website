@@ -8,12 +8,13 @@ import {
   metaTextClass,
   subtitleTextClass,
 } from '../../utils/typography'
-import { PORTFOLIO } from '../../config/appConfig'
+import { useContent } from '../../i18n'
 import { scrollToSection } from '../../utils/scroll'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 
 export default function PortfolioHero() {
   const { theme } = usePortfolioTheme()
+  const { ui, portfolio } = useContent()
 
   return (
     <section id="home" className="relative overflow-hidden hero-circuit">
@@ -29,10 +30,10 @@ export default function PortfolioHero() {
             <motion.div variants={fadeInUp}>
               <div className="space-y-2">
                 <h1 className={heroHeadlineClass} style={{ color: theme.text }}>
-                  {PORTFOLIO.name}
+                  {portfolio.name}
                 </h1>
                 <p className={subtitleTextClass} style={{ color: theme.textMuted }}>
-                  {PORTFOLIO.role}
+                  {portfolio.role}
                 </p>
               </div>
               <span
@@ -43,29 +44,29 @@ export default function PortfolioHero() {
                   border: `1px solid ${theme.chipBorder}`,
                 }}
               >
-                Passionate · Results-driven · Innovative
+                {ui.hero.tags}
               </span>
             </motion.div>
 
             <motion.div variants={fadeInUp} className="space-y-3">
               <p className={`max-w-xl ${contentDescriptionClass}`} style={{ color: theme.textMuted }}>
-                {PORTFOLIO.tagline}
+                {portfolio.tagline}
               </p>
               <div className="flex flex-wrap items-center justify-start gap-3">
                 <a
-                  href={PORTFOLIO.cvUrl}
+                  href={portfolio.cvUrl}
                   download
                   className={`inline-flex items-center justify-center rounded-xl px-5 py-2.5 text-white shadow-lg shadow-blue-500/20 transition hover:brightness-110 ${buttonTextClass}`}
                   style={{ backgroundColor: theme.accent }}
                 >
-                  Download CV
+                  {ui.hero.downloadCv}
                 </a>
                 <button
                   type="button"
                   onClick={() => scrollToSection('projects')}
                   className={`glass-button glass-button-hover inline-flex items-center justify-center rounded-xl px-5 py-2.5 ${buttonTextClass}`}
                 >
-                  View Projects
+                  {ui.hero.viewProjects}
                 </button>
               </div>
             </motion.div>
@@ -73,8 +74,8 @@ export default function PortfolioHero() {
 
           <motion.img
             variants={fadeInUp}
-            src={PORTFOLIO.portrait}
-            alt={PORTFOLIO.portraitAlt}
+            src={portfolio.portrait}
+            alt={portfolio.portraitAlt}
             className="ml-auto h-36 w-36 shrink-0 rounded-full object-cover object-top sm:ml-0 sm:h-44 sm:w-44 lg:h-52 lg:w-52"
             style={{ boxShadow: `0 0 0 2px ${theme.border}` }}
             draggable={false}

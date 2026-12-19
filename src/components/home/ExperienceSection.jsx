@@ -9,7 +9,7 @@ import {
   metaTextClass,
   sectionTitleClass,
 } from '../../utils/typography'
-import { PORTFOLIO } from '../../config/appConfig'
+import { useContent } from '../../i18n'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 
 function ChevronIcon({ isOpen, color }) {
@@ -123,6 +123,7 @@ function ExperienceCard({ item, theme }) {
 
 export default function ExperienceSection() {
   const { theme } = usePortfolioTheme()
+  const { ui, portfolio } = useContent()
 
   return (
     <section id="experience" className={sectionClass}>
@@ -138,11 +139,11 @@ export default function ExperienceSection() {
           className={`${sectionTitleClass} mb-5 text-left sm:mb-6`}
           style={{ color: theme.text }}
         >
-          Experience
+          {ui.sections.experience}
         </motion.h2>
 
         <div className="grid items-start gap-4 sm:grid-cols-2 sm:gap-5">
-          {PORTFOLIO.experience.map((item) => (
+          {portfolio.experience.map((item) => (
             <ExperienceCard key={item.id} item={item} theme={theme} />
           ))}
         </div>
