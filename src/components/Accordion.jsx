@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion } from 'framer-motion'
 import { getSectionBackgrounds } from '../utils/theme'
 import { contentDescriptionClass, contentTitleClass } from '../utils/typography'
 
@@ -28,7 +28,9 @@ function ChevronIcon({ isOpen, color }) {
   )
 }
 
-function AccordionItem({ question, answer, isOpen, onToggle, theme, cardBg }) {
+function AccordionItem({ id, question, answer, isOpen, onToggle, theme, cardBg }) {
+  const buttonId = `${id}-q`
+  const panelId = `${id}-a`
   const activeBg = `${theme.primary}0A`
   const activeBorder = `${theme.primary}1A`
   const activeText = theme.primary
@@ -41,9 +43,12 @@ function AccordionItem({ question, answer, isOpen, onToggle, theme, cardBg }) {
         borderColor: isOpen ? activeBorder : undefined,
       }}
     >
+      <h3>
       <button
+        id={buttonId}
         type="button"
         onClick={onToggle}
+        aria-controls={panelId}
         className={`flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition-colors sm:px-7 ${
           isOpen ? '' : 'hover:bg-black/[0.02]'
         }`}
@@ -66,29 +71,27 @@ function AccordionItem({ question, answer, isOpen, onToggle, theme, cardBg }) {
           <ChevronIcon isOpen={isOpen} color={isOpen ? activeText : theme.primary} />
         </span>
       </button>
+      </h3>
 
-      <AnimatePresence initial={false}>
-        {isOpen && (
-          <motion.div
-            key="content"
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden"
-            style={{ backgroundColor: 'transparent' }}
-          >
-            <p
-              className={`px-6 pb-6 sm:px-7 sm:pb-7 ${contentDescriptionClass}`}
-              style={{
-                color: isOpen ? theme.text : theme.textMuted,
-              }}
-            >
-              {answer}
-            </p>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* Always rendered so answers are in the static HTML; collapsed ones are inert. */}
+      <motion.div
+        id={panelId}
+        role="region"
+        aria-labelledby={buttonId}
+        inert={!isOpen}
+        initial={false}
+        animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}
+        transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+        className="overflow-hidden"
+        style={{ backgroundColor: 'transparent' }}
+      >
+        <p
+          className={`px-6 pb-6 sm:px-7 sm:pb-7 ${contentDescriptionClass}`}
+          style={{ color: theme.text }}
+        >
+          {answer}
+        </p>
+      </motion.div>
     </div>
   )
 }
@@ -103,6 +106,7 @@ export default function Accordion({ currentApp, items }) {
       {items.map((item, index) => (
         <AccordionItem
           key={item.question}
+          id={`faq-${index}`}
           question={item.question}
           answer={item.answer}
           isOpen={openIndex === index}

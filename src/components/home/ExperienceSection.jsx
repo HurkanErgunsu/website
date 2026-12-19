@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { motion } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../../utils/motion'
 import { pageShellClass, sectionClass } from '../../utils/layout'
 import {
@@ -89,30 +89,26 @@ function ExperienceCard({ item, theme }) {
               {item.description}
             </p>
 
-            <AnimatePresence initial={false}>
-              {isOpen && (
-                <motion.ul
-                  key="details"
-                  initial={{ height: 0, opacity: 0 }}
-                  animate={{ height: 'auto', opacity: 1 }}
-                  exit={{ height: 0, opacity: 0 }}
-                  transition={{ duration: 0.28, ease: 'easeInOut' }}
-                  className={`mt-2 space-y-1.5 overflow-hidden ${contentDescriptionClass}`}
-                  style={{ color: theme.textMuted }}
-                >
-                  {item.details.map((detail) => (
-                    <li key={detail.slice(0, 40)} className="flex gap-2">
-                      <span
-                        className="mt-2 h-1 w-1 shrink-0 rounded-full"
-                        style={{ backgroundColor: theme.textMuted }}
-                        aria-hidden="true"
-                      />
-                      <span>{detail}</span>
-                    </li>
-                  ))}
-                </motion.ul>
-              )}
-            </AnimatePresence>
+            {/* Always rendered so the details are in the static HTML. */}
+            <motion.ul
+                initial={false}
+                animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}
+                aria-hidden={!isOpen}
+                transition={{ duration: 0.28, ease: 'easeInOut' }}
+                className={`mt-2 space-y-1.5 overflow-hidden ${contentDescriptionClass}`}
+                style={{ color: theme.textMuted }}
+              >
+                {item.details.map((detail) => (
+                  <li key={detail.slice(0, 40)} className="flex gap-2">
+                    <span
+                      className="mt-2 h-1 w-1 shrink-0 rounded-full"
+                      style={{ backgroundColor: theme.textMuted }}
+                      aria-hidden="true"
+                    />
+                    <span>{detail}</span>
+                  </li>
+                ))}
+              </motion.ul>
           </div>
         </div>
         <ChevronIcon isOpen={isOpen} color={theme.textMuted} />
