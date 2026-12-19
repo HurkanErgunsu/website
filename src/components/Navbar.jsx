@@ -12,9 +12,6 @@ export default function Navbar({ currentApp }) {
 
   return (
     <motion.nav
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 0.5 }}
       className="sticky top-0 z-50 w-full border-b border-white/50 bg-white/55 shadow-sm shadow-black/[0.04] backdrop-blur-2xl backdrop-saturate-200 supports-[backdrop-filter]:bg-white/45"
     >
       <div className={`${pageShellClass} grid h-[80px] grid-cols-[1fr_auto_1fr] items-center gap-4`}>
