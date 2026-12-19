@@ -96,12 +96,13 @@
       "projectsDescription": "Indie-Apps für iOS und Android von Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF und Planly – WaterSync folgt bald.",
       "privacyDescription": "Datenschutzerklärung für die App {app} von Turan Hürkan Ergünsu.",
       "termsDescription": "Nutzungsbedingungen für die App {app} von Turan Hürkan Ergünsu.",
-      "breadcrumb": "Brotkrumen-Navigation"
+      "breadcrumb": "Brotkrumen-Navigation",
+      "lastUpdated": "Zuletzt aktualisiert: {date}"
     }
   },
   "portfolio": {
     "role": "Student der Technischen Informatik | Web- & Mobile-App-Entwickler",
-    "tagline": "Student der Technischen Informatik an der Leibniz Universität Hannover, der Software entwickelt und eigene Apps veröffentlicht. Mein Schwerpunkt liegt auf Mobile- und Cross-Platform-Entwicklung mit sauberer Architektur. Mich treiben nutzerzentrierte, performante und skalierbare Produkte an.",
+    "tagline": "Mein Schwerpunkt liegt auf Mobile- und Cross-Platform-Entwicklung mit sauberer Architektur. Mich treiben nutzerzentrierte, performante und skalierbare Produkte an.",
     "location": "Hannover, Deutschland",
     "logoAlt": "Turan Hürkan Ergünsu",
     "portraitAlt": "Porträt von Turan Hürkan Ergünsu",
@@ -222,7 +223,8 @@
           ]
         }
       ]
-    }
+    },
+    "bio": "Turan Hürkan Ergünsu studiert Technische Informatik an der Leibniz Universität Hannover, lebt in Hannover und entwickelt und veröffentlicht eigene iOS- und Android-Apps."
   },
   "nav": {
     "experience": "Erfahrung",
@@ -255,8 +257,7 @@
               "accent": false
             }
           ]
-        ],
-        "description": "Vier smarte Messmodi, Kalibrierung und haptisches Feedback, sobald alles im Lot ist. Beschleunigungssensor und Gyroskop arbeiten zusammen – ohne Konto, ohne Internet, einfach genaue Ergebnisse, überall."
+        ]
       },
       "trustLine": "★ 4,8 Bewertung im App Store • Jetzt bei Google Play • 100 % sicher & offline",
       "visualsDescription": "Wisch dich durch echte App-Screens – präzises Nivellieren, Kalibrierung und alle Modi in einem durchdachten Offline-first-Erlebnis.",
@@ -312,7 +313,8 @@
       "screenshotLabels": [
         "Startseite",
         "Einstellungen"
-      ]
+      ],
+      "whatIs": "Precise Bubble Level ist eine Wasserwaagen-App für iOS und Android. Sie bietet vier Messmodi – XY-Quadrat, horizontale Libelle, vertikale Libelle und ein All-in-one-Cockpit – und kombiniert Beschleunigungssensor und Gyroskop mit Kalibrierung, Achsensperre und haptischem Feedback, sobald alles im Lot ist. Sie funktioniert komplett offline und ohne Konto; ein einmaliges Upgrade entfernt die Werbung."
     },
     "pdf-converter": {
       "name": "File2PDF: PDF Converter",
@@ -337,8 +339,7 @@
               "accent": false
             }
           ]
-        ],
-        "description": "Scanne Belege, wähle Bilder aus deiner Galerie oder importiere Word- und Excel-Dateien. Seiten zusammenführen, Format wählen und exportieren – alles wird lokal auf deinem Gerät verarbeitet. Deine Dateien verlassen nie dein Smartphone."
+        ]
       },
       "trustLine": "100 % Verarbeitung auf dem Gerät • Deine Dateien verlassen nie dein Smartphone",
       "visualsDescription": "Wisch dich durch echte App-Screens – Dokumente importieren, Seiten bearbeiten und exportieren in einem schnellen Ablauf direkt auf dem Gerät.",
@@ -402,7 +403,8 @@
         "Export",
         "Teilen & Speichern",
         "Exportqualität"
-      ]
+      ],
+      "whatIs": "File2PDF: PDF Converter ist eine App, die Fotos, Scans und Dokumente in PDFs umwandelt. Sie übernimmt Kameraaufnahmen, Bilder aus der Galerie sowie Word-, Excel-, PowerPoint-, Text- und Bilddateien, lässt dich Seiten zusammenführen und neu anordnen und exportiert mit gewählter Seitengröße, Rändern und Qualität. Alles wird auf dem Gerät verarbeitet; Plus hebt die Grenzen der Gratisversion auf."
     },
     "planner": {
       "name": "Planly: Smart Planner",
@@ -427,8 +429,7 @@
               "accent": false
             }
           ]
-        ],
-        "description": "Tagesaufgaben, Kalenderplanung, smarte Erinnerungen und Homescreen-Widgets in einem schönen Planer. Deine Daten werden verschlüsselt auf deinem Gerät gespeichert – mit optionalem iCloud-Backup und Cloud-Synchronisierung."
+        ]
       },
       "trustLine": "Verschlüsselt auf deinem Gerät • Erinnerungen für Morgenüberblick & Tagesrückblick",
       "visualsDescription": "Wisch dich durch echte App-Screens – Tagesplanung, Kalenderplanung und smarte Erinnerungen in einem durchdachten Planer.",
@@ -493,7 +494,8 @@
         "Tagesplaner",
         "Kalender",
         "Einstellungen"
-      ]
+      ],
+      "whatIs": "Planly: Smart Planner ist eine Planer-App für Aufgaben und Termine. Sie verbindet eine Tagesansicht mit Fortschrittsanzeige, einen Kalender, Kategorien, zeitgesteuerte Erinnerungen mit Morgenüberblick und Tagesrückblick sowie Widgets für den Homescreen. Die Daten werden verschlüsselt auf dem Gerät gespeichert, optional mit iCloud-Backup und Cloud-Sync. Plus schaltet unbegrenzte Aufgaben und Planung frei."
     },
     "water-sync": {
       "name": "WaterSync: Water Tracker",
@@ -514,8 +516,7 @@
               "accent": true
             }
           ]
-        ],
-        "description": "Schluss mit Rätselraten, wann du trinken solltest. WaterSync stimmt deine Flüssigkeitszufuhr auf die biologischen Phasen Morgen, Nachmittag und Abend ab – so bleibst du tagsüber konzentriert und schützt deinen Schlaf, wenn das Melatonin ansteigt."
+        ]
       },
       "trustLine": "Wissenschaftlich fundierte Zeitfenster • Nettobilanz aus Wasser, Tee & Kaffee • iOS & Android",
       "visualsDescription": "Wisch dich durch echte App-Screens – Tagesfortschritt, zirkadiane Zeitfenster, Statistiken und Einstellungen in einem aufgeräumten Trink-Tracker.",
@@ -576,7 +577,8 @@
         "Heute",
         "Statistiken",
         "Einstellungen"
-      ]
+      ],
+      "whatIs": "WaterSync: Water Tracker ist eine kommende Trink-App, die Erinnerungen an die Tageszeit koppelt. Sie teilt den Tag passend zu deinem Schlaf-Wach-Rhythmus in Morgen-, Nachmittags- und Abendfenster ein, rechnet Wasser, Tee und Kaffee in eine Netto-Flüssigkeitsbilanz ein und zeigt Auswertungen von Tag bis Jahr. Sie ist kein Medizinprodukt und gibt keine medizinischen Ratschläge."
     }
   }
 }

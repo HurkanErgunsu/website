@@ -67,7 +67,7 @@ export default function Hero({ currentApp }) {
           className={`mt-5 max-w-[680px] ${subtitleTextClass}`}
           style={{ color: theme.text }}
         >
-          {hero?.description ?? currentApp.slogan}
+          {currentApp.whatIs}
         </motion.p>
 
         <motion.div

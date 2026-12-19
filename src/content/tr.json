@@ -96,12 +96,13 @@
       "projectsDescription": "Turan Hürkan Ergünsu'nun iOS ve Android uygulamaları: Precise Bubble Level, File2PDF ve Planly – WaterSync yakında geliyor.",
       "privacyDescription": "Turan Hürkan Ergünsu tarafından geliştirilen {app} mobil uygulamasının gizlilik politikası.",
       "termsDescription": "Turan Hürkan Ergünsu tarafından geliştirilen {app} mobil uygulamasının kullanım koşulları.",
-      "breadcrumb": "Sayfa konumu"
+      "breadcrumb": "Sayfa konumu",
+      "lastUpdated": "Son güncelleme: {date}"
     }
   },
   "portfolio": {
     "role": "Teknik Bilgisayar Bilimleri Öğrencisi | Web ve Mobil Uygulama Geliştirici",
-    "tagline": "Leibniz University Hannover'da Teknik Bilgisayar Bilimleri öğrencisiyim; yazılım geliştiriyor ve kendi uygulamalarımı yayınlıyorum. Temiz mimariyle mobil ve platformlar arası geliştirmeye odaklanıyorum. Kullanıcı odaklı, yüksek performanslı ve ölçeklenebilir ürünler beni motive ediyor.",
+    "tagline": "Temiz mimariyle mobil ve platformlar arası geliştirmeye odaklanıyorum. Kullanıcı odaklı, yüksek performanslı ve ölçeklenebilir ürünler beni motive ediyor.",
     "location": "Hannover, Almanya",
     "logoAlt": "Turan Hürkan Ergünsu",
     "portraitAlt": "Turan Hürkan Ergünsu'nun portresi",
@@ -222,7 +223,8 @@
           ]
         }
       ]
-    }
+    },
+    "bio": "Turan Hürkan Ergünsu, Hannover'da yaşayan, Leibniz Universität Hannover'da Teknik Bilgisayar Bilimleri okuyan ve kendi iOS ve Android uygulamalarını geliştirip yayınlayan bir yazılımcıdır."
   },
   "nav": {
     "experience": "Deneyim",
@@ -255,8 +257,7 @@
               "accent": false
             }
           ]
-        ],
-        "description": "Dört akıllı ölçüm modu, kalibrasyon ve tam düzlüğü yakaladığında dokunsal geri bildirim. İvmeölçer ve jiroskop verileri birleştirilir — hesap yok, internet yok, her yerde sadece doğru sonuçlar."
+        ]
       },
       "trustLine": "★ App Store'da 4,8 puan • Artık Google Play'de • %100 Güvenli ve Çevrimdışı",
       "visualsDescription": "Gerçek uygulama ekranlarına göz at — hassas ölçüm, kalibrasyon ve tüm modlar, çevrimdışı öncelikli, özenle tasarlanmış bir deneyimde.",
@@ -312,7 +313,8 @@
       "screenshotLabels": [
         "Ana Sayfa",
         "Ayarlar Sayfası"
-      ]
+      ],
+      "whatIs": "Precise Bubble Level, iOS ve Android için bir su terazisi uygulamasıdır. XY kare, yatay tüp, dikey tüp ve hepsi bir arada kokpit olmak üzere dört ölçüm modu sunar; ivmeölçer ve jiroskop verilerini kalibrasyon, eksen kilidi ve tam düzlükte titreşimli geri bildirimle birleştirir. Hesap gerektirmeden tamamen çevrimdışı çalışır; tek seferlik bir yükseltme reklamları kaldırır."
     },
     "pdf-converter": {
       "name": "File2PDF: PDF Converter",
@@ -337,8 +339,7 @@
               "accent": false
             }
           ]
-        ],
-        "description": "Fişleri tara, galeriden görsel seç ya da Word ve Excel dosyalarını içe aktar. Sayfaları birleştir, formatı seç ve dışa aktar — her şey cihazında yerel olarak işlenir. Dosyaların telefonundan asla çıkmaz."
+        ]
       },
       "trustLine": "%100 Cihaz İçi İşleme • Dosyaların telefonundan asla çıkmaz",
       "visualsDescription": "Gerçek uygulama ekranlarına göz at — belge içe aktarma, sayfa düzenleme ve dışa aktarma, hızlı ve cihaz içi bir iş akışında.",
@@ -402,7 +403,8 @@
         "Dışa Aktar",
         "Paylaş ve Kaydet",
         "Dışa Aktarma Kalitesi"
-      ]
+      ],
+      "whatIs": "File2PDF: PDF Converter, fotoğrafları, taramaları ve belgeleri PDF'ye dönüştüren bir mobil uygulamadır. Kamera çekimlerini, galeri görsellerini ve Word, Excel, PowerPoint, metin ve görsel dosyalarını içe aktarır; sayfaları birleştirip yeniden sıralamanı sağlar ve seçtiğin sayfa boyutu, kenar boşluğu ve kaliteyle dışa aktarır. Tüm dönüştürme cihazda yapılır; Plus ücretsiz sürümün sınırlarını kaldırır."
     },
     "planner": {
       "name": "Planly: Smart Planner",
@@ -427,8 +429,7 @@
               "accent": false
             }
           ]
-        ],
-        "description": "Günlük görevler, takvim planlama, akıllı hatırlatıcılar ve ana ekran widget'ları tek bir şık planlayıcıda. Verilerin şifrelenir ve cihazında saklanır — isteğe bağlı iCloud yedeklemesi ve bulut senkronizasyonu ile."
+        ]
       },
       "trustLine": "Cihazında şifreli • Sabah özeti ve günlük değerlendirme hatırlatıcıları",
       "visualsDescription": "Gerçek uygulama ekranlarına göz at — günlük planlama, takvim planlama ve akıllı hatırlatıcılar, özenle tasarlanmış bir planlayıcı deneyiminde.",
@@ -493,7 +494,8 @@
         "Bugünün Planı",
         "Takvim",
         "Ayarlar"
-      ]
+      ],
+      "whatIs": "Planly: Smart Planner, görevler ve etkinlikler için günlük bir planlayıcı uygulamasıdır. İlerleme takibi olan bir bugün görünümünü, takvimi, kategori etiketlerini, sabah özeti ve akşam değerlendirmesi içeren zamanlı hatırlatıcıları ve ana ekran widget'larını bir araya getirir. Veriler şifrelenerek cihazda saklanır; isteğe bağlı iCloud yedeklemesi ve bulut senkronizasyonu vardır. Plus sınırsız görev ve planlama sunar."
     },
     "water-sync": {
       "name": "WaterSync: Water Tracker",
@@ -514,8 +516,7 @@
               "accent": true
             }
           ]
-        ],
-        "description": "Ne zaman su içeceğini tahmin etmeye son. WaterSync sıvı alımını Sabah, Öğleden Sonra ve Akşam biyolojik evreleriyle uyumlu hale getirir — böylece gün boyunca zinde kalırsın, melatonin yükselirken de uykunu korursun."
+        ]
       },
       "trustLine": "Bilimsel temelli zaman aralıkları • Su, çay ve kahve için net denge • iOS ve Android",
       "visualsDescription": "Gerçek uygulama ekranlarına göz at — günlük ilerleme, sirkadiyen zaman aralıkları, analizler ve ayarlar, sade bir su takibi deneyiminde.",
@@ -576,7 +577,8 @@
         "Bugün",
         "Analizler",
         "Ayarlar"
-      ]
+      ],
+      "whatIs": "WaterSync: Water Tracker, su içme hatırlatmalarını günün saatine bağlayan, yakında çıkacak bir uygulamadır. Günü uyku-uyanıklık döngüne göre sabah, öğleden sonra ve akşam pencerelerine ayırır; su, çay ve kahveyi net sıvı dengesine katar ve günlükten yıllığa raporlar gösterir. Tıbbi bir cihaz değildir ve tıbbi tavsiye vermez."
     }
   }
 }

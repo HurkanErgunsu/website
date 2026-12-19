@@ -49,6 +49,9 @@ export default function PortfolioHero() {
             </motion.div>
 
             <motion.div variants={fadeInUp} className="space-y-3">
+              <p className={`max-w-xl ${contentDescriptionClass}`} style={{ color: theme.text }}>
+                {portfolio.bio}
+              </p>
               <p className={`max-w-xl ${contentDescriptionClass}`} style={{ color: theme.textMuted }}>
                 {portfolio.tagline}
               </p>
