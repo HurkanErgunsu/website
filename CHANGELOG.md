@@ -1,5 +1,12 @@
 # Changelog
 
+## Phase 4 — Technical SEO (2026-12-19)
+- Every page has a unique title (≤ 60 chars) and meta description (≤ 155), canonical, Open Graph (incl. 1200×630 image, locale and alternates), Twitter card and theme-color. The build fails if a limit is broken.
+- OG images, `favicon.ico` and manifest icons are generated at build time (`scripts/assets.mjs`, sharp).
+- `robots.txt` allows all crawlers, AI crawlers named explicitly; `sitemap.xml` lists all 39 pages with hreflang alternates and lastmod from git.
+- iOS Smart App Banner on app pages with an App Store id.
+- Breadcrumbs on the projects, app and legal pages.
+
 ## Phase 3 — English, German, Turkish (2026-12-19)
 - All copy moved to `src/content/{en,de,tr}.json` and `src/content/legal/{lang}/`; components hold no hard-coded text. Each page loads only its own language.
 - Every page exists under `/en/`, `/de/` and `/tr/` with correct `<html lang>`, self-canonical and hreflang alternates (+ `x-default` → English).
