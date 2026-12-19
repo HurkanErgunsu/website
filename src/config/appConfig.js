@@ -3,6 +3,7 @@
 import bubbleLevelLogo from '../assets/bubble-level.png';
 import pdfConverterLogo from '../assets/pdf-converter-logo.png';
 import plannerIcon from '../assets/planner-icon.png';
+import waterSyncIcon from '../assets/water-sync-icon.png';
 import portraitPhoto from '../assets/portrait.jpg';
 import portfolioLogo from '../assets/portfolio-logo.svg';
 
@@ -513,6 +514,123 @@ export const APPS_DATA = {
         question: 'How can I contact support?',
         answer:
           'Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. You can also use Get Help in Settings.',
+      },
+    ],
+    contact: {
+      submitEndpoint: '',
+      successMessage: "Thanks! We'll get back to you soon.",
+    },
+  },
+
+  'water-tracker': {
+    id: 'water-tracker',
+    name: 'WaterSync: Water Tracker',
+    shortName: 'WaterSync',
+    slogan:
+      'Circadian hydration tracker — sync fluid intake with your biological clock to boost focus and protect sleep.',
+    hero: {
+      badge: 'WaterSync is now on iOS & Android!',
+      headline: [
+        [
+          { text: 'Master daily hydration', accent: false },
+        ],
+        [
+          { text: 'with your circadian rhythm.', accent: true },
+        ],
+      ],
+      description:
+        'Stop guessing when to drink. WaterSync aligns fluid intake with Morning, Afternoon, and Evening biological phases — so you stay sharp by day and protect sleep as melatonin rises.',
+    },
+    trustLine: 'Science-backed windows • Water, tea & coffee net balance • iOS & Android',
+    visualsDescription:
+      'Swipe through real app screens — daily progress, circadian windows, analytics, and settings in a clean hydration experience.',
+    stores: { ios: true, android: true },
+    footerDescription:
+      'Circadian hydration tracking with smart drinking windows, beverage net balance, and long-term analytics — on iOS and Android.',
+    logo: waterSyncIcon,
+    logoAlt: 'WaterSync: Water Tracker app icon',
+    theme: {
+      primary: '#2F80ED',
+      primaryLight: '#56A0FF',
+      primaryDark: '#1D5FC4',
+      background: '#EEF5FC',
+      surface: '#FFFFFF',
+      text: '#0F172A',
+      textMuted: '#64748B',
+      footerBg: '#0B1220',
+      footerText: '#94A3B8',
+    },
+    links: {
+      // TODO: replace with live store URLs when available
+      appStore: '',
+      playStore: '',
+      privacyPolicy: '/apps/water-tracker/privacy/index.html',
+      termsOfService: '/apps/water-tracker/terms/index.html',
+      tiktok: null,
+      instagram: null,
+      facebook: null,
+    },
+    screenshots: [
+      { id: 1, label: 'Today', src: '/apps/water-tracker/screenshots/1.jpg', color: 'from-sky-400 to-blue-600', framed: true },
+      { id: 2, label: 'Analytics', src: '/apps/water-tracker/screenshots/2.png', color: 'from-blue-500 to-indigo-600', framed: true },
+      { id: 3, label: 'Settings', src: '/apps/water-tracker/screenshots/3.png', color: 'from-cyan-500 to-blue-700', framed: true },
+    ],
+    tldrCards: [
+      {
+        icon: '🕐',
+        title: 'Smart Drinking Windows',
+        description:
+          'Personalized Morning, Afternoon, and Evening windows that adapt to your sleep-wake cycle instead of treating every hour the same.',
+      },
+      {
+        icon: '🧬',
+        title: 'Circadian Optimization',
+        description:
+          'Hydration insights that account for circadian rhythm and melatonin rise — measured evening sipping to protect sleep architecture.',
+      },
+      {
+        icon: '📊',
+        title: 'Deep Analytics',
+        description:
+          'Daily, weekly, monthly, and yearly reports across water, tea, and coffee — with true net fluid balance using beverage coefficients.',
+      },
+      {
+        icon: '⚙️',
+        title: 'Custom Goals & Themes',
+        description:
+          'Configure daily goals, notifications, and Light/Dark themes to match your lifestyle.',
+      },
+    ],
+    faq: [
+      {
+        question: 'What makes WaterSync different from generic water trackers?',
+        answer:
+          'Generic reminders treat every hour the same. WaterSync divides your day into biological phases and adjusts guidance as melatonin rises, helping prevent afternoon crashes and late-night sleep disruption.',
+      },
+      {
+        question: 'Does WaterSync only count plain water?',
+        answer:
+          'No. It factors hydration coefficients for beverages like tea and coffee so your net fluid balance reflects more than water alone.',
+      },
+      {
+        question: 'Can I customize goals and notifications?',
+        answer:
+          'Yes. Set your daily goal, notification preferences, and switch between Light and Dark themes from Settings.',
+      },
+      {
+        question: 'Is WaterSync medical advice?',
+        answer:
+          'No. Content and features are for informational purposes only and do not constitute professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional before making health-related decisions.',
+      },
+      {
+        question: 'Where can I find Privacy Policy and Terms?',
+        answer:
+          'Open Privacy or Terms of Use from the app Settings, or visit the legal links on this page. App Store downloads also follow Apple’s Standard EULA.',
+      },
+      {
+        question: 'How can I contact support?',
+        answer:
+          'Email us at ergunsu.apps@gmail.com with your device model and a short description of the issue. You can also use Get Help in Settings.',
       },
     ],
     contact: {
