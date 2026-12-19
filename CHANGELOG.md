@@ -1,5 +1,14 @@
 # Changelog
 
+## Phase 6 — Performance and GDPR (2026-12-19)
+- Inter is self-hosted (WOFF2, latin + latin-ext); nothing loads from Google or any other third party.
+- Images are generated as AVIF + WebP at two sizes (about 9 MB of originals → 0.9 MB of variants) and lazy-loaded with explicit dimensions.
+- framer-motion loads its animation engine lazily; main JS bundle 119 → 76 kB gzipped. Each page preloads its language file.
+- Removed the blur behind glass cards and buttons (invisible on a flat background, very slow on phones).
+- Lighthouse (mobile, local): Performance 95–98 on home and app pages, 100 on legal pages; Accessibility, Best Practices and SEO 100.
+- Colour contrast fixed to WCAG AA with darker text shades of each brand colour.
+- New Impressum (`/{lang}/imprint/`) and website privacy policy (`/{lang}/privacy/`): REVIEW REQUIRED, not legal advice; address and VAT ID still TODO.
+
 ## Phase 5 — Structured data, llms.txt, answer-first copy (2026-12-19)
 - JSON-LD `@graph` on every page: Person/WebSite/ProfilePage on home, MobileApplication + FAQPage + BreadcrumbList on app pages, WebPage + BreadcrumbList on projects and legal pages. The build checks it parses and only marks up visible text.
 - `/llms.txt` (llmstxt.org format, links in all three languages) and `/llms-full.txt` (plain-text English content).
