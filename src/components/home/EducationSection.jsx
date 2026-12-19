@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../../utils/motion'
 import { pageShellClass, sectionClass } from '../../utils/layout'
 import {
@@ -13,7 +13,7 @@ import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 
 function EducationCard({ item, theme }) {
   return (
-    <motion.article variants={fadeInUp} className="glass-panel rounded-2xl p-5">
+    <m.article variants={fadeInUp} className="glass-panel rounded-2xl p-5">
       <div className="space-y-5">
         <div>
           <h4 className={contentTitleClass} style={{ color: theme.text }}>
@@ -38,7 +38,7 @@ function EducationCard({ item, theme }) {
           </p>
         )}
       </div>
-    </motion.article>
+    </m.article>
   )
 }
 
@@ -48,22 +48,22 @@ export default function EducationSection() {
 
   return (
     <section id="education" className={sectionClass}>
-      <motion.div
+      <m.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={viewportOnce}
         className={pageShellClass}
       >
-        <motion.h2
+        <m.h2
           variants={fadeInUp}
           className={`${sectionTitleClass} mb-5 text-left sm:mb-6`}
           style={{ color: theme.text }}
         >
           {ui.sections.education}
-        </motion.h2>
+        </m.h2>
 
-        <motion.div variants={fadeInUp} className="space-y-3">
+        <m.div variants={fadeInUp} className="space-y-3">
           <h3 className={`${metaTextClass} uppercase tracking-[0.1em]`} style={{ color: theme.textMuted }}>
             {ui.sections.academic}
           </h3>
@@ -72,9 +72,9 @@ export default function EducationSection() {
               <EducationCard key={item.id} item={item} theme={theme} />
             ))}
           </div>
-        </motion.div>
+        </m.div>
 
-        <motion.div variants={fadeInUp} className="mt-10 space-y-3 sm:mt-12">
+        <m.div variants={fadeInUp} className="mt-10 space-y-3 sm:mt-12">
           <h3 className={`${metaTextClass} uppercase tracking-[0.1em]`} style={{ color: theme.textMuted }}>
             {ui.sections.languageCourses}
           </h3>
@@ -83,8 +83,8 @@ export default function EducationSection() {
               <EducationCard key={item.id} item={item} theme={theme} />
             ))}
           </div>
-        </motion.div>
-      </motion.div>
+        </m.div>
+      </m.div>
     </section>
   )
 }

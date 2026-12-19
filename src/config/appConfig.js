@@ -1,17 +1,10 @@
 // Non-text configuration. All user-facing copy lives in src/content/{lang}.json.
-
-import bubbleLevelLogo from '../assets/bubble-level.png'
-import pdfConverterLogo from '../assets/pdf-converter-logo.png'
-import plannerIcon from '../assets/planner-icon.png'
-import waterSyncIcon from '../assets/water-sync-icon.png'
-import portraitPhoto from '../assets/portrait.jpg'
-import portfolioLogo from '../assets/portfolio-logo.svg'
+// Image paths are bases: scripts/images.mjs builds {base}-{width}.{avif,webp} from src/images/.
 
 export const PORTFOLIO = {
   name: "Turan Hürkan Ergünsu",
   shortName: "THE",
-  logo: portfolioLogo,
-  portrait: portraitPhoto,
+  portrait: "/img/portrait",
   cvUrl: "/cv/turan-hurkan-ergunsu-cv.pdf",
   email: "hurkan.ergunsu@gmail.com",
   phone: "+49 176 21822471",
@@ -42,6 +35,7 @@ export const HOME_THEMES = {
     footerBg: "#070a0e",
     footerText: "#8b95a5",
     accent: "#3b82f6",
+    accentSolid: "#2563eb", // fill behind white text (AA 5.2:1)
     accentHover: "#60a5fa",
     navBg: "rgba(11, 15, 20, 0.42)",
     navBorder: "rgba(255,255,255,0.12)",
@@ -57,6 +51,7 @@ export const HOME_THEMES = {
     footerBg: "#e8edf4",
     footerText: "#64748b",
     accent: "#2563eb",
+    accentSolid: "#2563eb", // fill behind white text (AA 5.2:1)
     accentHover: "#1d4ed8",
     navBg: "rgba(255, 255, 255, 0.48)",
     navBorder: "rgba(15,23,42,0.1)",
@@ -74,9 +69,10 @@ export const APPS_DATA = {
       ios: true,
       android: true
     },
-    logo: bubbleLevelLogo,
+    logo: "/img/icons/bubble-level",
     theme: {
       primary: "#4ADE80",
+      primaryText: "#177F3D", // darkest-needed shade of primary for text / white-on-colour (WCAG AA 4.5:1)
       primaryLight: "#86EFAC",
       primaryDark: "#22C55E",
       background: "#F2F2F7",
@@ -96,12 +92,12 @@ export const APPS_DATA = {
     screenshots: [
       {
         id: 1,
-        src: "/apps/bubble-level/screenshots/1.png",
+        src: "/img/screenshots/bubble-level/1",
         color: "from-slate-700 to-slate-900"
       },
       {
         id: 2,
-        src: "/apps/bubble-level/screenshots/2.png",
+        src: "/img/screenshots/bubble-level/2",
         color: "from-emerald-600 to-green-800"
       }
     ]
@@ -114,9 +110,10 @@ export const APPS_DATA = {
       ios: true,
       android: false
     },
-    logo: pdfConverterLogo,
+    logo: "/img/icons/pdf-converter",
     theme: {
       primary: "#e90000",
+      primaryText: "#DF0000", // darkest-needed shade of primary for text / white-on-colour (WCAG AA 4.5:1)
       primaryLight: "#ED2224",
       primaryDark: "#911517",
       background: "#F2F2F7",
@@ -136,32 +133,32 @@ export const APPS_DATA = {
     screenshots: [
       {
         id: 1,
-        src: "/apps/pdf-converter/screenshots/1.png",
+        src: "/img/screenshots/pdf-converter/1",
         color: "from-red-500 to-red-800"
       },
       {
         id: 2,
-        src: "/apps/pdf-converter/screenshots/2.png",
+        src: "/img/screenshots/pdf-converter/2",
         color: "from-red-600 to-rose-900"
       },
       {
         id: 3,
-        src: "/apps/pdf-converter/screenshots/3.png",
+        src: "/img/screenshots/pdf-converter/3",
         color: "from-rose-600 to-red-900"
       },
       {
         id: 4,
-        src: "/apps/pdf-converter/screenshots/4.png",
+        src: "/img/screenshots/pdf-converter/4",
         color: "from-red-500 to-red-700"
       },
       {
         id: 5,
-        src: "/apps/pdf-converter/screenshots/5.png",
+        src: "/img/screenshots/pdf-converter/5",
         color: "from-red-600 to-red-800"
       },
       {
         id: 6,
-        src: "/apps/pdf-converter/screenshots/6.png",
+        src: "/img/screenshots/pdf-converter/6",
         color: "from-rose-500 to-red-800"
       }
     ]
@@ -174,9 +171,10 @@ export const APPS_DATA = {
       ios: true,
       android: false
     },
-    logo: plannerIcon,
+    logo: "/img/icons/planner",
     theme: {
       primary: "#4FACFE",
+      primaryText: "#016ECF", // darkest-needed shade of primary for text / white-on-colour (WCAG AA 4.5:1)
       primaryLight: "#7B8CFF",
       primaryDark: "#6366f1",
       background: "#F2F2F7",
@@ -196,17 +194,17 @@ export const APPS_DATA = {
     screenshots: [
       {
         id: 1,
-        src: "/apps/planner/screenshots/1.png",
+        src: "/img/screenshots/planner/1",
         color: "from-sky-400 to-indigo-500"
       },
       {
         id: 2,
-        src: "/apps/planner/screenshots/2.png",
+        src: "/img/screenshots/planner/2",
         color: "from-blue-400 to-violet-500"
       },
       {
         id: 3,
-        src: "/apps/planner/screenshots/3.png",
+        src: "/img/screenshots/planner/3",
         color: "from-indigo-400 to-purple-500"
       }
     ]
@@ -221,9 +219,10 @@ export const APPS_DATA = {
       ios: true,
       android: true
     },
-    logo: waterSyncIcon,
+    logo: "/img/icons/water-sync",
     theme: {
       primary: "#2F80ED",
+      primaryText: "#136BE0", // darkest-needed shade of primary for text / white-on-colour (WCAG AA 4.5:1)
       primaryLight: "#56A0FF",
       primaryDark: "#1D5FC4",
       background: "#EEF5FC",
@@ -243,19 +242,19 @@ export const APPS_DATA = {
     screenshots: [
       {
         id: 1,
-        src: "/apps/water-tracker/screenshots/1.jpg",
+        src: "/img/screenshots/water-sync/1",
         color: "from-sky-400 to-blue-600",
         framed: true
       },
       {
         id: 2,
-        src: "/apps/water-tracker/screenshots/2.png",
+        src: "/img/screenshots/water-sync/2",
         color: "from-blue-500 to-indigo-600",
         framed: true
       },
       {
         id: 3,
-        src: "/apps/water-tracker/screenshots/3.png",
+        src: "/img/screenshots/water-sync/3",
         color: "from-cyan-500 to-blue-700",
         framed: true
       }

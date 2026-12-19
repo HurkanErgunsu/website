@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../utils/motion'
 import { getSectionBackgrounds } from '../utils/theme'
 import { sectionClass } from '../utils/layout'
@@ -17,14 +17,14 @@ export default function VisualsSection({ currentApp }) {
       className={sectionClass}
       style={{ backgroundColor: white }}
     >
-      <motion.div
+      <m.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={viewportOnce}
         className="mx-auto max-w-6xl min-w-0"
       >
-        <motion.div variants={fadeInUp} className="px-6 text-center sm:px-8">
+        <m.div variants={fadeInUp} className="px-6 text-center sm:px-8">
           <h2 className={sectionTitleClass} style={{ color: theme.text }}>
             {ui.app.visualsTitle}
           </h2>
@@ -34,10 +34,10 @@ export default function VisualsSection({ currentApp }) {
           >
             {currentApp.visualsDescription}
           </p>
-        </motion.div>
+        </m.div>
 
         <ScreenshotGallery currentApp={currentApp} />
-      </motion.div>
+      </m.div>
     </section>
   )
 }

@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../../utils/motion'
 import { pageShellClass, sectionClass } from '../../utils/layout'
 import {
@@ -11,16 +11,18 @@ import {
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 import { useContent } from '../../i18n'
 import Breadcrumbs from '../Breadcrumbs'
+import Picture from '../Picture'
 
 export default function ProjectsSection({ asPage = false }) {
   const Heading = asPage ? 'h1' : 'h2'
+  const CardHeading = asPage ? 'h2' : 'h3'
   const { lang, ui, apps: appsById } = useContent()
   const apps = Object.entries(appsById)
   const { theme } = usePortfolioTheme()
 
   return (
     <section id="projects" className={sectionClass}>
-      <motion.div
+      <m.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
@@ -35,19 +37,19 @@ export default function ProjectsSection({ asPage = false }) {
             items={[{ label: ui.pages.home, href: `/${lang}/` }, { label: ui.pages.projectsTitle }]}
           />
         )}
-        <motion.div variants={fadeInUp} className="mb-5 max-w-2xl text-left sm:mb-6">
+        <m.div variants={fadeInUp} className="mb-5 max-w-2xl text-left sm:mb-6">
           <Heading className={sectionTitleClass} style={{ color: theme.text }}>
             {ui.sections.projects}
           </Heading>
           <p className={`mt-2.5 ${contentDescriptionClass}`} style={{ color: theme.textMuted }}>
             {ui.sections.projectsIntro}
           </p>
-        </motion.div>
+        </m.div>
 
         <div className="grid items-start gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {apps.map(([key, app]) => {
             const comingSoon = app.status === 'coming-soon'
-            const Card = comingSoon ? motion.article : motion.a
+            const Card = comingSoon ? m.article : m.a
             return (
               <Card
                 key={key}
@@ -63,8 +65,11 @@ export default function ProjectsSection({ asPage = false }) {
                 style={{ outlineColor: theme.accent }}
               >
                 <div className="flex items-start justify-between gap-3">
-                  <img
-                    src={app.logo}
+                  <Picture
+                    base={app.logo}
+                    sizes="48px"
+                    width={192}
+                    height={192}
                     alt={app.logoAlt}
                     className="h-12 w-12 rounded-xl object-cover shadow-md"
                     style={{ boxShadow: `0 0 0 1px ${theme.border}` }}
@@ -79,9 +84,9 @@ export default function ProjectsSection({ asPage = false }) {
                     </span>
                   )}
                 </div>
-                <h3 className={`mt-4 ${contentTitleClass}`} style={{ color: theme.text }}>
+                <CardHeading className={`mt-4 ${contentTitleClass}`} style={{ color: theme.text }}>
                   {app.name}
-                </h3>
+                </CardHeading>
                 <p className={`mt-1.5 flex-1 ${contentDescriptionClass}`} style={{ color: theme.textMuted }}>
                   {app.slogan}
                 </p>
@@ -95,7 +100,7 @@ export default function ProjectsSection({ asPage = false }) {
             )
           })}
         </div>
-      </motion.div>
+      </m.div>
     </section>
   )
 }

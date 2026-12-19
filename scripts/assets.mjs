@@ -9,7 +9,12 @@ const ROOT = path.resolve(import.meta.dirname, '..')
 const DIST = path.join(ROOT, 'dist')
 const { contentFor } = await import(path.join(ROOT, 'dist-ssr/entry-server.js'))
 const { portfolio, apps } = contentFor('en')
-const fromDist = (url) => path.join(DIST, url) // imported images resolve to /assets/… URLs inside dist/
+/** Original source file of an image base, e.g. /img/icons/planner → src/images/icons/planner.png */
+const source = (base) => {
+  const dir = path.join(ROOT, 'src/images', path.dirname(base.replace('/img/', '')))
+  const name = path.basename(base)
+  return path.join(dir, fs.readdirSync(dir).find((f) => f.replace(/\.\w+$/, '') === name))
+}
 
 const NAME = portfolio.name
 const APPS = Object.fromEntries(
@@ -17,7 +22,7 @@ const APPS = Object.fromEntries(
     slug,
     {
       name: a.name,
-      icon: fromDist(a.logo),
+      icon: source(a.logo),
       platforms: a.status === 'coming-soon' ? 'Coming soon' : [a.stores.ios && 'iOS', a.stores.android && 'Android'].filter(Boolean).join(' · '),
     },
   ]),
@@ -53,7 +58,7 @@ async function card(name, layers) {
 
 // Home: name + domain, portrait on the right
 await card('home', [
-  { input: await rounded(fromDist(portfolio.portrait), 340, 170), left: 780, top: 145 },
+  { input: await rounded(source(portfolio.portrait), 340, 170), left: 780, top: 145 },
   { input: Buffer.from(text([
     { y: 300, size: 68, value: NAME },
     { y: 370, size: 34, weight: 500, color: '#9aa4b2', value: 'ergunsu.com' },

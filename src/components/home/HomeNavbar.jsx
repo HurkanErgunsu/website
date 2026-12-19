@@ -105,7 +105,7 @@ export default function HomeNavbar({ onHome = true }) {
         >
           <div
             className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-white sm:h-11 sm:w-11 ${metaTextClass} font-bold`}
-            style={{ backgroundColor: theme.accent }}
+            style={{ backgroundColor: theme.accentSolid }}
           >
             {portfolio.shortName}
           </div>

@@ -1,3 +1,7 @@
+import Picture from './Picture'
+
+const RENDERED_PX = { sm: 32, md: 40, nav: 44, lg: 80, xl: 128 }
+
 export default function AppLogo({ currentApp, size = 'md', featured = false, className = '' }) {
   const { theme } = currentApp
   const sizes = {
@@ -16,8 +20,11 @@ export default function AppLogo({ currentApp, size = 'md', featured = false, cla
 
   if (currentApp.logo) {
     return (
-      <img
-        src={currentApp.logo}
+      <Picture
+        base={currentApp.logo}
+        sizes={`${RENDERED_PX[size]}px`}
+        width={192}
+        height={192}
         alt={currentApp.logoAlt}
         className={`${sizeStyles} object-contain ${featuredStyles} ${className}`}
       />

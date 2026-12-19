@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../../utils/motion'
 import { pageShellClass, sectionClass } from '../../utils/layout'
 import {
@@ -14,7 +14,7 @@ import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 
 function ChevronIcon({ isOpen, color }) {
   return (
-    <motion.svg
+    <m.svg
       width="16"
       height="16"
       viewBox="0 0 20 20"
@@ -32,7 +32,7 @@ function ChevronIcon({ isOpen, color }) {
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-    </motion.svg>
+    </m.svg>
   )
 }
 
@@ -40,7 +40,7 @@ function ExperienceCard({ item, theme }) {
   const [isOpen, setIsOpen] = useState(false)
 
   return (
-    <motion.article
+    <m.article
       variants={fadeInUp}
       whileHover={{ y: -5, scale: 1.015 }}
       transition={{ type: 'spring', stiffness: 380, damping: 24 }}
@@ -90,7 +90,7 @@ function ExperienceCard({ item, theme }) {
             </p>
 
             {/* Always rendered so the details are in the static HTML. */}
-            <motion.ul
+            <m.ul
                 initial={false}
                 animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}
                 aria-hidden={!isOpen}
@@ -108,12 +108,12 @@ function ExperienceCard({ item, theme }) {
                     <span>{detail}</span>
                   </li>
                 ))}
-              </motion.ul>
+              </m.ul>
           </div>
         </div>
         <ChevronIcon isOpen={isOpen} color={theme.textMuted} />
       </button>
-    </motion.article>
+    </m.article>
   )
 }
 
@@ -123,27 +123,27 @@ export default function ExperienceSection() {
 
   return (
     <section id="experience" className={sectionClass}>
-      <motion.div
+      <m.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={viewportOnce}
         className={pageShellClass}
       >
-        <motion.h2
+        <m.h2
           variants={fadeInUp}
           className={`${sectionTitleClass} mb-5 text-left sm:mb-6`}
           style={{ color: theme.text }}
         >
           {ui.sections.experience}
-        </motion.h2>
+        </m.h2>
 
         <div className="grid items-start gap-4 sm:grid-cols-2 sm:gap-5">
           {portfolio.experience.map((item) => (
             <ExperienceCard key={item.id} item={item} theme={theme} />
           ))}
         </div>
-      </motion.div>
+      </m.div>
     </section>
   )
 }

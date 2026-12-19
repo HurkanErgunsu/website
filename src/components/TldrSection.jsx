@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../utils/motion'
 import { getSectionBackgrounds } from '../utils/theme'
 import { sectionClass } from '../utils/layout'
@@ -20,14 +20,14 @@ export default function TldrSection({ currentApp }) {
       className={sectionClass}
       style={{ backgroundColor: white }}
     >
-      <motion.div
+      <m.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={viewportOnce}
         className="mx-auto max-w-5xl min-w-0 px-6 sm:px-8"
       >
-        <motion.div variants={fadeInUp} className="mb-8 text-center">
+        <m.div variants={fadeInUp} className="mb-8 text-center">
           <h2 className={sectionTitleClass} style={{ color: theme.text }}>
             {fmt(ui.app.whyTitle, { name: currentApp.name })}
           </h2>
@@ -37,10 +37,10 @@ export default function TldrSection({ currentApp }) {
           >
             {ui.app.whyIntro}
           </p>
-        </motion.div>
+        </m.div>
 
         <BentoGrid currentApp={currentApp} cards={cards} />
-      </motion.div>
+      </m.div>
     </section>
   )
 }

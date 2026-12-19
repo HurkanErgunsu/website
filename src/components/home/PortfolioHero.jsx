@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../../utils/motion'
 import { pageShellClass } from '../../utils/layout'
 import {
@@ -9,6 +9,7 @@ import {
   subtitleTextClass,
 } from '../../utils/typography'
 import { useContent } from '../../i18n'
+import Picture from '../Picture'
 import { scrollToSection } from '../../utils/scroll'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 
@@ -19,7 +20,7 @@ export default function PortfolioHero() {
   return (
     <section id="home" className="relative overflow-hidden hero-circuit">
       <div className={`${pageShellClass} py-14 sm:py-16 lg:py-20`}>
-        <motion.div
+        <m.div
           variants={staggerContainer}
           initial="hidden"
           whileInView="visible"
@@ -27,7 +28,7 @@ export default function PortfolioHero() {
           className="flex w-full flex-col items-start gap-8 text-left sm:flex-row sm:items-center sm:justify-between sm:gap-12 lg:gap-14"
         >
           <div className="min-w-0 max-w-xl space-y-5 lg:max-w-2xl">
-            <motion.div variants={fadeInUp}>
+            <m.div variants={fadeInUp}>
               <div className="space-y-2">
                 <h1 className={heroHeadlineClass} style={{ color: theme.text }}>
                   {portfolio.name}
@@ -46,9 +47,9 @@ export default function PortfolioHero() {
               >
                 {ui.hero.tags}
               </span>
-            </motion.div>
+            </m.div>
 
-            <motion.div variants={fadeInUp} className="space-y-3">
+            <m.div variants={fadeInUp} className="space-y-3">
               <p className={`max-w-xl ${contentDescriptionClass}`} style={{ color: theme.text }}>
                 {portfolio.bio}
               </p>
@@ -60,7 +61,7 @@ export default function PortfolioHero() {
                   href={portfolio.cvUrl}
                   download
                   className={`inline-flex items-center justify-center rounded-xl px-5 py-2.5 text-white shadow-lg shadow-blue-500/20 transition hover:brightness-110 ${buttonTextClass}`}
-                  style={{ backgroundColor: theme.accent }}
+                  style={{ backgroundColor: theme.accentSolid }}
                 >
                   {ui.hero.downloadCv}
                 </a>
@@ -72,18 +73,23 @@ export default function PortfolioHero() {
                   {ui.hero.viewProjects}
                 </button>
               </div>
-            </motion.div>
+            </m.div>
           </div>
 
-          <motion.img
-            variants={fadeInUp}
-            src={portfolio.portrait}
-            alt={portfolio.portraitAlt}
-            className="ml-auto h-36 w-36 shrink-0 rounded-full object-cover object-top sm:ml-0 sm:h-44 sm:w-44 lg:h-52 lg:w-52"
-            style={{ boxShadow: `0 0 0 2px ${theme.border}` }}
-            draggable={false}
-          />
-        </motion.div>
+          <m.div variants={fadeInUp} className="ml-auto shrink-0 sm:ml-0">
+            <Picture
+              base={portfolio.portrait}
+              priority
+              sizes="(min-width: 1024px) 208px, (min-width: 640px) 176px, 144px"
+              width={512}
+              height={683}
+              alt={portfolio.portraitAlt}
+              className="h-36 w-36 rounded-full object-cover object-top sm:h-44 sm:w-44 lg:h-52 lg:w-52"
+              style={{ boxShadow: `0 0 0 2px ${theme.border}` }}
+              draggable={false}
+            />
+          </m.div>
+        </m.div>
       </div>
     </section>
   )

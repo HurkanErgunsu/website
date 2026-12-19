@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../../utils/motion'
 import { pageShellClass, sectionClass } from '../../utils/layout'
 import {
@@ -15,24 +15,24 @@ export default function SkillsSection() {
 
   return (
     <section id="skills" className={sectionClass}>
-      <motion.div
+      <m.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={viewportOnce}
         className={pageShellClass}
       >
-        <motion.h2
+        <m.h2
           variants={fadeInUp}
           className={`${sectionTitleClass} mb-5 text-left sm:mb-6`}
           style={{ color: theme.text }}
         >
           {ui.sections.skills}
-        </motion.h2>
+        </m.h2>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 sm:gap-5">
           {portfolio.skills.groups.map((group) => (
-            <motion.div key={group.title} variants={fadeInUp} className="glass-panel rounded-2xl p-5">
+            <m.div key={group.title} variants={fadeInUp} className="glass-panel rounded-2xl p-5">
               <h3 className={contentTitleClass} style={{ color: theme.text }}>
                 {group.title}
               </h3>
@@ -51,11 +51,11 @@ export default function SkillsSection() {
                   </span>
                 ))}
               </div>
-            </motion.div>
+            </m.div>
           ))}
         </div>
 
-        <motion.div variants={fadeInUp} className="mt-5 flex flex-wrap justify-start gap-2.5">
+        <m.div variants={fadeInUp} className="mt-5 flex flex-wrap justify-start gap-2.5">
           {portfolio.skills.languages.map((lang) => (
             <span
               key={lang.name}
@@ -65,8 +65,8 @@ export default function SkillsSection() {
               {lang.name}: {lang.level}
             </span>
           ))}
-        </motion.div>
-      </motion.div>
+        </m.div>
+      </m.div>
     </section>
   )
 }

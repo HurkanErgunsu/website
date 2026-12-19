@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { PORTFOLIO } from '../config/appConfig'
 import { useContent } from '../i18n'
 import { fadeInUp, staggerContainer, viewportOnce } from '../utils/motion'
@@ -140,7 +140,7 @@ export function ContactFields({ source, accent, textColor, successMessage }) {
       {/* Honeypot: hidden from people and assistive tech; bots tick it. */}
       <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} aria-hidden="true" autoComplete="off" />
 
-      <motion.button
+      <m.button
         type="submit"
         disabled={status === 'sending'}
         whileHover={{ scale: 1.02 }}
@@ -149,7 +149,7 @@ export function ContactFields({ source, accent, textColor, successMessage }) {
         style={{ backgroundColor: accent, boxShadow: `0 8px 24px ${accent}40`, outlineColor: accent }}
       >
         {status === 'sending' ? t.sending : t.send}
-      </motion.button>
+      </m.button>
 
       <p role="status" aria-live="polite" className="text-center text-sm">
         {status === 'success' && (
@@ -168,31 +168,31 @@ export default function ContactForm({ currentApp }) {
 
   return (
     <section id="contact" className={sectionPaddedClass} style={{ backgroundColor: white }}>
-      <motion.div
+      <m.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={viewportOnce}
         className="mx-auto max-w-xl"
       >
-        <motion.div variants={fadeInUp} className="mb-8 text-center">
+        <m.div variants={fadeInUp} className="mb-8 text-center">
           <h2 className={sectionTitleClass} style={{ color: theme.text }}>
             {ui.app.getInTouch}
           </h2>
           <p className={`mt-3 ${subtitleTextClass}`} style={{ color: theme.text }}>
             {ui.app.getInTouchIntro}
           </p>
-        </motion.div>
+        </m.div>
 
-        <motion.div variants={fadeInUp}>
+        <m.div variants={fadeInUp}>
           <ContactFields
             source={currentApp.shortName ?? currentApp.name}
-            accent={theme.primary}
+            accent={theme.primaryText}
             textColor={theme.text}
             successMessage={contact?.successMessage}
           />
-        </motion.div>
-      </motion.div>
+        </m.div>
+      </m.div>
     </section>
   )
 }

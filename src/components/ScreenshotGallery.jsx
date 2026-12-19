@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { motion, useAnimationControls } from 'framer-motion'
+import { m, useAnimationControls } from 'framer-motion'
 import { fadeInUp } from '../utils/motion'
 import { getSectionBackgrounds } from '../utils/theme'
 import PhoneMockup from './PhoneMockup'
@@ -36,7 +36,7 @@ export default function ScreenshotGallery({ currentApp }) {
   const items = [...screenshots, ...screenshots]
 
   return (
-    <motion.div variants={fadeInUp} className="relative mt-8 min-w-0">
+    <m.div variants={fadeInUp} className="relative mt-8 min-w-0">
       <div
         className={`relative ${paused ? 'overflow-x-auto scrollbar-hide' : 'overflow-hidden'}`}
         onMouseEnter={() => setPaused(true)}
@@ -44,7 +44,7 @@ export default function ScreenshotGallery({ currentApp }) {
         onTouchStart={() => setPaused(true)}
         onTouchEnd={() => setPaused(false)}
       >
-        <motion.div
+        <m.div
           animate={controls}
           className="flex w-max gap-5 px-6 sm:gap-6 sm:px-8"
           style={{ willChange: paused ? 'auto' : 'transform' }}
@@ -57,7 +57,7 @@ export default function ScreenshotGallery({ currentApp }) {
               <PhoneMockup screenshot={shot} theme={theme} />
             </div>
           ))}
-        </motion.div>
+        </m.div>
         {!paused && (
           <>
             <div
@@ -71,6 +71,6 @@ export default function ScreenshotGallery({ currentApp }) {
           </>
         )}
       </div>
-    </motion.div>
+    </m.div>
   )
 }

@@ -1,3 +1,7 @@
+import Picture from './Picture'
+
+const SIZES = '(min-width: 768px) 224px, (min-width: 640px) 192px, 160px'
+
 export default function PhoneMockup({ screenshot, theme }) {
   const label = screenshot.alt || screenshot.label
   const isMarketingFrame = screenshot.framed === true
@@ -7,8 +11,11 @@ export default function PhoneMockup({ screenshot, theme }) {
       {isMarketingFrame ? (
         <div className="relative aspect-[9/19.5] overflow-hidden rounded-[1.75rem] bg-transparent">
           {screenshot.src ? (
-            <img
-              src={screenshot.src}
+            <Picture
+              base={screenshot.src}
+              sizes={SIZES}
+              width={1284}
+              height={2778}
               alt={label}
               className="h-full w-full object-contain object-center"
               draggable={false}
@@ -24,8 +31,11 @@ export default function PhoneMockup({ screenshot, theme }) {
         <div className="rounded-[2.25rem] border border-zinc-800/90 bg-zinc-900 p-[2px]">
           <div className="relative aspect-[9/19.5] overflow-hidden rounded-[1.9rem] bg-zinc-950">
             {screenshot.src ? (
-              <img
-                src={screenshot.src}
+              <Picture
+                base={screenshot.src}
+                sizes={SIZES}
+                width={1284}
+                height={2778}
                 alt={label}
                 className="h-full w-full object-cover"
                 draggable={false}

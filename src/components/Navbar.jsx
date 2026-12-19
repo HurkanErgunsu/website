@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { pageShellClass } from '../utils/layout'
 import AppLogo from './AppLogo'
 import { APP_SECTION_IDS, scrollToSection } from '../utils/scroll'
@@ -14,7 +14,7 @@ export default function Navbar({ currentApp }) {
   const { ui } = useContent()
 
   return (
-    <motion.nav
+    <m.nav
       className="sticky top-0 z-50 w-full border-b border-white/50 bg-white/55 shadow-sm shadow-black/[0.04] backdrop-blur-2xl backdrop-saturate-200 supports-[backdrop-filter]:bg-white/45"
     >
       <div className={`${pageShellClass} flex h-[80px] items-center justify-between gap-3 md:grid md:grid-cols-[1fr_auto_1fr] md:gap-4`}>
@@ -53,7 +53,7 @@ export default function Navbar({ currentApp }) {
 
         <div className="flex items-center gap-3 justify-self-end">
         <LanguageSwitcher className="hidden md:block" color="#475569" activeColor={theme.text} />
-        <motion.button
+        <m.button
           type="button"
           onClick={scrollToHero}
           whileHover={{ scale: 1.02 }}
@@ -64,9 +64,9 @@ export default function Navbar({ currentApp }) {
           }}
         >
           {ui.app.download}
-        </motion.button>
+        </m.button>
         </div>
       </div>
-    </motion.nav>
+    </m.nav>
   )
 }

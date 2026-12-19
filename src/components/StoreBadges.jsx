@@ -98,7 +98,7 @@ export default function StoreBadges({ currentApp, size = 'md', className = '' })
         href={links.playStore}
         size={size}
         available={stores.android}
-        accentColor={theme.primary}
+        accentColor={theme.primaryText}
       />
     </div>
   )

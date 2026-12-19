@@ -1,11 +1,11 @@
 import { useState } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { getSectionBackgrounds } from '../utils/theme'
 import { contentDescriptionClass, contentTitleClass } from '../utils/typography'
 
 function ChevronIcon({ isOpen, color }) {
   return (
-    <motion.svg
+    <m.svg
       width="18"
       height="18"
       viewBox="0 0 20 20"
@@ -24,7 +24,7 @@ function ChevronIcon({ isOpen, color }) {
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-    </motion.svg>
+    </m.svg>
   )
 }
 
@@ -33,7 +33,7 @@ function AccordionItem({ id, question, answer, isOpen, onToggle, theme, cardBg }
   const panelId = `${id}-a`
   const activeBg = `${theme.primary}0A`
   const activeBorder = `${theme.primary}1A`
-  const activeText = theme.primary
+  const activeText = theme.primaryText
 
   return (
     <div
@@ -74,7 +74,7 @@ function AccordionItem({ id, question, answer, isOpen, onToggle, theme, cardBg }
       </h3>
 
       {/* Always rendered so answers are in the static HTML; collapsed ones are inert. */}
-      <motion.div
+      <m.div
         id={panelId}
         role="region"
         aria-labelledby={buttonId}
@@ -91,7 +91,7 @@ function AccordionItem({ id, question, answer, isOpen, onToggle, theme, cardBg }
         >
           {answer}
         </p>
-      </motion.div>
+      </m.div>
     </div>
   )
 }

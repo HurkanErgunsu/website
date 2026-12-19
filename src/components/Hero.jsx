@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../utils/motion'
 import { getSectionBackgrounds } from '../utils/theme'
 import { heroSectionClass } from '../utils/layout'
@@ -18,7 +18,7 @@ function HeroHeadline({ headline, theme }) {
           {line.map((segment, segmentIndex) => (
             <span
               key={segmentIndex}
-              style={{ color: segment.accent ? theme.primary : theme.text }}
+              style={{ color: segment.accent ? theme.primaryText : theme.text }}
             >
               {segment.text}
             </span>
@@ -39,7 +39,7 @@ export default function Hero({ currentApp }) {
       className={heroSectionClass}
       style={{ backgroundColor: white }}
     >
-      <motion.div
+      <m.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
@@ -47,7 +47,7 @@ export default function Hero({ currentApp }) {
         className="mx-auto flex w-full max-w-5xl flex-col items-center text-center"
       >
         {hero?.badge && (
-          <motion.div
+          <m.div
             variants={fadeInUp}
             className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-zinc-200 bg-white px-4 py-1.5 shadow-sm"
           >
@@ -55,22 +55,22 @@ export default function Hero({ currentApp }) {
             <span className="text-[13px] font-medium" style={{ color: theme.text }}>
               {hero.badge}
             </span>
-          </motion.div>
+          </m.div>
         )}
 
-        <motion.div variants={fadeInUp} className="w-full text-center">
+        <m.div variants={fadeInUp} className="w-full text-center">
           <HeroHeadline headline={hero?.headline} theme={theme} />
-        </motion.div>
+        </m.div>
 
-        <motion.p
+        <m.p
           variants={fadeInUp}
           className={`mt-5 max-w-[680px] ${subtitleTextClass}`}
           style={{ color: theme.text }}
         >
           {currentApp.whatIs}
-        </motion.p>
+        </m.p>
 
-        <motion.div
+        <m.div
           id="download"
           variants={fadeInUp}
           className="mt-8 scroll-mt-24"
@@ -80,8 +80,8 @@ export default function Hero({ currentApp }) {
             size="lg"
             className="justify-center gap-4 px-0 py-0"
           />
-        </motion.div>
-      </motion.div>
+        </m.div>
+      </m.div>
     </section>
   )
 }
