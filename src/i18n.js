@@ -10,6 +10,10 @@ export const LANG_NAMES = { en: 'English', de: 'Deutsch', tr: 'Türkçe' }
 /** Replaces {key} placeholders in a content string. */
 export const fmt = (str, vars) => str.replace(/\{(\w+)\}/g, (m, k) => vars[k] ?? m)
 
+/** Localised long date for a YYYY-MM-DD string (UTC, so server and browser agree). */
+export const formatDate = (lang, iso) =>
+  new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`))
+
 /** Merges one language's raw content JSON with the non-text config. */
 export function buildContent(lang, raw) {
   const apps = Object.fromEntries(

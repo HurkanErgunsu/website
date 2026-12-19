@@ -241,3 +241,9 @@ a:hover {
 .legal-breadcrumbs [aria-current='page'] {
   color: #0f172a;
 }
+
+.legal-updated {
+  margin: -0.75rem 0 1.25rem;
+  font-size: 0.875rem;
+  color: #64748b;
+}

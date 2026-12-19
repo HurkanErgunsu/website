@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../utils/motion'
 import { APP_SECTION_IDS, scrollToSection } from '../utils/scroll'
-import { useContent } from '../i18n'
+import { fmt, formatDate, useContent } from '../i18n'
 import LanguageSwitcher from './LanguageSwitcher'
 import { footerClass, footerContainerClass, footerDividerClass } from '../utils/layout'
 import { contentDescriptionClass } from '../utils/typography'
@@ -85,7 +85,7 @@ function FooterLink({ children, onClick, href }) {
 
 export default function Footer({ currentApp }) {
   const { links } = currentApp
-  const { lang, ui } = useContent()
+  const { lang, ui, updated } = useContent()
   const privacyUrl = `/${lang}/projects/${currentApp.id}/privacy/`
   const termsUrl = `/${lang}/projects/${currentApp.id}/terms/`
   const year = new Date().getFullYear()
@@ -164,6 +164,12 @@ export default function Footer({ currentApp }) {
 
           <p className={`${contentDescriptionClass} text-zinc-500`}>
             &copy; {year} {currentApp.name}. {ui.contact.rights}
+            {updated && (
+              <>
+                {' · '}
+                <time dateTime={updated}>{fmt(ui.meta.lastUpdated, { date: formatDate(lang, updated) })}</time>
+              </>
+            )}
           </p>
         </motion.div>
       </motion.div>

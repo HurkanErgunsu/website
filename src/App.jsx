@@ -5,11 +5,11 @@ import { resolveRoute } from './routes'
 import HomeView from './views/HomeView'
 import AppLanding from './views/AppLanding'
 
-export default function App({ pathname, rawContent }) {
+export default function App({ pathname, rawContent, updated }) {
   const route = resolveRoute(pathname)
   const content = useMemo(
-    () => ({ ...buildContent(route.lang, rawContent), route }),
-    [route, rawContent],
+    () => ({ ...buildContent(route.lang, rawContent), route, updated }),
+    [route, rawContent, updated],
   )
   const title = pageTitle(route, content)
 
