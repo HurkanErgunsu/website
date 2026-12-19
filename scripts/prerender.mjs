@@ -10,7 +10,7 @@ const DIST = path.join(ROOT, 'dist')
 const SSR_DIR = path.join(ROOT, 'dist-ssr')
 const ORIGIN = 'https://ergunsu.com'
 
-const { render, renderLegal, ROUTES, LANGS, LEGAL_TYPES, APPS_DATA } = await import(path.join(SSR_DIR, 'entry-server.js'))
+const { render, renderLegal, contentFor, ROUTES, LANGS, LEGAL_TYPES, APPS_DATA } = await import(path.join(SSR_DIR, 'entry-server.js'))
 const LEGAL_DIR = path.join(ROOT, 'src/content/legal')
 const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8')
 assert.ok(template.includes('<div id="root"></div>'), 'index.html must contain an empty #root')
@@ -22,10 +22,19 @@ const pages = [] // { lang, key, sources } for the sitemap
 
 /** Fails the build if a page's title or description breaks the SEO length limits. */
 function checkHead(urlPath, html) {
-  const decode = (v) => v.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  const decode = (v) => v.replace(/&#x27;|&#39;/g, "'").replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
   const title = decode(html.match(/<title>(.*?)<\/title>/)?.[1] ?? '')
   const description = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '')
   assert.ok(title && [...title].length <= 60, `${urlPath}: title missing or over 60 chars (${[...title].length}): ${title}`)
+  // Structured data must parse and only describe what is visible on the page.
+  const visible = decode(html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ')
+  for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    const graph = JSON.parse(json)['@graph']
+    for (const node of graph) {
+      const texts = node['@type'] === 'FAQPage' ? node.mainEntity.flatMap((q) => [q.name, q.acceptedAnswer.text]) : node['@type'] === 'MobileApplication' ? [node.description] : []
+      for (const t of texts) assert.ok(visible.includes(t), `${urlPath}: JSON-LD text not visible on page: ${t.slice(0, 60)}`)
+    }
+  }
   if (!html.includes('name="robots" content="noindex"')) {
     assert.ok(description && [...description].length <= 155, `${urlPath}: description missing or over 155 chars: ${description}`)
   }
@@ -45,12 +54,12 @@ function write(urlPath, html) {
   fs.writeFileSync(file, html)
 }
 
-function page(pathname) {
-  const { html, lang, title, head } = render(pathname)
+function page(pathname, updated) {
+  const { html, lang, title, head } = render(pathname, updated)
   assert.ok(html.length > 1000, `prerender of ${pathname} looks empty`)
   return template
     .replace('<html lang="en">', `<html lang="${lang}">`)
-    .replace('<div id="root"></div>', `<div id="root">${html}</div>`)
+    .replace('<div id="root"></div>', `<div id="root"${updated ? ` data-updated="${updated}"` : ''}>${html}</div>`)
     .replace(/<title>.*?<\/title>/, `<title>${title}</title>\n    ${head}`)
 }
 
@@ -75,8 +84,9 @@ function redirectPage(to, script = `location.replace(${JSON.stringify(to)} + loc
 
 // 1. Real pages
 for (const [pathname, route] of Object.entries(ROUTES)) {
-  write(pathname, page(pathname))
-  pages.push({ lang: route.lang, key: route.key, sources: [`src/content/${route.lang}.json`, 'src/config/appConfig.js'] })
+  const sources = [`src/content/${route.lang}.json`, 'src/config/appConfig.js']
+  write(pathname, page(pathname, lastModified(sources)))
+  pages.push({ lang: route.lang, key: route.key, sources })
 }
 write('404.html', page('/404/'))
 
@@ -87,7 +97,7 @@ for (const lang of LANGS) {
       const src = path.join(LEGAL_DIR, lang, slug, `${type}.html`)
       // The REVIEW REQUIRED marker is for the owner, not for visitors.
       const body = fs.readFileSync(src, 'utf8').replace(/<!--\s*REVIEW REQUIRED[\s\S]*?-->\s*/, '')
-      write(`/${lang}/projects/${slug}/${type}/`, renderLegal(lang, slug, type, body))
+      write(`/${lang}/projects/${slug}/${type}/`, renderLegal(lang, slug, type, body, lastModified([path.relative(ROOT, src)])))
       pages.push({ lang, key: `/projects/${slug}/${type}/`, sources: [path.relative(ROOT, src)] })
     }
   }
@@ -125,6 +135,80 @@ ${[...LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${
 </urlset>
 `
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemap)
+
+// 6. llms.txt (llmstxt.org) and llms-full.txt, from the same content files as the pages
+const en = contentFor('en')
+const released = Object.keys(ROUTES).filter((p) => /^\/en\/projects\/[^/]+\/$/.test(p)).map((p) => p.split('/')[3])
+const LANG_LABELS = { en: 'English', de: 'Deutsch (German)', tr: 'Türkçe (Turkish)' }
+const llms = [
+  `# ${en.portfolio.name}`,
+  '',
+  `> ${en.portfolio.bio}`,
+  '',
+  `The site is available in English, German and Turkish; every page exists under /en/, /de/ and /tr/. Contact: ${en.portfolio.email}.`,
+  '',
+  ...LANGS.flatMap((lang) => {
+    const c = contentFor(lang)
+    return [
+      `## ${LANG_LABELS[lang]}`,
+      '',
+      `- [${c.ui.pages.home} / CV](${urlOf(lang, '/')}): ${c.ui.meta.homeDescription}`,
+      `- [${c.ui.pages.projectsTitle}](${urlOf(lang, '/projects/')}): ${c.ui.meta.projectsDescription}`,
+      ...released.map((id) => `- [${c.apps[id].name}](${urlOf(lang, `/projects/${id}/`)}): ${c.apps[id].slogan}`),
+      '',
+    ]
+  }),
+  '## Optional',
+  '',
+  `- [Full text of the English site](${ORIGIN}/llms-full.txt): CV, every app page and FAQ as plain text`,
+  ...Object.keys(APPS_DATA).flatMap((id) =>
+    LEGAL_TYPES.map((type) => `- [${en.apps[id].name} — ${type === 'privacy' ? en.ui.legal.privacyTitle : en.ui.legal.termsTitle}](${urlOf('en', `/projects/${id}/${type}/`)})`),
+  ),
+  '',
+].join('\n')
+fs.writeFileSync(path.join(DIST, 'llms.txt'), llms)
+
+const p = en.portfolio
+const llmsFull = [
+  `# ${p.name}`,
+  '',
+  p.bio,
+  '',
+  p.tagline,
+  '',
+  `Location: ${p.location}. Email: ${p.email}. GitHub: ${p.links.github}. LinkedIn: ${p.links.linkedin}.`,
+  `Page: ${urlOf('en', '/')}`,
+  '',
+  `## ${en.ui.sections.experience}`,
+  '',
+  ...p.experience.flatMap((x) => [`### ${x.role} — ${x.company} (${x.period}, ${x.city}, ${x.country}, ${x.employmentType})`, '', x.description, ...x.details.map((d) => `- ${d}`), '']),
+  `## ${en.ui.sections.education}`,
+  '',
+  ...[...p.education, ...p.furtherEducation].flatMap((x) => [`### ${x.title} — ${x.place} (${x.period})`, '', x.detail, '']),
+  `## ${en.ui.sections.skills}`,
+  '',
+  ...p.skills.groups.map((g) => `- ${g.title}: ${g.items.join(', ')}`),
+  `- Languages: ${p.skills.languages.map((l) => `${l.name} (${l.level})`).join(', ')}`,
+  '',
+  ...Object.entries(en.apps).flatMap(([id, a]) => [
+    `## ${a.name}${released.includes(id) ? '' : ` (${en.ui.sections.comingSoon})`}`,
+    '',
+    a.whatIs,
+    '',
+    ...(released.includes(id) ? [`Page: ${urlOf('en', `/projects/${id}/`)}`] : []),
+    ...[a.stores.ios && a.links.appStore && `App Store: ${a.links.appStore}`, a.stores.android && a.links.playStore && `Google Play: ${a.links.playStore}`].filter(Boolean),
+    `Privacy policy: ${urlOf('en', `/projects/${id}/privacy/`)}`,
+    '',
+    '### Features',
+    '',
+    ...a.tldrCards.map((c) => `- ${c.title}: ${c.description}`),
+    '',
+    '### FAQ',
+    '',
+    ...a.faq.flatMap((f) => [`Q: ${f.question}`, `A: ${f.answer}`, '']),
+  ]),
+].join('\n')
+fs.writeFileSync(path.join(DIST, 'llms-full.txt'), llmsFull)
 
 fs.rmSync(SSR_DIR, { recursive: true, force: true })
 console.log(`prerendered ${Object.keys(ROUTES).length} pages + 404, ${LANGS.length * Object.keys(APPS_DATA).length * LEGAL_TYPES.length} legal pages, ${Object.keys(OLD_SLUGS).length * 2} legal redirects, root redirect`)

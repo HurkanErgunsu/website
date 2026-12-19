@@ -68,6 +68,8 @@ export const HOME_THEMES = {
 export const APPS_DATA = {
   "bubble-level": {
     id: "bubble-level",
+    // schema.org applicationCategory — TODO(owner): confirm it matches the store category
+    category: "UtilitiesApplication",
     stores: {
       ios: true,
       android: true
@@ -106,6 +108,8 @@ export const APPS_DATA = {
   },
   "pdf-converter": {
     id: "pdf-converter",
+    // schema.org applicationCategory — TODO(owner): confirm it matches the store category
+    category: "BusinessApplication",
     stores: {
       ios: true,
       android: false
@@ -164,6 +168,8 @@ export const APPS_DATA = {
   },
   planner: {
     id: "planner",
+    // schema.org applicationCategory — TODO(owner): confirm it matches the store category
+    category: "BusinessApplication",
     stores: {
       ios: true,
       android: false
@@ -207,6 +213,8 @@ export const APPS_DATA = {
   },
   "water-sync": {
     id: "water-sync",
+    // schema.org applicationCategory — TODO(owner): confirm it matches the store category
+    category: "HealthApplication",
     // 'coming-soon' hides the landing page and disables its card; set 'released' once store links exist
     status: "coming-soon",
     stores: {

@@ -3,7 +3,8 @@ import { StrictMode } from 'react'
 import { renderToString } from 'react-dom/server'
 import App from './App.jsx'
 import { APPS_DATA } from './config/appConfig'
-import { buildContent, fmt, LANG_NAMES, LANGS, pageDescription, pageTitle } from './i18n'
+import { legalJsonLd, pageJsonLd } from './structuredData'
+import { buildContent, fmt, formatDate, LANG_NAMES, LANGS, pageDescription, pageTitle } from './i18n'
 import { alternateLinks, LEGAL_TYPES, pathInLang, releasedApps, resolveRoute, ROUTES, SITE_ORIGIN } from './routes'
 import en from './content/en.json'
 import de from './content/de.json'
@@ -55,12 +56,12 @@ function headTags({ lang, key, title, description, ogImage, themeColor, app }) {
 }
 
 /** { html, lang, title, description, head } for a React page. */
-export function render(pathname) {
+export function render(pathname, updated) {
   const route = resolveRoute(pathname)
   const raw = RAW[route.lang]
   const html = renderToString(
     <StrictMode>
-      <App pathname={pathname} rawContent={raw} />
+      <App pathname={pathname} rawContent={raw} updated={updated} />
     </StrictMode>,
   )
   const content = buildContent(route.lang, raw)
@@ -76,18 +77,29 @@ export function render(pathname) {
         ogImage: route.view === 'app' ? route.appId : route.view,
         themeColor: app ? app.theme.background : HOME_THEME_COLOR,
         app,
+      }) +
+      '\n    ' +
+      pageJsonLd(route, content, {
+        url: SITE_ORIGIN + pathInLang(route.key, route.lang),
+        title,
+        description,
+        lang: route.lang,
+        updated,
       })
     : `<meta name="robots" content="noindex">\n    <meta name="theme-color" content="${HOME_THEME_COLOR}">`
   return { html, lang: route.lang, title: escapeHtml(title), description, head }
 }
 
 /** Full static HTML for a legal page; body is the translated article HTML. */
-export function renderLegal(lang, slug, type, body) {
-  const { ui, apps } = buildContent(lang, RAW[lang])
+export function renderLegal(lang, slug, type, body, updated) {
+  const content = buildContent(lang, RAW[lang])
+  const { ui, apps } = content
   const t = ui.legal
+  const released = releasedApps.includes(slug)
   const key = `/projects/${slug}/${type}/`
   const title = `${type === 'privacy' ? t.privacyTitle : t.termsTitle} — ${apps[slug].name}`
-  const back = releasedApps.includes(slug) ? `/${lang}/projects/${slug}/` : `/${lang}/projects/`
+  const back = released ? `/${lang}/projects/${slug}/` : `/${lang}/projects/`
+  const description = fmt(type === 'privacy' ? ui.meta.privacyDescription : ui.meta.termsDescription, { app: apps[slug].name })
   const other = type === 'privacy' ? 'terms' : 'privacy'
   const otherTitle = other === 'privacy' ? t.privacyTitle : t.termsTitle
   const switcher = LANGS.map(
@@ -102,7 +114,13 @@ export function renderLegal(lang, slug, type, body) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${escapeHtml(title)}</title>
-  ${headTags({ lang, key, title, description: fmt(type === 'privacy' ? ui.meta.privacyDescription : ui.meta.termsDescription, { app: apps[slug].name }), ogImage: slug, themeColor: '#ffffff', app: releasedApps.includes(slug) ? apps[slug] : null })}
+  ${headTags({ lang, key, title, description, ogImage: slug, themeColor: '#ffffff', app: released ? apps[slug] : null })}
+  ${legalJsonLd(
+    { ...content, lang },
+    { url: SITE_ORIGIN + pathInLang(key, lang), title, description, lang, updated },
+    released ? [apps[slug].shortName, `${SITE_ORIGIN}/${lang}/projects/${slug}/`] : null,
+    type === 'privacy' ? t.privacyTitle : t.termsTitle,
+  )}
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -127,6 +145,7 @@ export function renderLegal(lang, slug, type, body) {
       ${releasedApps.includes(slug) ? `<li><a href="/${lang}/projects/${slug}/">${escapeHtml(apps[slug].shortName)}</a></li>` : `<li>${escapeHtml(apps[slug].shortName)}</li>`}
       <li aria-current="page">${escapeHtml(type === 'privacy' ? t.privacyTitle : t.termsTitle)}</li>
     </ol></nav>
+    <p class="legal-updated"><time datetime="${updated}">${escapeHtml(fmt(ui.meta.lastUpdated, { date: formatDate(lang, updated) }))}</time></p>
     <article class="legal-content">
 ${notice}${body.trim()}
     </article>
