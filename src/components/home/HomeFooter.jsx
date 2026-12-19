@@ -5,6 +5,7 @@ import { footerClass, footerContainerClass, footerDividerClass } from '../../uti
 import { buttonTextClass, contentDescriptionClass, sectionTitleClass } from '../../utils/typography'
 import { usePortfolioTheme } from '../../context/PortfolioThemeContext'
 import { scrollToSection } from '../../utils/scroll'
+import { ContactFields } from '../ContactForm'
 
 function GitHubIcon() {
   return (
@@ -80,6 +81,16 @@ export default function HomeFooter() {
           <p className={`mt-1.5 ${contentDescriptionClass}`} style={{ color: theme.footerText }}>
             Based in {PORTFOLIO.location}. Open to opportunities and collaborations.
           </p>
+          <p className={`mt-3 ${contentDescriptionClass}`} style={{ color: theme.text }}>
+            Email:{' '}
+            <a
+              href={`mailto:${PORTFOLIO.email}`}
+              className="font-semibold underline underline-offset-4"
+              style={{ color: theme.accentHover }}
+            >
+              {PORTFOLIO.email}
+            </a>
+          </p>
 
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <a
@@ -98,6 +109,10 @@ export default function HomeFooter() {
               Projects
             </button>
           </div>
+        </motion.div>
+
+        <motion.div variants={fadeInUp} className="mt-8 max-w-xl">
+          <ContactFields source="Portfolio" accent={theme.accent} textColor={theme.text} />
         </motion.div>
 
         <div
