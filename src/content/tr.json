@@ -89,7 +89,10 @@
       "privacyTitle": "Gizlilik Politikası",
       "termsTitle": "Kullanım Koşulları",
       "back": "Geri",
-      "translationNotice": "Bu metin kolaylık sağlamak amacıyla sunulan bir çeviridir; herhangi bir farklılık durumunda İngilizce sürüm esas alınır."
+      "translationNotice": "Bu metin kolaylık sağlamak amacıyla sunulan bir çeviridir; herhangi bir farklılık durumunda İngilizce sürüm esas alınır.",
+      "imprintTitle": "Yasal Bildirim",
+      "sitePrivacyTitle": "Gizlilik Politikası (web sitesi)",
+      "siteTranslationNotice": "Bu çeviri yalnızca kolaylık amacıyla sunulmuştur; hukuken bağlayıcı olan Almanca sürümdür."
     },
     "meta": {
       "homeDescription": "Turan Hürkan Ergünsu – Leibniz Universität Hannover'da Teknik Bilgisayar Bilimleri öğrencisi, iOS ve Android uygulamaları geliştiren bağımsız geliştirici.",
@@ -97,7 +100,9 @@
       "privacyDescription": "Turan Hürkan Ergünsu tarafından geliştirilen {app} mobil uygulamasının gizlilik politikası.",
       "termsDescription": "Turan Hürkan Ergünsu tarafından geliştirilen {app} mobil uygulamasının kullanım koşulları.",
       "breadcrumb": "Sayfa konumu",
-      "lastUpdated": "Son güncelleme: {date}"
+      "lastUpdated": "Son güncelleme: {date}",
+      "imprintDescription": "ergunsu.com yasal bildirimi (Impressum): § 5 DDG uyarınca sağlayıcı, adres ve iletişim bilgileri.",
+      "sitePrivacyDescription": "ergunsu.com kişisel verileri nasıl işler: barındırma, iletişim formu, çerez yok, takip yok ve GDPR kapsamındaki haklarınız."
     }
   },
   "portfolio": {

@@ -89,7 +89,10 @@
       "privacyTitle": "Datenschutzerklärung",
       "termsTitle": "Nutzungsbedingungen",
       "back": "Zurück",
-      "translationNotice": "Diese Übersetzung wird Ihnen nur zur besseren Verständlichkeit bereitgestellt; rechtlich maßgeblich ist ausschließlich die englische Fassung."
+      "translationNotice": "Diese Übersetzung wird Ihnen nur zur besseren Verständlichkeit bereitgestellt; rechtlich maßgeblich ist ausschließlich die englische Fassung.",
+      "imprintTitle": "Impressum",
+      "sitePrivacyTitle": "Datenschutzerklärung (Website)",
+      "siteTranslationNotice": ""
     },
     "meta": {
       "homeDescription": "Turan Hürkan Ergünsu – Student der Technischen Informatik an der Leibniz Universität Hannover und Entwickler eigener iOS- und Android-Apps.",
@@ -97,7 +100,9 @@
       "privacyDescription": "Datenschutzerklärung für die App {app} von Turan Hürkan Ergünsu.",
       "termsDescription": "Nutzungsbedingungen für die App {app} von Turan Hürkan Ergünsu.",
       "breadcrumb": "Brotkrumen-Navigation",
-      "lastUpdated": "Zuletzt aktualisiert: {date}"
+      "lastUpdated": "Zuletzt aktualisiert: {date}",
+      "imprintDescription": "Impressum von ergunsu.com: Anbieter, Anschrift und Kontakt nach § 5 DDG.",
+      "sitePrivacyDescription": "Wie ergunsu.com personenbezogene Daten verarbeitet: Hosting, Kontaktformular, keine Cookies, kein Tracking und Ihre Rechte nach der DSGVO."
     }
   },
   "portfolio": {

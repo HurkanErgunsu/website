@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../utils/motion'
 import { APP_SECTION_IDS, scrollToSection } from '../utils/scroll'
 import { fmt, formatDate, useContent } from '../i18n'
@@ -9,7 +9,7 @@ import AppLogo from './AppLogo'
 
 function SocialIcon({ href, label, children }) {
   const className =
-    'flex h-9 w-9 items-center justify-center rounded-full text-zinc-500 transition-colors hover:bg-white/10 hover:text-white'
+    'flex h-9 w-9 items-center justify-center rounded-full text-zinc-400 transition-colors hover:bg-white/10 hover:text-white'
 
   if (href) {
     return (
@@ -92,14 +92,14 @@ export default function Footer({ currentApp }) {
 
   return (
     <footer className={footerClass} style={{ backgroundColor: currentApp.theme.footerBg }}>
-      <motion.div
+      <m.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={viewportOnce}
         className={footerContainerClass}
       >
-        <motion.div
+        <m.div
           variants={fadeInUp}
           className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr] lg:gap-12"
         >
@@ -139,12 +139,14 @@ export default function Footer({ currentApp }) {
             <FooterLink href={`/${lang}/projects/`}>{ui.app.allApps}</FooterLink>
             <FooterLink href={privacyUrl}>{ui.app.privacy}</FooterLink>
             <FooterLink href={termsUrl}>{ui.app.terms}</FooterLink>
+            <FooterLink href={`/${lang}/imprint/`}>{ui.legal.imprintTitle}</FooterLink>
+            <FooterLink href={`/${lang}/privacy/`}>{ui.legal.sitePrivacyTitle}</FooterLink>
           </FooterColumn>
-        </motion.div>
+        </m.div>
 
         <div className={footerDividerClass} aria-hidden="true" />
 
-        <motion.div
+        <m.div
           variants={fadeInUp}
           className="flex flex-col items-center justify-between gap-6 sm:flex-row"
         >
@@ -162,7 +164,7 @@ export default function Footer({ currentApp }) {
 
           <LanguageSwitcher color="#a1a1aa" activeColor="#ffffff" />
 
-          <p className={`${contentDescriptionClass} text-zinc-500`}>
+          <p className={`${contentDescriptionClass} text-zinc-400`}>
             &copy; {year} {currentApp.name}. {ui.contact.rights}
             {updated && (
               <>
@@ -171,8 +173,8 @@ export default function Footer({ currentApp }) {
               </>
             )}
           </p>
-        </motion.div>
-      </motion.div>
+        </m.div>
+      </m.div>
     </footer>
   )
 }

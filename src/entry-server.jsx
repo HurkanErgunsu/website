@@ -91,22 +91,50 @@ export function render(pathname, updated) {
 }
 
 /** Full static HTML for a legal page; body is the translated article HTML. */
+/** Static legal page: an app's privacy/terms (slug = app id) or the site's imprint/privacy (slug = null). */
 export function renderLegal(lang, slug, type, body, updated) {
   const content = buildContent(lang, RAW[lang])
-  const { ui, apps } = content
+  const { ui, apps, portfolio } = content
   const t = ui.legal
-  const released = releasedApps.includes(slug)
-  const key = `/projects/${slug}/${type}/`
-  const title = `${type === 'privacy' ? t.privacyTitle : t.termsTitle} — ${apps[slug].name}`
-  const back = released ? `/${lang}/projects/${slug}/` : `/${lang}/projects/`
-  const description = fmt(type === 'privacy' ? ui.meta.privacyDescription : ui.meta.termsDescription, { app: apps[slug].name })
-  const other = type === 'privacy' ? 'terms' : 'privacy'
-  const otherTitle = other === 'privacy' ? t.privacyTitle : t.termsTitle
+  const home = `/${lang}/`
+  let key, title, typeTitle, back, description, other, otherTitle, crumbs, notice, owner
+  if (slug) {
+    const released = releasedApps.includes(slug)
+    key = `/projects/${slug}/${type}/`
+    typeTitle = type === 'privacy' ? t.privacyTitle : t.termsTitle
+    title = `${typeTitle} — ${apps[slug].name}`
+    back = released ? `/${lang}/projects/${slug}/` : `/${lang}/projects/`
+    description = fmt(type === 'privacy' ? ui.meta.privacyDescription : ui.meta.termsDescription, { app: apps[slug].name })
+    other = type === 'privacy' ? 'terms' : 'privacy'
+    otherTitle = other === 'privacy' ? t.privacyTitle : t.termsTitle
+    crumbs = [
+      [ui.pages.home, home],
+      [ui.pages.projectsTitle, `/${lang}/projects/`],
+      [apps[slug].shortName, released ? `/${lang}/projects/${slug}/` : null],
+    ]
+    notice = t.translationNotice
+    owner = 'SH Production'
+  } else {
+    key = `/${type}/`
+    typeTitle = type === 'imprint' ? t.imprintTitle : t.sitePrivacyTitle
+    title = `${typeTitle} — ${portfolio.name}`
+    back = home
+    description = type === 'imprint' ? ui.meta.imprintDescription : ui.meta.sitePrivacyDescription
+    other = type === 'imprint' ? 'privacy' : 'imprint'
+    otherTitle = other === 'imprint' ? t.imprintTitle : t.sitePrivacyTitle
+    crumbs = [[ui.pages.home, home]]
+    notice = t.siteTranslationNotice
+    owner = portfolio.name
+  }
+  const url = SITE_ORIGIN + pathInLang(key, lang)
   const switcher = LANGS.map(
     (l) =>
       `<a class="legal-lang" href="${pathInLang(key, l)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${l.toUpperCase()}<span class="sr-only"> ${LANG_NAMES[l]}</span></a>`,
   ).join('')
-  const notice = t.translationNotice ? `<p class="legal-notice">${escapeHtml(t.translationNotice)}</p>\n` : ''
+  const noticeHtml = notice ? `<p class="legal-notice">${escapeHtml(notice)}</p>\n` : ''
+  const crumbHtml = crumbs
+    .map(([name, href]) => `<li>${href ? `<a href="${href}">${escapeHtml(name)}</a>` : escapeHtml(name)}</li>`)
+    .join('\n      ')
 
   return `<!DOCTYPE html>
 <html lang="${lang}">
@@ -114,19 +142,15 @@ export function renderLegal(lang, slug, type, body, updated) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${escapeHtml(title)}</title>
-  ${headTags({ lang, key, title, description, ogImage: slug, themeColor: '#ffffff', app: released ? apps[slug] : null })}
-  ${legalJsonLd(
-    { ...content, lang },
-    { url: SITE_ORIGIN + pathInLang(key, lang), title, description, lang, updated },
-    released ? [apps[slug].shortName, `${SITE_ORIGIN}/${lang}/projects/${slug}/`] : null,
-    type === 'privacy' ? t.privacyTitle : t.termsTitle,
-  )}
+  ${headTags({ lang, key, title, description, ogImage: slug ?? 'home', themeColor: '#ffffff', app: slug && releasedApps.includes(slug) ? apps[slug] : null })}
+  ${legalJsonLd({ ...content, lang }, { url, title, description, lang, updated }, [
+    ...crumbs.filter(([, href]) => href).map(([name, href]) => [name, SITE_ORIGIN + href]),
+    [typeTitle, url],
+  ])}
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/apps/legal.css">
 </head>
 <body>
@@ -140,18 +164,17 @@ export function renderLegal(lang, slug, type, body, updated) {
   </header>
   <main class="legal-shell legal-main">
     <nav class="legal-breadcrumbs" aria-label="${escapeHtml(ui.meta.breadcrumb)}"><ol>
-      <li><a href="/${lang}/">${escapeHtml(ui.pages.home)}</a></li>
-      <li><a href="/${lang}/projects/">${escapeHtml(ui.pages.projectsTitle)}</a></li>
-      ${releasedApps.includes(slug) ? `<li><a href="/${lang}/projects/${slug}/">${escapeHtml(apps[slug].shortName)}</a></li>` : `<li>${escapeHtml(apps[slug].shortName)}</li>`}
-      <li aria-current="page">${escapeHtml(type === 'privacy' ? t.privacyTitle : t.termsTitle)}</li>
+      ${crumbHtml}
+      <li aria-current="page">${escapeHtml(typeTitle)}</li>
     </ol></nav>
     <p class="legal-updated"><time datetime="${updated}">${escapeHtml(fmt(ui.meta.lastUpdated, { date: formatDate(lang, updated) }))}</time></p>
     <article class="legal-content">
-${notice}${body.trim()}
+${noticeHtml}${body.trim()}
     </article>
     <footer class="legal-footer">
       <a class="legal-footer-link" href="../${other}/">${escapeHtml(otherTitle)}</a>
-      <p class="legal-footer-copy">© SH Production. ${escapeHtml(ui.contact.rights)}</p>
+      ${slug ? `<a class="legal-footer-link" href="/${lang}/imprint/">${escapeHtml(t.imprintTitle)}</a>` : ''}
+      <p class="legal-footer-copy">© ${escapeHtml(owner)}. ${escapeHtml(ui.contact.rights)}</p>
     </footer>
   </main>
 </body>

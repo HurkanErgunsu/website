@@ -54,13 +54,19 @@ function write(urlPath, html) {
   fs.writeFileSync(file, html)
 }
 
+// The client awaits its language chunk before hydrating; preload it so it doesn't wait for the main script.
+const langChunk = Object.fromEntries(
+  fs.readdirSync(path.join(DIST, 'assets')).filter((f) => /^(en|de|tr)-[\w-]+\.js$/.test(f)).map((f) => [f.split('-')[0], `/assets/${f}`]),
+)
+
 function page(pathname, updated) {
   const { html, lang, title, head } = render(pathname, updated)
+  assert.ok(langChunk[lang], `no JS chunk found for language ${lang}`)
   assert.ok(html.length > 1000, `prerender of ${pathname} looks empty`)
   return template
     .replace('<html lang="en">', `<html lang="${lang}">`)
     .replace('<div id="root"></div>', `<div id="root"${updated ? ` data-updated="${updated}"` : ''}>${html}</div>`)
-    .replace(/<title>.*?<\/title>/, `<title>${title}</title>\n    ${head}`)
+    .replace(/<title>.*?<\/title>/, `<title>${title}</title>\n    ${head}\n    <link rel="modulepreload" crossorigin href="${langChunk[lang]}">`)
 }
 
 /** GitHub Pages has no server redirects: canonical + instant meta refresh + JS, with a visible link. */
@@ -100,6 +106,19 @@ for (const lang of LANGS) {
       write(`/${lang}/projects/${slug}/${type}/`, renderLegal(lang, slug, type, body, lastModified([path.relative(ROOT, src)])))
       pages.push({ lang, key: `/projects/${slug}/${type}/`, sources: [path.relative(ROOT, src)] })
     }
+  }
+}
+
+// 2b. Site-wide Impressum and privacy policy (German is the binding original)
+const SITE_LEGAL_TYPES = ['imprint', 'privacy']
+const ownerTodos = new Set()
+for (const lang of LANGS) {
+  for (const type of SITE_LEGAL_TYPES) {
+    const src = path.relative(ROOT, path.join(LEGAL_DIR, lang, 'site', `${type}.html`))
+    const body = fs.readFileSync(path.join(ROOT, src), 'utf8').replace(/<!--\s*REVIEW REQUIRED[\s\S]*?-->\s*/, '')
+    if (body.includes('TODO(owner)')) ownerTodos.add(src)
+    write(`/${lang}/${type}/`, renderLegal(lang, null, type, body, lastModified([src])))
+    pages.push({ lang, key: `/${type}/`, sources: [src] })
   }
 }
 
@@ -161,6 +180,8 @@ const llms = [
   '## Optional',
   '',
   `- [Full text of the English site](${ORIGIN}/llms-full.txt): CV, every app page and FAQ as plain text`,
+  `- [${en.ui.legal.imprintTitle}](${urlOf('de', '/imprint/')}): provider and contact details (German original)`,
+  `- [${en.ui.legal.sitePrivacyTitle}](${urlOf('de', '/privacy/')}): how this website handles personal data (German original)`,
   ...Object.keys(APPS_DATA).flatMap((id) =>
     LEGAL_TYPES.map((type) => `- [${en.apps[id].name} — ${type === 'privacy' ? en.ui.legal.privacyTitle : en.ui.legal.termsTitle}](${urlOf('en', `/projects/${id}/${type}/`)})`),
   ),
@@ -211,4 +232,5 @@ const llmsFull = [
 fs.writeFileSync(path.join(DIST, 'llms-full.txt'), llmsFull)
 
 fs.rmSync(SSR_DIR, { recursive: true, force: true })
-console.log(`prerendered ${Object.keys(ROUTES).length} pages + 404, ${LANGS.length * Object.keys(APPS_DATA).length * LEGAL_TYPES.length} legal pages, ${Object.keys(OLD_SLUGS).length * 2} legal redirects, root redirect`)
+if (ownerTodos.size) console.warn(`⚠ owner TODOs still visible in:\n  ${[...ownerTodos].join('\n  ')}`)
+console.log(`prerendered ${Object.keys(ROUTES).length} pages + 404, ${LANGS.length * SITE_LEGAL_TYPES.length} site legal pages, ${LANGS.length * Object.keys(APPS_DATA).length * LEGAL_TYPES.length} legal pages, ${Object.keys(OLD_SLUGS).length * 2} legal redirects, root redirect`)

@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { PORTFOLIO } from '../../config/appConfig'
 import { fmt, useContent } from '../../i18n'
 import LanguageSwitcher from '../LanguageSwitcher'
@@ -59,7 +59,7 @@ function SocialLink({ href, label, Icon }) {
 export default function HomeFooter() {
   const year = new Date().getFullYear()
   const { theme } = usePortfolioTheme()
-  const { ui, portfolio } = useContent()
+  const { lang, ui, portfolio } = useContent()
 
   return (
     <footer
@@ -70,14 +70,14 @@ export default function HomeFooter() {
         borderColor: theme.border,
       }}
     >
-      <motion.div
+      <m.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={viewportOnce}
         className={footerContainerClass}
       >
-        <motion.div variants={fadeInUp} className="max-w-2xl text-left">
+        <m.div variants={fadeInUp} className="max-w-2xl text-left">
           <h2 className={sectionTitleClass} style={{ color: theme.text }}>
             {ui.contact.title}
           </h2>
@@ -100,7 +100,7 @@ export default function HomeFooter() {
               href={PORTFOLIO.cvUrl}
               download
               className={`inline-flex items-center justify-center rounded-xl px-5 py-2.5 text-white shadow-lg shadow-blue-500/20 transition hover:brightness-110 ${buttonTextClass}`}
-              style={{ backgroundColor: theme.accent }}
+              style={{ backgroundColor: theme.accentSolid }}
             >
               {ui.hero.downloadCv}
             </a>
@@ -112,11 +112,11 @@ export default function HomeFooter() {
               {ui.contact.projectsButton}
             </button>
           </div>
-        </motion.div>
+        </m.div>
 
-        <motion.div variants={fadeInUp} className="mt-8 max-w-xl">
-          <ContactFields source="Portfolio" accent={theme.accent} textColor={theme.text} />
-        </motion.div>
+        <m.div variants={fadeInUp} className="mt-8 max-w-xl">
+          <ContactFields source="Portfolio" accent={theme.accentSolid} textColor={theme.text} />
+        </m.div>
 
         <div
           className={footerDividerClass}
@@ -124,7 +124,7 @@ export default function HomeFooter() {
           aria-hidden="true"
         />
 
-        <motion.div
+        <m.div
           variants={fadeInUp}
           className="flex flex-col items-center justify-between gap-6 sm:flex-row"
         >
@@ -138,9 +138,13 @@ export default function HomeFooter() {
 
           <p className={contentDescriptionClass} style={{ color: theme.footerText }}>
             &copy; {year} {portfolio.name}. {ui.contact.rights}
+            {' · '}
+            <a href={`/${lang}/imprint/`} className="underline-offset-2 hover:underline">{ui.legal.imprintTitle}</a>
+            {' · '}
+            <a href={`/${lang}/privacy/`} className="underline-offset-2 hover:underline">{ui.legal.sitePrivacyTitle}</a>
           </p>
-        </motion.div>
-      </motion.div>
+        </m.div>
+      </m.div>
     </footer>
   )
 }

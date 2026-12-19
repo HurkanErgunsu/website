@@ -1,6 +1,7 @@
 // schema.org JSON-LD, one @graph per page. Only content that is visible on the page is marked up.
 import { LANGS } from './i18n'
 import { SITE_ORIGIN } from './routes'
+import { largestImage } from './images'
 
 const PERSON_ID = `${SITE_ORIGIN}/#person`
 const WEBSITE_ID = `${SITE_ORIGIN}/#website`
@@ -15,7 +16,7 @@ function person(content, full) {
     '@id': PERSON_ID,
     name: portfolio.name,
     url: `${SITE_ORIGIN}/${lang}/`,
-    image: abs(portfolio.portrait),
+    image: abs(largestImage(portfolio.portrait)),
     description: portfolio.bio,
     jobTitle: ui.header.role,
     email: `mailto:${portfolio.email}`,
@@ -68,12 +69,12 @@ function app(content, appData, pageUrl) {
     name: appData.name,
     description: appData.whatIs,
     url: pageUrl,
-    image: abs(appData.logo),
+    image: abs(largestImage(appData.logo)),
     operatingSystem: [appData.stores.ios && 'iOS', appData.stores.android && 'Android'].filter(Boolean).join(', '),
     applicationCategory: appData.category,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
     ...(stores.length && { installUrl: stores, downloadUrl: stores }),
-    screenshot: appData.screenshots.filter((s) => s.src).map((s) => abs(s.src)),
+    screenshot: appData.screenshots.filter((s) => s.src).map((s) => abs(largestImage(s.src))),
     author: { '@id': PERSON_ID },
     // TODO(owner): add inLanguage with the languages the app itself supports.
   }
@@ -119,16 +120,11 @@ export function pageJsonLd(route, content, page) {
 }
 
 /** JSON-LD for a legal page: the page itself with its breadcrumb trail. */
-export function legalJsonLd(content, page, appCrumb, typeTitle) {
-  const { ui, lang } = content
+/** crumbs: [[name, absoluteUrl], …] ending with the page itself. */
+export function legalJsonLd(content, page, crumbs) {
   return toScript([
     webPage('WebPage', page, { breadcrumb: { '@id': `${page.url}#breadcrumb` } }),
-    breadcrumbs(page.url, [
-      [ui.pages.home, `${SITE_ORIGIN}/${lang}/`],
-      [ui.pages.projectsTitle, `${SITE_ORIGIN}/${lang}/projects/`],
-      appCrumb, // null when the app has no page yet
-      [typeTitle, page.url],
-    ].filter(Boolean)),
+    breadcrumbs(page.url, crumbs),
     website(content),
   ])
 }
