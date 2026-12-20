@@ -1,5 +1,5 @@
 import { StrictMode } from 'react'
-import { hydrateRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 import { resolveRoute } from './routes'
@@ -10,9 +10,11 @@ const { pathname } = window.location
 const root = document.getElementById('root')
 const rawContent = await contentByLang[`./content/${resolveRoute(pathname).lang}.json`]()
 
-hydrateRoot(
-  root,
+const app = (
   <StrictMode>
     <App pathname={pathname} rawContent={rawContent} updated={root.dataset.updated} />
-  </StrictMode>,
+  </StrictMode>
 )
+// `npm run dev` serves an empty #root (no prerender), so render instead of hydrating there.
+if (root.hasChildNodes()) hydrateRoot(root, app)
+else createRoot(root).render(app)
