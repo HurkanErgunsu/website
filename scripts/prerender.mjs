@@ -88,6 +88,14 @@ function redirectPage(to, script = `location.replace(${JSON.stringify(to)} + loc
 `
 }
 
+// 0. Every configured image must have its generated variants (a missing source would ship broken <img>s)
+for (const app of Object.values(APPS_DATA)) {
+  for (const base of [app.logo, ...app.screenshots.map((s) => s.src)].filter(Boolean)) {
+    const file = `${base}-${base.includes('/icons/') ? 192 : 480}.webp`
+    assert.ok(fs.existsSync(path.join(DIST, file)), `missing image ${file}: add its source to src/images/`)
+  }
+}
+
 // 1. Real pages
 for (const [pathname, route] of Object.entries(ROUTES)) {
   const sources = [`src/content/${route.lang}.json`, 'src/config/appConfig.js']

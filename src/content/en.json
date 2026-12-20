@@ -347,7 +347,7 @@
         ]
       },
       "trustLine": "100% On-Device Processing • Your files never leave your phone",
-      "visualsDescription": "Swipe through real app screens — document import, page editing, and export in a fast, on-device workflow.",
+      "visualsDescription": "Swipe through File2PDF’s screens — convert any file, scan documents, merge, compress and sign, all offline on your device.",
       "footerDescription": "Turn photos and office documents into PDFs on your phone — merged, formatted, and exported locally on your device.",
       "logoAlt": "File2PDF: PDF Converter app icon",
       "tldrCards": [
@@ -402,12 +402,12 @@
         "successMessage": "Thanks! We'll get back to you soon."
       },
       "screenshotLabels": [
-        "Documents",
-        "Edit Pages",
-        "Format",
-        "Export",
-        "Share & Save",
-        "Export Quality"
+        "Any file to PDF: photos, Word, Excel and more",
+        "Scan anything: receipts, contracts, notes and IDs",
+        "100% offline: your files never leave your phone",
+        "Merge and shrink: reorder pages, compress files",
+        "Sign anywhere: fill and sign contracts in seconds",
+        "No account, no uploads, works in airplane mode"
       ],
       "whatIs": "File2PDF: PDF Converter is a mobile app that turns photos, scans and documents into PDFs. It imports camera captures, gallery images and Word, Excel, PowerPoint, text and image files, lets you merge and reorder pages, and exports with your chosen page size, margins and quality. All conversion happens on the device; Plus removes the free version's limits."
     },
@@ -437,7 +437,7 @@
         ]
       },
       "trustLine": "Encrypted on your device • Morning overview & daily recap reminders",
-      "visualsDescription": "Swipe through real app screens — daily planning, calendar scheduling, and smart reminders in a polished planner experience.",
+      "visualsDescription": "Swipe through Planly’s screens — your day, routines, habit streaks, weekly recap, brain dump and Home Screen widgets.",
       "footerDescription": "Organize your day with tasks, calendar scheduling, smart reminders, and widgets — encrypted and stored on your device.",
       "logoAlt": "Planly: Smart Planner app icon",
       "tldrCards": [
@@ -496,9 +496,14 @@
         "successMessage": "Thanks! We'll get back to you soon."
       },
       "screenshotLabels": [
-        "Today Planner",
-        "Calendar",
-        "Settings"
+        "Your cute daily routine planner",
+        "Plan your whole day in one place",
+        "Share your week in style",
+        "Routines that feel like self-care",
+        "Grow an oak with every streak",
+        "Brain dump it. Get a plan.",
+        "Your day on your Home Screen",
+        "Make it totally yours"
       ],
       "whatIs": "Planly: Smart Planner is a daily planner app for tasks and events. It combines a today view with progress tracking, a calendar, category labels, timed reminders with a morning overview and an evening recap, and home-screen widgets. Planner data is encrypted and stored on the device, with optional iCloud backup and cloud sync. Plus unlocks unlimited tasks and planning."
     },

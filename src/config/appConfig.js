@@ -134,32 +134,32 @@ export const APPS_DATA = {
       {
         id: 1,
         src: "/img/screenshots/pdf-converter/1",
-        color: "from-red-500 to-red-800"
+        framed: true
       },
       {
         id: 2,
         src: "/img/screenshots/pdf-converter/2",
-        color: "from-red-600 to-rose-900"
+        framed: true
       },
       {
         id: 3,
         src: "/img/screenshots/pdf-converter/3",
-        color: "from-rose-600 to-red-900"
+        framed: true
       },
       {
         id: 4,
         src: "/img/screenshots/pdf-converter/4",
-        color: "from-red-500 to-red-700"
+        framed: true
       },
       {
         id: 5,
         src: "/img/screenshots/pdf-converter/5",
-        color: "from-red-600 to-red-800"
+        framed: true
       },
       {
         id: 6,
         src: "/img/screenshots/pdf-converter/6",
-        color: "from-rose-500 to-red-800"
+        framed: true
       }
     ]
   },
@@ -195,17 +195,42 @@ export const APPS_DATA = {
       {
         id: 1,
         src: "/img/screenshots/planner/1",
-        color: "from-sky-400 to-indigo-500"
+        framed: true
       },
       {
         id: 2,
         src: "/img/screenshots/planner/2",
-        color: "from-blue-400 to-violet-500"
+        framed: true
       },
       {
         id: 3,
         src: "/img/screenshots/planner/3",
-        color: "from-indigo-400 to-purple-500"
+        framed: true
+      },
+      {
+        id: 4,
+        src: "/img/screenshots/planner/4",
+        framed: true
+      },
+      {
+        id: 5,
+        src: "/img/screenshots/planner/5",
+        framed: true
+      },
+      {
+        id: 6,
+        src: "/img/screenshots/planner/6",
+        framed: true
+      },
+      {
+        id: 7,
+        src: "/img/screenshots/planner/7",
+        framed: true
+      },
+      {
+        id: 8,
+        src: "/img/screenshots/planner/8",
+        framed: true
       }
     ]
   },

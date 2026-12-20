@@ -347,7 +347,7 @@
         ]
       },
       "trustLine": "100 % Verarbeitung auf dem Gerät • Deine Dateien verlassen nie dein Smartphone",
-      "visualsDescription": "Wisch dich durch echte App-Screens – Dokumente importieren, Seiten bearbeiten und exportieren in einem schnellen Ablauf direkt auf dem Gerät.",
+      "visualsDescription": "Wisch dich durch File2PDFs Screens – Dateien umwandeln, Dokumente scannen, zusammenfügen, komprimieren und unterschreiben, komplett offline.",
       "footerDescription": "Mach aus Fotos und Office-Dokumenten PDFs auf deinem Smartphone – zusammengeführt, formatiert und lokal auf deinem Gerät exportiert.",
       "logoAlt": "App-Symbol von File2PDF: PDF Converter",
       "tldrCards": [
@@ -402,12 +402,12 @@
         "successMessage": "Danke! Wir melden uns bald bei dir."
       },
       "screenshotLabels": [
-        "Dokumente",
-        "Seiten bearbeiten",
-        "Format",
-        "Export",
-        "Teilen & Speichern",
-        "Exportqualität"
+        "Jede Datei zu PDF: Fotos, Word, Excel und mehr",
+        "Alles scannen: Belege, Verträge, Notizen und Ausweise",
+        "100 % offline: deine Dateien bleiben auf deinem Handy",
+        "Zusammenfügen und verkleinern: Seiten ordnen, Dateien komprimieren",
+        "Überall unterschreiben: Verträge in Sekunden ausfüllen und signieren",
+        "Kein Konto, keine Uploads, funktioniert im Flugmodus"
       ],
       "whatIs": "File2PDF: PDF Converter ist eine App, die Fotos, Scans und Dokumente in PDFs umwandelt. Sie übernimmt Kameraaufnahmen, Bilder aus der Galerie sowie Word-, Excel-, PowerPoint-, Text- und Bilddateien, lässt dich Seiten zusammenführen und neu anordnen und exportiert mit gewählter Seitengröße, Rändern und Qualität. Alles wird auf dem Gerät verarbeitet; Plus hebt die Grenzen der Gratisversion auf."
     },
@@ -437,7 +437,7 @@
         ]
       },
       "trustLine": "Verschlüsselt auf deinem Gerät • Erinnerungen für Morgenüberblick & Tagesrückblick",
-      "visualsDescription": "Wisch dich durch echte App-Screens – Tagesplanung, Kalenderplanung und smarte Erinnerungen in einem durchdachten Planer.",
+      "visualsDescription": "Wisch dich durch Planlys Screens – dein Tag, Routinen, Gewohnheitsserien, Wochenrückblick, Brain Dump und Homescreen-Widgets.",
       "footerDescription": "Organisiere deinen Tag mit Aufgaben, Kalenderplanung, smarten Erinnerungen und Widgets – verschlüsselt und auf deinem Gerät gespeichert.",
       "logoAlt": "App-Symbol von Planly: Smart Planner",
       "tldrCards": [
@@ -496,9 +496,14 @@
         "successMessage": "Danke! Wir melden uns bald bei dir."
       },
       "screenshotLabels": [
-        "Tagesplaner",
-        "Kalender",
-        "Einstellungen"
+        "Dein süßer Tagesroutine-Planer",
+        "Plane deinen ganzen Tag an einem Ort",
+        "Teile deine Woche mit Stil",
+        "Routinen, die sich wie Selbstfürsorge anfühlen",
+        "Lass mit jeder Serie eine Eiche wachsen",
+        "Alles aufschreiben, Plan bekommen",
+        "Dein Tag auf deinem Homescreen",
+        "Mach sie ganz zu deiner"
       ],
       "whatIs": "Planly: Smart Planner ist eine Planer-App für Aufgaben und Termine. Sie verbindet eine Tagesansicht mit Fortschrittsanzeige, einen Kalender, Kategorien, zeitgesteuerte Erinnerungen mit Morgenüberblick und Tagesrückblick sowie Widgets für den Homescreen. Die Daten werden verschlüsselt auf dem Gerät gespeichert, optional mit iCloud-Backup und Cloud-Sync. Plus schaltet unbegrenzte Aufgaben und Planung frei."
     },

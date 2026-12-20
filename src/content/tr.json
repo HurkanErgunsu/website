@@ -347,7 +347,7 @@
         ]
       },
       "trustLine": "%100 Cihaz İçi İşleme • Dosyaların telefonundan asla çıkmaz",
-      "visualsDescription": "Gerçek uygulama ekranlarına göz at — belge içe aktarma, sayfa düzenleme ve dışa aktarma, hızlı ve cihaz içi bir iş akışında.",
+      "visualsDescription": "File2PDF ekranlarına göz at — her dosyayı dönüştür, belge tara, birleştir, sıkıştır ve imzala; hepsi cihazında, çevrimdışı.",
       "footerDescription": "Fotoğrafları ve ofis belgelerini telefonunda PDF'e dönüştür — birleştirme, biçimlendirme ve dışa aktarma tamamen cihazında yapılır.",
       "logoAlt": "File2PDF: PDF Converter uygulama simgesi",
       "tldrCards": [
@@ -402,12 +402,12 @@
         "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
       },
       "screenshotLabels": [
-        "Belgeler",
-        "Sayfaları Düzenle",
-        "Biçim",
-        "Dışa Aktar",
-        "Paylaş ve Kaydet",
-        "Dışa Aktarma Kalitesi"
+        "Her dosyadan PDF: fotoğraf, Word, Excel ve fazlası",
+        "Her şeyi tara: fiş, sözleşme, not ve kimlik",
+        "%100 çevrimdışı: dosyaların telefonundan çıkmaz",
+        "Birleştir ve küçült: sayfaları sırala, dosyaları sıkıştır",
+        "Her yerde imzala: sözleşmeleri saniyeler içinde doldur ve imzala",
+        "Hesap yok, yükleme yok, uçak modunda çalışır"
       ],
       "whatIs": "File2PDF: PDF Converter, fotoğrafları, taramaları ve belgeleri PDF'ye dönüştüren bir mobil uygulamadır. Kamera çekimlerini, galeri görsellerini ve Word, Excel, PowerPoint, metin ve görsel dosyalarını içe aktarır; sayfaları birleştirip yeniden sıralamanı sağlar ve seçtiğin sayfa boyutu, kenar boşluğu ve kaliteyle dışa aktarır. Tüm dönüştürme cihazda yapılır; Plus ücretsiz sürümün sınırlarını kaldırır."
     },
@@ -437,7 +437,7 @@
         ]
       },
       "trustLine": "Cihazında şifreli • Sabah özeti ve günlük değerlendirme hatırlatıcıları",
-      "visualsDescription": "Gerçek uygulama ekranlarına göz at — günlük planlama, takvim planlama ve akıllı hatırlatıcılar, özenle tasarlanmış bir planlayıcı deneyiminde.",
+      "visualsDescription": "Planly ekranlarına göz at — günün, rutinler, alışkanlık serileri, haftalık özet, brain dump ve ana ekran widget’ları.",
       "footerDescription": "Gününü görevler, takvim planlama, akıllı hatırlatıcılar ve widget'larla düzenle — şifrelenmiş ve cihazında saklanır.",
       "logoAlt": "Planly: Smart Planner uygulama simgesi",
       "tldrCards": [
@@ -496,9 +496,14 @@
         "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
       },
       "screenshotLabels": [
-        "Bugünün Planı",
-        "Takvim",
-        "Ayarlar"
+        "Sevimli günlük rutin planlayıcın",
+        "Tüm gününü tek yerde planla",
+        "Haftanı tarzınla paylaş",
+        "Kendine bakım gibi hissettiren rutinler",
+        "Her seriyle bir meşe ağacı büyüt",
+        "Aklındakileri dök, planını al",
+        "Günün ana ekranında",
+        "Tamamen sana özel yap"
       ],
       "whatIs": "Planly: Smart Planner, görevler ve etkinlikler için günlük bir planlayıcı uygulamasıdır. İlerleme takibi olan bir bugün görünümünü, takvimi, kategori etiketlerini, sabah özeti ve akşam değerlendirmesi içeren zamanlı hatırlatıcıları ve ana ekran widget'larını bir araya getirir. Veriler şifrelenerek cihazda saklanır; isteğe bağlı iCloud yedeklemesi ve bulut senkronizasyonu vardır. Plus sınırsız görev ve planlama sunar."
     },

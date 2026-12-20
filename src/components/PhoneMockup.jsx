@@ -14,8 +14,8 @@ export default function PhoneMockup({ screenshot, theme }) {
             <Picture
               base={screenshot.src}
               sizes={SIZES}
-              width={1284}
-              height={2778}
+              width={920}
+              height={2000}
               alt={label}
               className="h-full w-full object-contain object-center"
               draggable={false}
@@ -49,7 +49,8 @@ export default function PhoneMockup({ screenshot, theme }) {
           </div>
         </div>
       )}
-      {screenshot.label && (
+      {/* Store-style images carry their own headline, so the label is only the alt text. */}
+      {screenshot.label && !isMarketingFrame && (
         <figcaption
           className="mt-3 bg-transparent text-center text-sm font-medium"
           style={{ color: theme?.textMuted ?? '#6b7280' }}
