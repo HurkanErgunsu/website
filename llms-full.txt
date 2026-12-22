@@ -120,41 +120,49 @@ A: Email us at ergunsu.apps@gmail.com with your device model and a description o
 
 ## Planly: Cute Daily Planner
 
-Planly: Cute Daily Planner is a daily planner app for tasks and events. It combines a today view with progress tracking, a calendar, category labels, timed reminders with a morning overview and an evening recap, and home-screen widgets. Planner data is encrypted and stored on the device, with optional iCloud backup and cloud sync. Plus unlocks unlimited tasks and planning.
+Planly: Cute Daily Planner is an app for your routines, habits and to-do list, with Hazel, a little squirrel who cheers you on. Plan tasks with time, color and emoji, start from cozy routine templates and grow an oak day by day. Your plans stay on your device and you don't need an account.
 
 Page: https://ergunsu.com/en/projects/planner/
 App Store: https://apps.apple.com/app/planly-planner-shared-lists/id6761867070
+Google Play: https://play.google.com/store/apps/details?id=com.ergunsu.planner
 Privacy policy: https://ergunsu.com/apps/planner/privacy/
 
 ### Features
 
-- Today at a Glance: Progress ring, motivational greetings, and category filters — see what’s open, overdue, and done at a glance.
-- Calendar & Categories: Plan tasks across days with the full calendar. Organize with Personal, Wellness, Birthday, Focus, and Work labels.
-- Smart Reminders: Timed task nudges, a morning overview at 9:00, daily recap at 20:30, and 35 customizable notification tones.
-- Widgets & Backup: Home-screen widgets on iOS and Android, optional iCloud backup, and cloud sync to keep your planner with you.
+- Plan Your Day: Add tasks with time, duration, color and emoji, and see your whole week at a glance.
+- Mood & Water: Log your mood and your water in one tap.
+- Routines That Feel Like Self-Care: Start from cozy templates for morning, evening, self-care and study. Check off steps and build gentle habits.
+- Grow an Oak: Every day you show up, your acorn grows into an oak. Collect stickers and celebrate perfect days.
+- Brain Dump: Write down everything on your mind and get a tidy plan back.
+- Share Your Week: Turn your week into a pretty recap card for your Stories.
+- Make It Yours: Add Home Screen widgets in cute styles and choose a Hazel app icon.
+- Private by Design: Your plans stay on your device, with no account needed. On iPhone, back them up to iCloud Drive anytime.
 
 ### FAQ
 
 Q: What is Planly?
-A: Planly is a daily planner for tasks and events — with progress tracking, category filters, smart reminders, calendar scheduling, and home-screen widgets.
+A: Planly is a cute daily planner for your routines, habits and to-do list. Hazel, a little squirrel, cheers you on while your acorn grows into an oak.
+
+Q: What is the 2027 New Year Reset?
+A: It is a set of seven small steps for a calm January. You add it to your planner in one tap and begin gently.
 
 Q: What is the difference between free and Plus?
-A: Free includes up to 8 tasks per day and planning about 11 days ahead with basic categories. Plus unlocks unlimited tasks, unlimited future planning, the full Calendar tab, Focus & Work categories, and richer task details like duration and importance.
+A: The free plan includes 8 tasks a day and planning up to 10 days ahead. Planly Plus removes these limits.
+
+Q: How can I pay for Planly Plus?
+A: Plus comes as a monthly or yearly subscription, or as a one-time lifetime purchase that never renews. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the period. You can manage or cancel them anytime in your account settings.
 
 Q: Where is my data stored?
-A: Your planner data is encrypted and stored on your device. Optional iCloud Drive backup and cloud sync are available from Settings.
+A: Your plans stay on your device, and you don't need an account. On iPhone, you can back them up to iCloud Drive anytime.
 
-Q: How do notifications work?
-A: Planly can remind you before timed tasks, send a morning overview at 9:00, and a daily recap at 20:30. Pick from 35 notification tones in Settings.
+Q: How does Brain Dump work?
+A: You write down everything on your mind and Planly turns it into a tidy plan. You review it before anything is added.
 
-Q: Are there home-screen widgets?
-A: Yes. iOS includes Today Progress, Next Task, Next Tasks, and Upcoming Tasks widgets. Android includes an Event Hub widget.
-
-Q: How do I restore my Plus purchase?
-A: Open Settings and tap Restore Purchase. Your subscription is managed through the App Store or Google Play.
+Q: Are there Home Screen widgets?
+A: Yes. Planly has Home Screen widgets in several cute styles, and you can choose a Hazel app icon to match.
 
 Q: How can I contact support?
-A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. You can also use Get Help in Settings.
+A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue.
 
 ## Pandi: GLP-1 Tracker App
 

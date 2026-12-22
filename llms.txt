@@ -10,7 +10,7 @@ The site is available in English, German and Turkish; every page exists under /e
 - [Projects](https://ergunsu.com/en/projects/): Indie iOS and Android apps by Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF and Planly, with Pandi and WaterSync coming soon.
 - [Precise Bubble Level](https://ergunsu.com/en/projects/bubble-level/): 4 leveling modes, real-time precision & haptic feedback — 100% offline.
 - [File2PDF: PDF Converter](https://ergunsu.com/en/projects/pdf-converter/): Turn photos and documents into PDFs — camera, gallery, Word, Excel & more. Processed on your device.
-- [Planly: Cute Daily Planner](https://ergunsu.com/en/projects/planner/): Organize your day with style — daily tasks, calendar scheduling, smart reminders, and home-screen widgets in one beautiful planner.
+- [Planly: Cute Daily Planner](https://ergunsu.com/en/projects/planner/): A cute daily planner for your routines, habits and to-do list — with Hazel, a little squirrel who cheers you on.
 - [Pandi: GLP-1 Tracker App](https://ergunsu.com/en/projects/pandi/): Log a dose in two taps, see your estimated medication level and bring a clear summary to your next appointment. Your health data stays on your device.
 
 ## Deutsch (German)
@@ -19,7 +19,7 @@ The site is available in English, German and Turkish; every page exists under /e
 - [Projekte](https://ergunsu.com/de/projects/): Indie-Apps für iOS und Android von Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF und Planly – Pandi und WaterSync folgen bald.
 - [Precise Bubble Level](https://ergunsu.com/de/projects/bubble-level/): 4 Messmodi, Präzision in Echtzeit & haptisches Feedback – 100 % offline.
 - [File2PDF: PDF Converter](https://ergunsu.com/de/projects/pdf-converter/): Mach aus Fotos und Dokumenten PDFs – per Kamera, aus der Galerie, aus Word, Excel & mehr. Verarbeitet direkt auf deinem Gerät.
-- [Planly: Cute Daily Planner](https://ergunsu.com/de/projects/planner/): Organisiere deinen Tag mit Stil – Tagesaufgaben, Kalenderplanung, smarte Erinnerungen und Homescreen-Widgets in einem schönen Planer.
+- [Planly: Cute Daily Planner](https://ergunsu.com/de/projects/planner/): Ein süßer Tagesplaner für Routinen, Gewohnheiten und To-dos – mit Hazel, dem kleinen Eichhörnchen, das dich anfeuert.
 - [Pandi: GLP-1 Tracker App](https://ergunsu.com/de/projects/pandi/): Dosis mit zwei Tipps eintragen, geschätzten Medikamentenspiegel sehen, klare Übersicht zum Termin mitbringen. Gesundheitsdaten bleiben auf dem Gerät.
 
 ## Türkçe (Turkish)
@@ -28,7 +28,7 @@ The site is available in English, German and Turkish; every page exists under /e
 - [Projeler](https://ergunsu.com/tr/projects/): Turan Hürkan Ergünsu'nun iOS ve Android uygulamaları: Precise Bubble Level, File2PDF ve Planly – Pandi ve WaterSync yakında geliyor.
 - [Precise Bubble Level](https://ergunsu.com/tr/projects/bubble-level/): 4 ölçüm modu, gerçek zamanlı hassasiyet ve dokunsal geri bildirim — %100 çevrimdışı.
 - [File2PDF: PDF Converter](https://ergunsu.com/tr/projects/pdf-converter/): Fotoğrafları ve belgeleri PDF'e dönüştür — kamera, galeri, Word, Excel ve daha fazlası. Tümü cihazında işlenir.
-- [Planly: Cute Daily Planner](https://ergunsu.com/tr/projects/planner/): Gününü tarzla düzenle — günlük görevler, takvim planlama, akıllı hatırlatıcılar ve ana ekran widget'ları tek bir şık planlayıcıda.
+- [Planly: Cute Daily Planner](https://ergunsu.com/tr/projects/planner/): Rutinlerin, alışkanlıkların ve yapılacakların için sevimli bir günlük planlayıcı — sana destek olan minik sincap Hazel ile.
 - [Pandi: GLP-1 Tracker App](https://ergunsu.com/tr/projects/pandi/): Dozunu iki dokunuşla kaydet, tahmini ilaç seviyeni gör ve bir sonraki randevuna net bir özetle git. Sağlık verilerin cihazında kalır.
 
 ## Optional
