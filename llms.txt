@@ -2,7 +2,7 @@
 
 > Turan Hürkan Ergünsu is a Technical Computer Science student at Leibniz University Hannover, based in Hannover, Germany, who builds and publishes iOS and Android apps.
 
-The site is available in English, German and Turkish; every page exists under /en/, /de/ and /tr/. Contact: hurkan.ergunsu@gmail.com.
+The site is available in English, German and Turkish; every page exists under /en/, /de/ and /tr/ (English app legal pages: /apps/). Contact: hurkan.ergunsu@gmail.com.
 
 ## English
 
@@ -36,13 +36,13 @@ The site is available in English, German and Turkish; every page exists under /e
 - [Full text of the English site](https://ergunsu.com/llms-full.txt): CV, every app page and FAQ as plain text
 - [Legal Notice](https://ergunsu.com/de/imprint/): provider and contact details (German original)
 - [Privacy Policy (website)](https://ergunsu.com/de/privacy/): how this website handles personal data (German original)
-- [Precise Bubble Level — Privacy Policy](https://ergunsu.com/en/projects/bubble-level/privacy/)
-- [Precise Bubble Level — Terms & Conditions](https://ergunsu.com/en/projects/bubble-level/terms/)
-- [File2PDF: PDF Converter — Privacy Policy](https://ergunsu.com/en/projects/pdf-converter/privacy/)
-- [File2PDF: PDF Converter — Terms & Conditions](https://ergunsu.com/en/projects/pdf-converter/terms/)
-- [Planly: Cute Daily Planner — Privacy Policy](https://ergunsu.com/en/projects/planner/privacy/)
-- [Planly: Cute Daily Planner — Terms & Conditions](https://ergunsu.com/en/projects/planner/terms/)
-- [Pandi: GLP-1 Tracker App — Privacy Policy](https://ergunsu.com/en/projects/pandi/privacy/)
-- [Pandi: GLP-1 Tracker App — Terms & Conditions](https://ergunsu.com/en/projects/pandi/terms/)
-- [WaterSync: Water Tracker — Privacy Policy](https://ergunsu.com/en/projects/water-sync/privacy/)
-- [WaterSync: Water Tracker — Terms & Conditions](https://ergunsu.com/en/projects/water-sync/terms/)
+- [Precise Bubble Level — Privacy Policy](https://ergunsu.com/apps/bubble-level/privacy/)
+- [Precise Bubble Level — Terms & Conditions](https://ergunsu.com/apps/bubble-level/terms/)
+- [File2PDF: PDF Converter — Privacy Policy](https://ergunsu.com/apps/pdf-converter/privacy/)
+- [File2PDF: PDF Converter — Terms & Conditions](https://ergunsu.com/apps/pdf-converter/terms/)
+- [Planly: Cute Daily Planner — Privacy Policy](https://ergunsu.com/apps/planner/privacy/)
+- [Planly: Cute Daily Planner — Terms & Conditions](https://ergunsu.com/apps/planner/terms/)
+- [Pandi: GLP-1 Tracker App — Privacy Policy](https://ergunsu.com/apps/glp1-tracker/privacy/)
+- [Pandi: GLP-1 Tracker App — Terms & Conditions](https://ergunsu.com/apps/glp1-tracker/terms/)
+- [WaterSync: Water Tracker — Privacy Policy](https://ergunsu.com/apps/water-tracker/privacy/)
+- [WaterSync: Water Tracker — Terms & Conditions](https://ergunsu.com/apps/water-tracker/terms/)

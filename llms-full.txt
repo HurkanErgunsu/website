@@ -57,7 +57,7 @@ Precise Bubble Level is a spirit-level app for iOS and Android. It offers four l
 Page: https://ergunsu.com/en/projects/bubble-level/
 App Store: https://apps.apple.com/de/app/bubble-level-angle-finder/id6762563537
 Google Play: https://play.google.com/store/apps/details?id=com.ergunsu.bubblelevel
-Privacy policy: https://ergunsu.com/en/projects/bubble-level/privacy/
+Privacy policy: https://ergunsu.com/apps/bubble-level/privacy/
 
 ### Features
 
@@ -89,7 +89,7 @@ File2PDF: PDF Converter is a mobile app that turns photos, scans and documents i
 
 Page: https://ergunsu.com/en/projects/pdf-converter/
 App Store: https://apps.apple.com/de/app/pdf-converter-docs-images/id6761284464
-Privacy policy: https://ergunsu.com/en/projects/pdf-converter/privacy/
+Privacy policy: https://ergunsu.com/apps/pdf-converter/privacy/
 
 ### Features
 
@@ -124,7 +124,7 @@ Planly: Cute Daily Planner is a daily planner app for tasks and events. It combi
 
 Page: https://ergunsu.com/en/projects/planner/
 App Store: https://apps.apple.com/app/planly-planner-shared-lists/id6761867070
-Privacy policy: https://ergunsu.com/en/projects/planner/privacy/
+Privacy policy: https://ergunsu.com/apps/planner/privacy/
 
 ### Features
 
@@ -161,7 +161,7 @@ A: Email us at ergunsu.apps@gmail.com with your device model and a description o
 Pandi is a calm, private companion for life on a GLP-1 medication. Log a dose in two taps, see when the next one is due, and keep weight, side effects, water and protein in one place. Your health data stays on your device. Pandi is a tracking tool and does not give medical advice.
 
 Page: https://ergunsu.com/en/projects/pandi/
-Privacy policy: https://ergunsu.com/en/projects/pandi/privacy/
+Privacy policy: https://ergunsu.com/apps/glp1-tracker/privacy/
 
 ### Features
 
@@ -200,7 +200,7 @@ A: Email us at ergunsu.apps@gmail.com with your device model and a description o
 
 WaterSync: Water Tracker is an upcoming hydration app that links drinking reminders to the time of day. It splits the day into morning, afternoon and evening windows based on your sleep-wake cycle, counts water, tea and coffee toward a net fluid balance, and shows daily to yearly reports. It is not a medical device and gives no medical advice.
 
-Privacy policy: https://ergunsu.com/en/projects/water-sync/privacy/
+Privacy policy: https://ergunsu.com/apps/water-tracker/privacy/
 
 ### Features
 
