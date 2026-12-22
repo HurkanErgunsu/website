@@ -417,82 +417,106 @@
     "planner": {
       "name": "Planly: Cute Daily Planner",
       "shortName": "Planly",
-      "slogan": "Organize your day with style — daily tasks, calendar scheduling, smart reminders, and home-screen widgets in one beautiful planner.",
+      "slogan": "A cute daily planner for your routines, habits and to-do list — with Hazel, a little squirrel who cheers you on.",
       "hero": {
-        "badge": "Planly is now on the App Store!",
+        "badge": "New: the 2027 New Year Reset",
         "headline": [
           [
             {
-              "text": "Organize your day",
+              "text": "Your cute daily planner",
               "accent": false
             }
           ],
           [
             {
-              "text": "professionally",
+              "text": "for gentle routines",
               "accent": true
             },
             {
-              "text": " with Planly.",
+              "text": "",
               "accent": false
             }
           ]
         ]
       },
-      "trustLine": "Encrypted on your device • Morning overview & daily recap reminders",
+      "trustLine": "No account needed • Your plans stay on your device",
       "visualsDescription": "Swipe through Planly’s screens — your day, routines, habit streaks, weekly recap, brain dump and Home Screen widgets.",
-      "footerDescription": "Organize your day with tasks, calendar scheduling, smart reminders, and widgets — encrypted and stored on your device.",
+      "footerDescription": "A cute daily planner for routines, habits and to-dos. Your plans stay on your device, no account needed.",
       "logoAlt": "Planly: Cute Daily Planner app icon",
       "tldrCards": [
         {
-          "icon": "☀️",
-          "title": "Today at a Glance",
-          "description": "Progress ring, motivational greetings, and category filters — see what’s open, overdue, and done at a glance."
+          "icon": "🗓️",
+          "title": "Plan Your Day",
+          "description": "Add tasks with time, duration, color and emoji, and see your whole week at a glance."
         },
         {
-          "icon": "📅",
-          "title": "Calendar & Categories",
-          "description": "Plan tasks across days with the full calendar. Organize with Personal, Wellness, Birthday, Focus, and Work labels."
+          "icon": "💧",
+          "title": "Mood & Water",
+          "description": "Log your mood and your water in one tap."
         },
         {
-          "icon": "🔔",
-          "title": "Smart Reminders",
-          "description": "Timed task nudges, a morning overview at 9:00, daily recap at 20:30, and 35 customizable notification tones."
+          "icon": "🌸",
+          "title": "Routines That Feel Like Self-Care",
+          "description": "Start from cozy templates for morning, evening, self-care and study. Check off steps and build gentle habits."
         },
         {
-          "icon": "📱",
-          "title": "Widgets & Backup",
-          "description": "Home-screen widgets on iOS and Android, optional iCloud backup, and cloud sync to keep your planner with you."
+          "icon": "🌳",
+          "title": "Grow an Oak",
+          "description": "Every day you show up, your acorn grows into an oak. Collect stickers and celebrate perfect days."
+        },
+        {
+          "icon": "🧠",
+          "title": "Brain Dump",
+          "description": "Write down everything on your mind and get a tidy plan back."
+        },
+        {
+          "icon": "💌",
+          "title": "Share Your Week",
+          "description": "Turn your week into a pretty recap card for your Stories."
+        },
+        {
+          "icon": "🎀",
+          "title": "Make It Yours",
+          "description": "Add Home Screen widgets in cute styles and choose a Hazel app icon."
+        },
+        {
+          "icon": "🔒",
+          "title": "Private by Design",
+          "description": "Your plans stay on your device, with no account needed. On iPhone, back them up to iCloud Drive anytime."
         }
       ],
       "faq": [
         {
           "question": "What is Planly?",
-          "answer": "Planly is a daily planner for tasks and events — with progress tracking, category filters, smart reminders, calendar scheduling, and home-screen widgets."
+          "answer": "Planly is a cute daily planner for your routines, habits and to-do list. Hazel, a little squirrel, cheers you on while your acorn grows into an oak."
+        },
+        {
+          "question": "What is the 2027 New Year Reset?",
+          "answer": "It is a set of seven small steps for a calm January. You add it to your planner in one tap and begin gently."
         },
         {
           "question": "What is the difference between free and Plus?",
-          "answer": "Free includes up to 8 tasks per day and planning about 11 days ahead with basic categories. Plus unlocks unlimited tasks, unlimited future planning, the full Calendar tab, Focus & Work categories, and richer task details like duration and importance."
+          "answer": "The free plan includes 8 tasks a day and planning up to 10 days ahead. Planly Plus removes these limits."
+        },
+        {
+          "question": "How can I pay for Planly Plus?",
+          "answer": "Plus comes as a monthly or yearly subscription, or as a one-time lifetime purchase that never renews. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the period. You can manage or cancel them anytime in your account settings."
         },
         {
           "question": "Where is my data stored?",
-          "answer": "Your planner data is encrypted and stored on your device. Optional iCloud Drive backup and cloud sync are available from Settings."
+          "answer": "Your plans stay on your device, and you don't need an account. On iPhone, you can back them up to iCloud Drive anytime."
         },
         {
-          "question": "How do notifications work?",
-          "answer": "Planly can remind you before timed tasks, send a morning overview at 9:00, and a daily recap at 20:30. Pick from 35 notification tones in Settings."
+          "question": "How does Brain Dump work?",
+          "answer": "You write down everything on your mind and Planly turns it into a tidy plan. You review it before anything is added."
         },
         {
-          "question": "Are there home-screen widgets?",
-          "answer": "Yes. iOS includes Today Progress, Next Task, Next Tasks, and Upcoming Tasks widgets. Android includes an Event Hub widget."
-        },
-        {
-          "question": "How do I restore my Plus purchase?",
-          "answer": "Open Settings and tap Restore Purchase. Your subscription is managed through the App Store or Google Play."
+          "question": "Are there Home Screen widgets?",
+          "answer": "Yes. Planly has Home Screen widgets in several cute styles, and you can choose a Hazel app icon to match."
         },
         {
           "question": "How can I contact support?",
-          "answer": "Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. You can also use Get Help in Settings."
+          "answer": "Email us at ergunsu.apps@gmail.com with your device model and a description of the issue."
         }
       ],
       "contact": {
@@ -508,7 +532,7 @@
         "Your day on your Home Screen",
         "Make it totally yours"
       ],
-      "whatIs": "Planly: Cute Daily Planner is a daily planner app for tasks and events. It combines a today view with progress tracking, a calendar, category labels, timed reminders with a morning overview and an evening recap, and home-screen widgets. Planner data is encrypted and stored on the device, with optional iCloud backup and cloud sync. Plus unlocks unlimited tasks and planning."
+      "whatIs": "Planly: Cute Daily Planner is an app for your routines, habits and to-do list, with Hazel, a little squirrel who cheers you on. Plan tasks with time, color and emoji, start from cozy routine templates and grow an oak day by day. Your plans stay on your device and you don't need an account."
     },
     "pandi": {
       "name": "Pandi: GLP-1 Tracker App",

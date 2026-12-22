@@ -417,82 +417,106 @@
     "planner": {
       "name": "Planly: Cute Daily Planner",
       "shortName": "Planly",
-      "slogan": "Organisiere deinen Tag mit Stil – Tagesaufgaben, Kalenderplanung, smarte Erinnerungen und Homescreen-Widgets in einem schönen Planer.",
+      "slogan": "Ein süßer Tagesplaner für Routinen, Gewohnheiten und To-dos – mit Hazel, dem kleinen Eichhörnchen, das dich anfeuert.",
       "hero": {
-        "badge": "Planly gibt es jetzt im App Store!",
+        "badge": "Neu: der Neujahrs-Reset 2027",
         "headline": [
           [
             {
-              "text": "Organisiere deinen Tag",
+              "text": "Dein süßer Tagesplaner",
               "accent": false
             }
           ],
           [
             {
-              "text": "professionell",
+              "text": "für sanfte Routinen",
               "accent": true
             },
             {
-              "text": " mit Planly.",
+              "text": "",
               "accent": false
             }
           ]
         ]
       },
-      "trustLine": "Verschlüsselt auf deinem Gerät • Erinnerungen für Morgenüberblick & Tagesrückblick",
+      "trustLine": "Kein Konto nötig • Deine Pläne bleiben auf deinem Gerät",
       "visualsDescription": "Wisch dich durch Planlys Screens – dein Tag, Routinen, Gewohnheitsserien, Wochenrückblick, Brain Dump und Homescreen-Widgets.",
-      "footerDescription": "Organisiere deinen Tag mit Aufgaben, Kalenderplanung, smarten Erinnerungen und Widgets – verschlüsselt und auf deinem Gerät gespeichert.",
+      "footerDescription": "Ein süßer Tagesplaner für Routinen, Gewohnheiten und To-dos. Deine Pläne bleiben auf deinem Gerät, ganz ohne Konto.",
       "logoAlt": "App-Symbol von Planly: Cute Daily Planner",
       "tldrCards": [
         {
-          "icon": "☀️",
-          "title": "Dein Tag auf einen Blick",
-          "description": "Fortschrittsring, motivierende Begrüßungen und Kategoriefilter – sieh auf einen Blick, was offen, überfällig und erledigt ist."
+          "icon": "🗓️",
+          "title": "Plane deinen Tag",
+          "description": "Füge Aufgaben mit Uhrzeit, Dauer, Farbe und Emoji hinzu und sieh deine ganze Woche auf einen Blick."
         },
         {
-          "icon": "📅",
-          "title": "Kalender & Kategorien",
-          "description": "Plane Aufgaben über mehrere Tage im vollständigen Kalender. Organisiere sie mit den Labels Persönlich, Wellness, Geburtstag, Fokus und Arbeit."
+          "icon": "💧",
+          "title": "Stimmung & Wasser",
+          "description": "Halte deine Stimmung und dein Wasser mit einem Tipp fest."
         },
         {
-          "icon": "🔔",
-          "title": "Smarte Erinnerungen",
-          "description": "Zeitgesteuerte Erinnerungen an Aufgaben, ein Morgenüberblick um 9:00 Uhr, ein Tagesrückblick um 20:30 Uhr und 35 anpassbare Benachrichtigungstöne."
+          "icon": "🌸",
+          "title": "Routinen wie Selbstfürsorge",
+          "description": "Starte mit gemütlichen Vorlagen für Morgen, Abend, Selbstfürsorge und Lernen. Hake Schritte ab und baue sanfte Gewohnheiten auf."
         },
         {
-          "icon": "📱",
-          "title": "Widgets & Backup",
-          "description": "Homescreen-Widgets für iOS und Android, optionales iCloud-Backup und Cloud-Synchronisierung, damit dein Planer immer dabei ist."
+          "icon": "🌳",
+          "title": "Lass eine Eiche wachsen",
+          "description": "Mit jedem Tag, an dem du dabei bist, wächst deine Eichel zur Eiche heran. Sammle Sticker und feiere perfekte Tage."
+        },
+        {
+          "icon": "🧠",
+          "title": "Brain Dump",
+          "description": "Schreib alles auf, was dir im Kopf herumgeht, und erhalte einen aufgeräumten Plan zurück."
+        },
+        {
+          "icon": "💌",
+          "title": "Teile deine Woche",
+          "description": "Verwandle deine Woche in eine hübsche Rückblick-Karte für deine Storys."
+        },
+        {
+          "icon": "🎀",
+          "title": "Ganz nach deinem Geschmack",
+          "description": "Nutze Homescreen-Widgets in süßen Designs und wähle ein App-Symbol mit Hazel."
+        },
+        {
+          "icon": "🔒",
+          "title": "Von Grund auf privat",
+          "description": "Deine Pläne bleiben auf deinem Gerät, ganz ohne Konto. Auf dem iPhone kannst du sie jederzeit in iCloud Drive sichern."
         }
       ],
       "faq": [
         {
           "question": "Was ist Planly?",
-          "answer": "Planly ist ein Tagesplaner für Aufgaben und Termine – mit Fortschrittsanzeige, Kategoriefiltern, smarten Erinnerungen, Kalenderplanung und Homescreen-Widgets."
+          "answer": "Planly ist ein süßer Tagesplaner für deine Routinen, Gewohnheiten und To-dos. Hazel, ein kleines Eichhörnchen, feuert dich an, während deine Eichel zur Eiche heranwächst."
+        },
+        {
+          "question": "Was ist der Neujahrs-Reset 2027?",
+          "answer": "Das sind sieben kleine Schritte für einen ruhigen Januar. Du fügst sie mit einem Tipp zu deinem Planer hinzu und startest ganz sanft."
         },
         {
           "question": "Was ist der Unterschied zwischen der kostenlosen Version und Plus?",
-          "answer": "Die kostenlose Version umfasst bis zu 8 Aufgaben pro Tag und eine Vorausplanung von etwa 11 Tagen mit Basiskategorien. Plus schaltet unbegrenzt viele Aufgaben, unbegrenzte Vorausplanung, den vollständigen Kalender-Tab, die Kategorien Fokus & Arbeit sowie ausführlichere Aufgabendetails wie Dauer und Wichtigkeit frei."
+          "answer": "Die kostenlose Version umfasst 8 Aufgaben pro Tag und eine Planung bis zu 10 Tage im Voraus. Planly Plus hebt diese Grenzen auf."
+        },
+        {
+          "question": "Wie kann ich Planly Plus bezahlen?",
+          "answer": "Plus gibt es als Monats- oder Jahresabo oder als einmaligen Lifetime-Kauf, der sich nie verlängert. Abos verlängern sich automatisch, wenn du sie nicht mindestens 24 Stunden vor Ende des Zeitraums kündigst. Du kannst sie jederzeit in deinen Kontoeinstellungen verwalten oder kündigen."
         },
         {
           "question": "Wo werden meine Daten gespeichert?",
-          "answer": "Deine Planerdaten werden verschlüsselt auf deinem Gerät gespeichert. Ein optionales iCloud-Drive-Backup und Cloud-Synchronisierung findest du in den Einstellungen."
+          "answer": "Deine Pläne bleiben auf deinem Gerät, und du brauchst kein Konto. Auf dem iPhone kannst du sie jederzeit in iCloud Drive sichern."
         },
         {
-          "question": "Wie funktionieren die Benachrichtigungen?",
-          "answer": "Planly kann dich vor zeitgebundenen Aufgaben erinnern, dir um 9:00 Uhr einen Morgenüberblick und um 20:30 Uhr einen Tagesrückblick schicken. In den Einstellungen kannst du aus 35 Benachrichtigungstönen wählen."
+          "question": "Wie funktioniert Brain Dump?",
+          "answer": "Du schreibst alles auf, was dir im Kopf herumgeht, und Planly macht daraus einen aufgeräumten Plan. Du prüfst ihn, bevor etwas hinzugefügt wird."
         },
         {
           "question": "Gibt es Homescreen-Widgets?",
-          "answer": "Ja. Unter iOS gibt es die Widgets „Today Progress“, „Next Task“, „Next Tasks“ und „Upcoming Tasks“. Unter Android gibt es das Widget „Event Hub“."
-        },
-        {
-          "question": "Wie stelle ich meinen Plus-Kauf wieder her?",
-          "answer": "Öffne die Einstellungen und tippe auf „Kauf wiederherstellen“. Dein Abo wird über den App Store oder Google Play verwaltet."
+          "answer": "Ja. Planly bietet Homescreen-Widgets in mehreren süßen Designs, und du kannst ein passendes App-Symbol mit Hazel wählen."
         },
         {
           "question": "Wie erreiche ich den Support?",
-          "answer": "Schreib uns an ergunsu.apps@gmail.com und nenne dein Gerätemodell sowie eine Beschreibung des Problems. Du kannst auch „Hilfe erhalten“ in den Einstellungen nutzen."
+          "answer": "Schreib uns an ergunsu.apps@gmail.com und nenne dein Gerätemodell sowie eine Beschreibung des Problems."
         }
       ],
       "contact": {
@@ -508,7 +532,7 @@
         "Dein Tag auf deinem Homescreen",
         "Mach sie ganz zu deiner"
       ],
-      "whatIs": "Planly: Cute Daily Planner ist eine Planer-App für Aufgaben und Termine. Sie verbindet eine Tagesansicht mit Fortschrittsanzeige, einen Kalender, Kategorien, zeitgesteuerte Erinnerungen mit Morgenüberblick und Tagesrückblick sowie Widgets für den Homescreen. Die Daten werden verschlüsselt auf dem Gerät gespeichert, optional mit iCloud-Backup und Cloud-Sync. Plus schaltet unbegrenzte Aufgaben und Planung frei."
+      "whatIs": "Planly: Cute Daily Planner ist eine App für deine Routinen, Gewohnheiten und To-dos – mit Hazel, einem kleinen Eichhörnchen, das dich anfeuert. Plane Aufgaben mit Uhrzeit, Farbe und Emoji, starte mit gemütlichen Routine-Vorlagen und lass Tag für Tag eine Eiche wachsen. Deine Pläne bleiben auf deinem Gerät, und du brauchst kein Konto."
     },
     "pandi": {
       "name": "Pandi: GLP-1 Tracker App",

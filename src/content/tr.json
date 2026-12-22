@@ -417,82 +417,106 @@
     "planner": {
       "name": "Planly: Cute Daily Planner",
       "shortName": "Planly",
-      "slogan": "Gününü tarzla düzenle — günlük görevler, takvim planlama, akıllı hatırlatıcılar ve ana ekran widget'ları tek bir şık planlayıcıda.",
+      "slogan": "Rutinlerin, alışkanlıkların ve yapılacakların için sevimli bir günlük planlayıcı — sana destek olan minik sincap Hazel ile.",
       "hero": {
-        "badge": "Planly artık App Store'da!",
+        "badge": "Yeni: 2027 Yeni Yıl Başlangıcı",
         "headline": [
           [
             {
-              "text": "Gününü Planly ile",
+              "text": "Sevimli günlük planlayıcın",
               "accent": false
             }
           ],
           [
             {
-              "text": "profesyonelce",
+              "text": "nazik rutinler",
               "accent": true
             },
             {
-              "text": " düzenle.",
+              "text": " için",
               "accent": false
             }
           ]
         ]
       },
-      "trustLine": "Cihazında şifreli • Sabah özeti ve günlük değerlendirme hatırlatıcıları",
+      "trustLine": "Hesap gerekmez • Planların cihazında kalır",
       "visualsDescription": "Planly ekranlarına göz at — günün, rutinler, alışkanlık serileri, haftalık özet, brain dump ve ana ekran widget’ları.",
-      "footerDescription": "Gününü görevler, takvim planlama, akıllı hatırlatıcılar ve widget'larla düzenle — şifrelenmiş ve cihazında saklanır.",
+      "footerDescription": "Rutinler, alışkanlıklar ve yapılacaklar için sevimli bir günlük planlayıcı. Planların cihazında kalır, hesap gerekmez.",
       "logoAlt": "Planly: Cute Daily Planner uygulama simgesi",
       "tldrCards": [
         {
-          "icon": "☀️",
-          "title": "Bugün Bir Bakışta",
-          "description": "İlerleme halkası, motive edici selamlamalar ve kategori filtreleri — açık, geciken ve tamamlanan görevleri bir bakışta gör."
+          "icon": "🗓️",
+          "title": "Gününü Planla",
+          "description": "Saat, süre, renk ve emojiyle görev ekle, tüm haftanı bir bakışta gör."
         },
         {
-          "icon": "📅",
-          "title": "Takvim ve Kategoriler",
-          "description": "Tam takvim ile görevlerini günlere yay. Kişisel, Sağlık, Doğum Günü, Odak ve İş etiketleriyle düzenle."
+          "icon": "💧",
+          "title": "Ruh Hali ve Su",
+          "description": "Ruh halini ve içtiğin suyu tek dokunuşla kaydet."
         },
         {
-          "icon": "🔔",
-          "title": "Akıllı Hatırlatıcılar",
-          "description": "Zamanlı görev hatırlatmaları, saat 9:00'da sabah özeti, 20:30'da günlük değerlendirme ve özelleştirilebilir 35 bildirim sesi."
+          "icon": "🌸",
+          "title": "Kendine Bakım Gibi Rutinler",
+          "description": "Sabah, akşam, kişisel bakım ve ders için sıcacık şablonlarla başla. Adımları işaretle, nazik alışkanlıklar edin."
         },
         {
-          "icon": "📱",
-          "title": "Widget'lar ve Yedekleme",
-          "description": "iOS ve Android'de ana ekran widget'ları, isteğe bağlı iCloud yedeklemesi ve planlayıcını her zaman yanında tutan bulut senkronizasyonu."
+          "icon": "🌳",
+          "title": "Bir Meşe Büyüt",
+          "description": "Geldiğin her gün meşe palamudun büyüyüp bir meşeye dönüşür. Çıkartmalar topla, mükemmel günleri kutla."
+        },
+        {
+          "icon": "🧠",
+          "title": "Brain Dump",
+          "description": "Aklındaki her şeyi yaz, karşılığında derli toplu bir plan al."
+        },
+        {
+          "icon": "💌",
+          "title": "Haftanı Paylaş",
+          "description": "Haftanı, hikâyelerinde paylaşabileceğin hoş bir özet kartına dönüştür."
+        },
+        {
+          "icon": "🎀",
+          "title": "Kendine Göre Ayarla",
+          "description": "Sevimli tarzlardaki ana ekran widget'larını kullan ve Hazel'lı bir uygulama simgesi seç."
+        },
+        {
+          "icon": "🔒",
+          "title": "Gizlilik Odaklı",
+          "description": "Planların cihazında kalır, hesap gerekmez. iPhone'da istediğin zaman iCloud Drive'a yedekleyebilirsin."
         }
       ],
       "faq": [
         {
           "question": "Planly nedir?",
-          "answer": "Planly; ilerleme takibi, kategori filtreleri, akıllı hatırlatıcılar, takvim planlama ve ana ekran widget'ları sunan, görevler ve etkinlikler için bir günlük planlayıcıdır."
+          "answer": "Planly; rutinlerin, alışkanlıkların ve yapılacaklar listen için sevimli bir günlük planlayıcıdır. Meşe palamudun büyüyüp meşeye dönüşürken minik sincap Hazel sana destek olur."
+        },
+        {
+          "question": "2027 Yeni Yıl Başlangıcı nedir?",
+          "answer": "Sakin bir ocak ayı için yedi küçük adımdır. Tek dokunuşla planlayıcına ekler ve yavaşça başlarsın."
         },
         {
           "question": "Ücretsiz sürüm ile Plus arasındaki fark nedir?",
-          "answer": "Ücretsiz sürümde günde en fazla 8 görev ekleyebilir ve temel kategorilerle yaklaşık 11 gün sonrasına kadar plan yapabilirsin. Plus ile sınırsız görev, sınırsız ileri tarihli planlama, Takvim sekmesinin tamamı, Odak ve İş kategorileri ile süre ve önem derecesi gibi daha zengin görev ayrıntılarının kilidi açılır."
+          "answer": "Ücretsiz sürümde günde 8 görev ekleyebilir ve 10 gün sonrasına kadar plan yapabilirsin. Planly Plus bu sınırları kaldırır."
+        },
+        {
+          "question": "Planly Plus için nasıl ödeme yapabilirim?",
+          "answer": "Plus'ı aylık veya yıllık abonelik olarak ya da hiç yenilenmeyen, tek seferlik ömür boyu satın alımla edinebilirsin. Abonelikler, dönem bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir. Hesap ayarlarından istediğin zaman yönetebilir veya iptal edebilirsin."
         },
         {
           "question": "Verilerim nerede saklanıyor?",
-          "answer": "Planlayıcı verilerin şifrelenir ve cihazında saklanır. İsteğe bağlı iCloud Drive yedeklemesi ve bulut senkronizasyonunu Ayarlar'dan açabilirsin."
+          "answer": "Planların cihazında kalır ve hesap açman gerekmez. iPhone'da istediğin zaman iCloud Drive'a yedekleyebilirsin."
         },
         {
-          "question": "Bildirimler nasıl çalışıyor?",
-          "answer": "Planly zamanlı görevlerden önce sana hatırlatma yapabilir, saat 9:00'da sabah özeti ve 20:30'da günlük değerlendirme gönderebilir. Ayarlar'dan 35 bildirim sesi arasından seçim yapabilirsin."
+          "question": "Brain Dump nasıl çalışıyor?",
+          "answer": "Aklındaki her şeyi yazarsın, Planly bunu derli toplu bir plana dönüştürür. Hiçbir şey eklenmeden önce planı gözden geçirirsin."
         },
         {
           "question": "Ana ekran widget'ları var mı?",
-          "answer": "Evet. iOS'ta Bugünkü İlerleme, Sıradaki Görev, Sıradaki Görevler ve Yaklaşan Görevler widget'ları bulunur. Android'de ise bir Etkinlik Merkezi (Event Hub) widget'ı vardır."
-        },
-        {
-          "question": "Plus satın alımımı nasıl geri yüklerim?",
-          "answer": "Ayarlar'ı aç ve Satın Alımı Geri Yükle'ye dokun. Aboneliğin App Store veya Google Play üzerinden yönetilir."
+          "answer": "Evet. Planly'de farklı sevimli tarzlarda ana ekran widget'ları bulunur. Bunlara uygun, Hazel'lı bir uygulama simgesi de seçebilirsin."
         },
         {
           "question": "Destek ekibine nasıl ulaşabilirim?",
-          "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder. Ayarlar'daki Yardım Al seçeneğini de kullanabilirsin."
+          "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder."
         }
       ],
       "contact": {
@@ -508,7 +532,7 @@
         "Günün ana ekranında",
         "Tamamen sana özel yap"
       ],
-      "whatIs": "Planly: Cute Daily Planner, görevler ve etkinlikler için günlük bir planlayıcı uygulamasıdır. İlerleme takibi olan bir bugün görünümünü, takvimi, kategori etiketlerini, sabah özeti ve akşam değerlendirmesi içeren zamanlı hatırlatıcıları ve ana ekran widget'larını bir araya getirir. Veriler şifrelenerek cihazda saklanır; isteğe bağlı iCloud yedeklemesi ve bulut senkronizasyonu vardır. Plus sınırsız görev ve planlama sunar."
+      "whatIs": "Planly: Cute Daily Planner; rutinlerin, alışkanlıkların ve yapılacaklar listen için bir uygulamadır. Minik sincap Hazel sana hep destek olur. Görevlerini saat, renk ve emojiyle planla, sıcacık rutin şablonlarıyla başla ve her gün meşe ağacını biraz daha büyüt. Planların cihazında kalır ve hesap açman gerekmez."
     },
     "pandi": {
       "name": "Pandi: GLP-1 Tracker App",

@@ -164,18 +164,18 @@ export const APPS_DATA = {
   },
   planner: {
     id: "planner",
-    // schema.org applicationCategory — TODO(owner): confirm it matches the store category
+    // schema.org applicationCategory; the App Store lists it under Productivity
     category: "BusinessApplication",
     stores: {
       ios: true,
-      android: false
+      android: true
     },
     logo: "/img/icons/planner",
     theme: {
-      primary: "#4FACFE",
-      primaryText: "#016ECF", // darkest-needed shade of primary for text / white-on-colour (WCAG AA 4.5:1)
-      primaryLight: "#7B8CFF",
-      primaryDark: "#6366f1",
+      primary: "#7B4CC2",
+      primaryText: "#7B4CC2", // darkest-needed shade of primary for text / white-on-colour (WCAG AA 4.5:1)
+      primaryLight: "#B79CFF",
+      primaryDark: "#5E35A8",
       background: "#F2F2F7",
       surface: "#FFFFFF",
       text: "#111827",

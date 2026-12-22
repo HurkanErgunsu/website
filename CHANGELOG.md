@@ -1,5 +1,9 @@
 # Changelog
 
+## Planly: Cute Daily Planner (2026-12-23)
+- New name, Hazel app icon, purple theme colours, feature cards, FAQ and "What is" text in EN/DE/TR, from the App Store text.
+- Google Play badge is active: the listing is live.
+
 ## CV on request, equal project cards (2026-12-22)
 - The CV PDF is no longer published. "Request CV" opens a prefilled email; the file is kept in the git-ignored `private/` folder.
 - All project cards have the same height.
