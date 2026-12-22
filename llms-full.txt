@@ -1,0 +1,230 @@
+# Turan Hürkan Ergünsu
+
+Turan Hürkan Ergünsu is a Technical Computer Science student at Leibniz University Hannover, based in Hannover, Germany, who builds and publishes iOS and Android apps.
+
+I focus on mobile and cross-platform development with clean architecture. I’m driven by user-centered, performant, and scalable products.
+
+Location: Hannover, Germany. Email: hurkan.ergunsu@gmail.com. GitHub: https://github.com/HurkanErgunsu. LinkedIn: https://de.linkedin.com/in/turan-h%C3%BCrkan-erg%C3%BCnsu-8b293a252.
+Page: https://ergunsu.com/en/
+
+## Experience
+
+### Team Member — Barista / Sales — Dunkin' Donuts (01/2025 — Present, Oberhausen, Germany, Part-time)
+
+Side job focused on drinks, customer service, sales, and store operations.
+- Prepare coffee and other drinks, and support guests at the counter.
+- Help with sales and keep the warehouse and stock areas organized.
+- Work in a fast-paced team environment with a focus on reliable service.
+
+### Student Trainee — Software Development — DRDFleet & Toloka AI (10/2023 — 07/2024, Istanbul, Turkey, Part-time)
+
+Werkstudent role focused on software development, data quality, and reporting solutions.
+- Worked on in-depth data analysis with a strong focus on data quality.
+- Contributed to the design of analysis and reporting solutions.
+- DRD Fleet Leasing — Built and modernized responsive pages, handled API/database data flows, and helped deploy the project live (HTML, CSS, Bootstrap, JavaScript, jQuery, Vue, PHP, SQL, MySQL).
+- Toloka AI — Contributed with Python to prompt development and improving AI responses to user inputs.
+
+## Education
+
+### B.Sc. Technical Computer Science — Leibniz University Hannover (Present)
+
+Currently studying Technische Informatik at LUH. Focusing on the foundations of computer science alongside practical software development.
+
+### Anadolu High School Diploma — Ataşehir Anadolu Lisesi (08/2017 — 07/2021)
+
+Completed Anadolu high school with a general university entrance qualification. Graduated with a diploma grade of 80.65 / 100.
+
+### telc Deutsch C1 Hochschule — Official language certificate (01/2026)
+
+Earned the telc Deutsch C1 Hochschule certificate for academic German. Passed with the grade Sufficient (Ausreichend).
+
+### English courses (B1 — C1) — American Culture Language School (2017 — 2018)
+
+Completed structured English courses from B1 to C1. Built a strong base for later academic and technical communication.
+
+## Skills
+
+- Frontend: JavaScript (ES6+), React, React Native, HTML5, CSS3
+- Backend & DB: Node.js, Python, PHP, SQL (MySQL, PostgreSQL)
+- Cloud & BaaS: AWS (EC2, S3, CDN), Supabase, Firebase
+- Tools: Docker, Git, MS Office
+- Languages: Turkish (Native), English (B1/B2), German (C1)
+
+## Precise Bubble Level
+
+Precise Bubble Level is a spirit-level app for iOS and Android. It offers four leveling modes — XY square, horizontal tube, vertical tube and an all-in-one cockpit — and combines accelerometer and gyroscope data with calibration, axis lock and haptic feedback when level. It works fully offline without an account; a one-time upgrade removes ads.
+
+Page: https://ergunsu.com/en/projects/bubble-level/
+App Store: https://apps.apple.com/de/app/bubble-level-angle-finder/id6762563537
+Google Play: https://play.google.com/store/apps/details?id=com.ergunsu.bubblelevel
+Privacy policy: https://ergunsu.com/en/projects/bubble-level/privacy/
+
+### Features
+
+- 4 Leveling Modes: XY square, horizontal tube, vertical tube, and all-in-one cockpit — built for every angle and surface.
+- Real-Time Precision: Accelerometer + gyroscope fusion with calibration, axis lock, and ±0.35° haptic feedback when level.
+- 100% Offline: No account required. All sensor processing happens on your device — works anywhere, anytime.
+- Ads-Free Option: Core leveling is free. Upgrade once to remove ads and support indie development.
+
+### FAQ
+
+Q: How do I calibrate the level?
+A: Place your phone on a trusted flat surface, then press and hold the Calibrate button until the ring completes. The app stores that baseline for all future readings.
+
+Q: Which leveling modes are available?
+A: Precise Bubble Level includes XY square, horizontal tube, vertical tube, and an all-in-one cockpit view. Switch modes from the toolbar to match your project.
+
+Q: Does the app need internet access?
+A: No. Level measurement works fully offline. Internet is only used for optional ads and in-app purchases.
+
+Q: How do I remove ads?
+A: Tap the upgrade option in Settings to purchase the ads-free entitlement via the App Store or Google Play. Restore purchases anytime from the same screen.
+
+Q: How can I contact support?
+A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. We typically respond within 48 hours.
+
+## File2PDF: PDF Converter
+
+File2PDF: PDF Converter is a mobile app that turns photos, scans and documents into PDFs. It imports camera captures, gallery images and Word, Excel, PowerPoint, text and image files, lets you merge and reorder pages, and exports with your chosen page size, margins and quality. All conversion happens on the device; Plus removes the free version's limits.
+
+Page: https://ergunsu.com/en/projects/pdf-converter/
+App Store: https://apps.apple.com/de/app/pdf-converter-docs-images/id6761284464
+Privacy policy: https://ergunsu.com/en/projects/pdf-converter/privacy/
+
+### Features
+
+- Camera, Gallery & Documents: Capture receipts and notes, pick photos from your library, or import Word, Excel, PowerPoint, text, and image files.
+- Merge & Reorder Pages: Combine multiple sources into one PDF. Long-press to drag and reorder pages before you export.
+- Format Your PDF: Choose page size (Original, A4, US Letter), orientation, margins, and export quality up to 300 DPI.
+- 100% On-Device: All conversion happens on your phone. Your documents are never uploaded to any server.
+
+### FAQ
+
+Q: Are my files uploaded to a server?
+A: No. PDF Converter processes everything locally on your device. Your photos and documents never leave your phone.
+
+Q: What file types can I convert?
+A: Images (JPEG, PNG, GIF, WebP, AVIF, HEIC, Live Photos) plus .txt, .html, .csv, .docx, .xlsx, and .pptx files.
+
+Q: What is the difference between free and Plus?
+A: Free users can include up to 3 pages per PDF, export at low quality (~150 DPI), and may see a small watermark. Plus unlocks unlimited pages, medium and high quality (up to ~300 DPI), and an ad-free experience.
+
+Q: Can I reorder or remove pages?
+A: Yes. In the editor, long-press any page to drag and reorder. Tap the × on a thumbnail to remove a page before exporting.
+
+Q: How do I restore my Plus purchase?
+A: Open Settings and tap Restore Purchases. Your subscription is managed through the App Store or Google Play.
+
+Q: How can I contact support?
+A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. You can also use Get help in Settings.
+
+## Planly: Cute Daily Planner
+
+Planly: Cute Daily Planner is a daily planner app for tasks and events. It combines a today view with progress tracking, a calendar, category labels, timed reminders with a morning overview and an evening recap, and home-screen widgets. Planner data is encrypted and stored on the device, with optional iCloud backup and cloud sync. Plus unlocks unlimited tasks and planning.
+
+Page: https://ergunsu.com/en/projects/planner/
+App Store: https://apps.apple.com/app/planly-planner-shared-lists/id6761867070
+Privacy policy: https://ergunsu.com/en/projects/planner/privacy/
+
+### Features
+
+- Today at a Glance: Progress ring, motivational greetings, and category filters — see what’s open, overdue, and done at a glance.
+- Calendar & Categories: Plan tasks across days with the full calendar. Organize with Personal, Wellness, Birthday, Focus, and Work labels.
+- Smart Reminders: Timed task nudges, a morning overview at 9:00, daily recap at 20:30, and 35 customizable notification tones.
+- Widgets & Backup: Home-screen widgets on iOS and Android, optional iCloud backup, and cloud sync to keep your planner with you.
+
+### FAQ
+
+Q: What is Planly?
+A: Planly is a daily planner for tasks and events — with progress tracking, category filters, smart reminders, calendar scheduling, and home-screen widgets.
+
+Q: What is the difference between free and Plus?
+A: Free includes up to 8 tasks per day and planning about 11 days ahead with basic categories. Plus unlocks unlimited tasks, unlimited future planning, the full Calendar tab, Focus & Work categories, and richer task details like duration and importance.
+
+Q: Where is my data stored?
+A: Your planner data is encrypted and stored on your device. Optional iCloud Drive backup and cloud sync are available from Settings.
+
+Q: How do notifications work?
+A: Planly can remind you before timed tasks, send a morning overview at 9:00, and a daily recap at 20:30. Pick from 35 notification tones in Settings.
+
+Q: Are there home-screen widgets?
+A: Yes. iOS includes Today Progress, Next Task, Next Tasks, and Upcoming Tasks widgets. Android includes an Event Hub widget.
+
+Q: How do I restore my Plus purchase?
+A: Open Settings and tap Restore Purchase. Your subscription is managed through the App Store or Google Play.
+
+Q: How can I contact support?
+A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. You can also use Get Help in Settings.
+
+## Pandi: GLP-1 Tracker App
+
+Pandi is a calm, private companion for life on a GLP-1 medication. Log a dose in two taps, see when the next one is due, and keep weight, side effects, water and protein in one place. Your health data stays on your device. Pandi is a tracking tool and does not give medical advice.
+
+Page: https://ergunsu.com/en/projects/pandi/
+Privacy policy: https://ergunsu.com/en/projects/pandi/privacy/
+
+### Features
+
+- Doses in Two Taps: Log weekly or daily doses — injection pens, vials and tablets — with the site you used. Gentle reminders and a countdown show when the next one is due.
+- Weight & Side Effects: A weight chart that shows when your dose changed, side effects with severity, and water, protein, fiber and calories against your own goals.
+- Pandi Plus Insights: A clean PDF report for your doctor, the estimated medication level curve, an injection-site heat map, and food noise and side-effect insights.
+- Private by Design: No account needed. Your health data stays on your device and is never sold or used for ads. App lock with Face ID and discreet notifications.
+
+### FAQ
+
+Q: What is Pandi?
+A: Pandi is a private tracker for people taking a GLP-1 medication. It keeps doses, injection sites, weight, side effects, water and protein in one place, with a friendly red panda cheering you on.
+
+Q: Which medications does Pandi support?
+A: Pandi supports semaglutide (Ozempic®, Wegovy®, Rybelsus®), tirzepatide (Mounjaro®, Zepbound®), liraglutide (Saxenda®, Victoza®), dulaglutide (Trulicity®), orforglipron (Foundayo™) and custom medications. All product names are trademarks of their respective owners; Pandi is not affiliated with or endorsed by them.
+
+Q: Does Pandi give medical advice?
+A: No. Pandi is a tracking tool, not a medical device. It does not diagnose, treat, cure or prevent any condition, and it never tells you to change, skip or take a dose. Estimated levels are general approximations, not measurements. Always follow your prescriber's instructions.
+
+Q: Where is my health data stored?
+A: Your health data stays on your device. There is no account, and your data is never sold or used for ads. Usage statistics are off unless you turn them on.
+
+Q: What does Pandi Plus include?
+A: Pandi Plus adds the doctor report as a PDF, the estimated medication level curve with unlimited history, the injection-site heat map and rotation score, food noise and side-effect insights, supply tracking, progress photos and body measurements, Apple Health sync (weight, steps, water), and light and dark themes.
+
+Q: How is Pandi Plus billed?
+A: Pandi Plus is available as a monthly or yearly subscription or as a one-time lifetime purchase. The yearly plan includes a 7-day free trial. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period; you can manage or cancel them in your Apple Account settings.
+
+Q: Can I export my data?
+A: Yes. You can export your data as CSV or JSON at any time.
+
+Q: How can I contact support?
+A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue.
+
+## WaterSync: Water Tracker (Coming soon)
+
+WaterSync: Water Tracker is an upcoming hydration app that links drinking reminders to the time of day. It splits the day into morning, afternoon and evening windows based on your sleep-wake cycle, counts water, tea and coffee toward a net fluid balance, and shows daily to yearly reports. It is not a medical device and gives no medical advice.
+
+Privacy policy: https://ergunsu.com/en/projects/water-sync/privacy/
+
+### Features
+
+- Smart Drinking Windows: Personalized Morning, Afternoon, and Evening windows that adapt to your sleep-wake cycle instead of treating every hour the same.
+- Circadian Optimization: Hydration insights that account for circadian rhythm and melatonin rise — measured evening sipping to protect sleep architecture.
+- Deep Analytics: Daily, weekly, monthly, and yearly reports across water, tea, and coffee — with true net fluid balance using beverage coefficients.
+- Custom Goals & Themes: Configure daily goals, notifications, and Light/Dark themes to match your lifestyle.
+
+### FAQ
+
+Q: What makes WaterSync different from generic water trackers?
+A: Generic reminders treat every hour the same. WaterSync divides your day into biological phases and adjusts guidance as melatonin rises, helping prevent afternoon crashes and late-night sleep disruption.
+
+Q: Does WaterSync only count plain water?
+A: No. It factors hydration coefficients for beverages like tea and coffee so your net fluid balance reflects more than water alone.
+
+Q: Can I customize goals and notifications?
+A: Yes. Set your daily goal, notification preferences, and switch between Light and Dark themes from Settings.
+
+Q: Is WaterSync medical advice?
+A: No. Content and features are for informational purposes only and do not constitute professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional before making health-related decisions.
+
+Q: Where can I find Privacy Policy and Terms?
+A: Open Privacy or Terms of Use from the app Settings, or visit the legal links on this page. App Store downloads also follow Apple’s Standard EULA.
+
+Q: How can I contact support?
+A: Email us at ergunsu.apps@gmail.com with your device model and a short description of the issue. You can also use Get Help in Settings.

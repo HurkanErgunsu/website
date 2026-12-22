@@ -1,3 +1,22 @@
+/* Inter (OFL, self-hosted, see /fonts/LICENSE-Inter.txt): latin for EN/DE, latin-ext for TR. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
 *,
 *::before,
 *::after {
@@ -105,13 +124,18 @@ a:hover {
   color: #1d4ed8;
 }
 
+.legal-footer {
+  flex-wrap: wrap;
+}
+
 .legal-footer-copy {
-  margin: 0;
+  margin: 0 0 0 auto;
   font-size: 0.8125rem;
   color: #71717a;
 }
 
-.legal-content > strong:first-of-type {
+.legal-content > strong:first-of-type,
+.legal-content h1 {
   display: block;
   margin: 0 0 1.25rem;
   font-size: clamp(1.75rem, 4vw, 2.25rem);
@@ -121,7 +145,8 @@ a:hover {
   color: #18181b;
 }
 
-.legal-content strong {
+.legal-content strong,
+.legal-content h2 {
   display: block;
   margin: 2rem 0 0.5rem;
   font-size: 1.0625rem;
@@ -143,6 +168,7 @@ a:hover {
   margin-bottom: 0.35rem;
 }
 
+.legal-content p a,
 .legal-content li a {
   word-break: break-word;
 }
@@ -164,4 +190,85 @@ a:hover {
     padding-left: 3rem;
     padding-right: 3rem;
   }
+}
+
+.legal-header-inner {
+  justify-content: space-between;
+}
+
+.legal-langs {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.legal-lang {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #52525b; /* zinc-600, 7.7:1 — the old 70% opacity fell just under 4.5:1 */
+  text-decoration: none;
+}
+
+.legal-lang:hover,
+.legal-lang[aria-current='page'] {
+  color: #18181b;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.legal-lang:focus-visible,
+.legal-back:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.legal-notice {
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background: rgba(37, 99, 235, 0.08);
+  font-size: 0.875rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.legal-breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.legal-breadcrumbs li + li::before {
+  content: '/';
+  margin-right: 0.5rem;
+}
+
+.legal-breadcrumbs a {
+  color: inherit;
+}
+
+.legal-breadcrumbs [aria-current='page'] {
+  color: #0f172a;
+}
+
+.legal-updated {
+  margin: -0.75rem 0 1.25rem;
+  font-size: 0.875rem;
+  color: #64748b;
 }

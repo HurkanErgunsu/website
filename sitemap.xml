@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://ergunsu.com/en/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/bubble-level/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/bubble-level/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/bubble-level/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/bubble-level/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/bubble-level/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/pdf-converter/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pdf-converter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pdf-converter/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pdf-converter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pdf-converter/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/planner/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/planner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/planner/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/planner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/planner/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/pandi/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pandi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pandi/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pandi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pandi/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/bubble-level/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/bubble-level/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/bubble-level/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/bubble-level/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/bubble-level/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/pdf-converter/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pdf-converter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pdf-converter/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pdf-converter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pdf-converter/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/planner/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/planner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/planner/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/planner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/planner/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/pandi/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pandi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pandi/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pandi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pandi/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/bubble-level/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/bubble-level/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/bubble-level/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/bubble-level/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/bubble-level/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/pdf-converter/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pdf-converter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pdf-converter/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pdf-converter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pdf-converter/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/planner/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/planner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/planner/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/planner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/planner/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/pandi/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pandi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pandi/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pandi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pandi/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/bubble-level/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/bubble-level/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/bubble-level/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/bubble-level/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/bubble-level/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/bubble-level/terms/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/bubble-level/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/bubble-level/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/bubble-level/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/bubble-level/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/pdf-converter/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pdf-converter/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pdf-converter/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pdf-converter/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pdf-converter/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/pdf-converter/terms/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pdf-converter/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pdf-converter/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pdf-converter/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pdf-converter/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/planner/privacy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/planner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/planner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/planner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/planner/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/planner/terms/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/planner/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/planner/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/planner/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/planner/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/pandi/privacy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pandi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pandi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pandi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pandi/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/pandi/terms/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pandi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pandi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pandi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pandi/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/water-sync/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/water-sync/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/water-sync/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/water-sync/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/water-sync/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/projects/water-sync/terms/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/water-sync/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/water-sync/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/water-sync/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/water-sync/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/bubble-level/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/bubble-level/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/bubble-level/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/bubble-level/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/bubble-level/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/bubble-level/terms/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/bubble-level/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/bubble-level/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/bubble-level/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/bubble-level/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/pdf-converter/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pdf-converter/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pdf-converter/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pdf-converter/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pdf-converter/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/pdf-converter/terms/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pdf-converter/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pdf-converter/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pdf-converter/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pdf-converter/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/planner/privacy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/planner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/planner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/planner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/planner/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/planner/terms/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/planner/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/planner/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/planner/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/planner/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/pandi/privacy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pandi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pandi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pandi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pandi/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/pandi/terms/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pandi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pandi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pandi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pandi/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/water-sync/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/water-sync/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/water-sync/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/water-sync/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/water-sync/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/projects/water-sync/terms/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/water-sync/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/water-sync/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/water-sync/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/water-sync/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/bubble-level/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/bubble-level/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/bubble-level/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/bubble-level/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/bubble-level/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/bubble-level/terms/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/bubble-level/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/bubble-level/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/bubble-level/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/bubble-level/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/pdf-converter/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pdf-converter/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pdf-converter/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pdf-converter/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pdf-converter/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/pdf-converter/terms/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pdf-converter/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pdf-converter/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pdf-converter/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pdf-converter/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/planner/privacy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/planner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/planner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/planner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/planner/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/planner/terms/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/planner/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/planner/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/planner/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/planner/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/pandi/privacy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pandi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pandi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pandi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pandi/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/pandi/terms/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/pandi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/pandi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/pandi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/pandi/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/water-sync/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/water-sync/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/water-sync/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/water-sync/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/water-sync/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/projects/water-sync/terms/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/projects/water-sync/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/projects/water-sync/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/projects/water-sync/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/projects/water-sync/terms/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/imprint/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/imprint/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/en/privacy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/imprint/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/imprint/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/de/privacy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/imprint/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/imprint/"/>
+  </url>
+  <url>
+    <loc>https://ergunsu.com/tr/privacy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ergunsu.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ergunsu.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ergunsu.com/en/privacy/"/>
+  </url>
+</urlset>

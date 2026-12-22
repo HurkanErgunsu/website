@@ -1,0 +1,48 @@
+# Turan Hürkan Ergünsu
+
+> Turan Hürkan Ergünsu is a Technical Computer Science student at Leibniz University Hannover, based in Hannover, Germany, who builds and publishes iOS and Android apps.
+
+The site is available in English, German and Turkish; every page exists under /en/, /de/ and /tr/. Contact: hurkan.ergunsu@gmail.com.
+
+## English
+
+- [Home / CV](https://ergunsu.com/en/): Turan Hürkan Ergünsu — Technical Computer Science student at Leibniz University Hannover and indie developer of iOS and Android apps.
+- [Projects](https://ergunsu.com/en/projects/): Indie iOS and Android apps by Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF and Planly, with Pandi and WaterSync coming soon.
+- [Precise Bubble Level](https://ergunsu.com/en/projects/bubble-level/): 4 leveling modes, real-time precision & haptic feedback — 100% offline.
+- [File2PDF: PDF Converter](https://ergunsu.com/en/projects/pdf-converter/): Turn photos and documents into PDFs — camera, gallery, Word, Excel & more. Processed on your device.
+- [Planly: Cute Daily Planner](https://ergunsu.com/en/projects/planner/): Organize your day with style — daily tasks, calendar scheduling, smart reminders, and home-screen widgets in one beautiful planner.
+- [Pandi: GLP-1 Tracker App](https://ergunsu.com/en/projects/pandi/): Log a dose in two taps, see your estimated medication level and bring a clear summary to your next appointment. Your health data stays on your device.
+
+## Deutsch (German)
+
+- [Startseite / CV](https://ergunsu.com/de/): Turan Hürkan Ergünsu – Student der Technischen Informatik an der Leibniz Universität Hannover und Entwickler eigener iOS- und Android-Apps.
+- [Projekte](https://ergunsu.com/de/projects/): Indie-Apps für iOS und Android von Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF und Planly – Pandi und WaterSync folgen bald.
+- [Precise Bubble Level](https://ergunsu.com/de/projects/bubble-level/): 4 Messmodi, Präzision in Echtzeit & haptisches Feedback – 100 % offline.
+- [File2PDF: PDF Converter](https://ergunsu.com/de/projects/pdf-converter/): Mach aus Fotos und Dokumenten PDFs – per Kamera, aus der Galerie, aus Word, Excel & mehr. Verarbeitet direkt auf deinem Gerät.
+- [Planly: Cute Daily Planner](https://ergunsu.com/de/projects/planner/): Organisiere deinen Tag mit Stil – Tagesaufgaben, Kalenderplanung, smarte Erinnerungen und Homescreen-Widgets in einem schönen Planer.
+- [Pandi: GLP-1 Tracker App](https://ergunsu.com/de/projects/pandi/): Dosis mit zwei Tipps eintragen, geschätzten Medikamentenspiegel sehen, klare Übersicht zum Termin mitbringen. Gesundheitsdaten bleiben auf dem Gerät.
+
+## Türkçe (Turkish)
+
+- [Ana Sayfa / CV](https://ergunsu.com/tr/): Turan Hürkan Ergünsu – Leibniz Universität Hannover'da Teknik Bilgisayar Bilimleri öğrencisi, iOS ve Android uygulamaları geliştiren bağımsız geliştirici.
+- [Projeler](https://ergunsu.com/tr/projects/): Turan Hürkan Ergünsu'nun iOS ve Android uygulamaları: Precise Bubble Level, File2PDF ve Planly – Pandi ve WaterSync yakında geliyor.
+- [Precise Bubble Level](https://ergunsu.com/tr/projects/bubble-level/): 4 ölçüm modu, gerçek zamanlı hassasiyet ve dokunsal geri bildirim — %100 çevrimdışı.
+- [File2PDF: PDF Converter](https://ergunsu.com/tr/projects/pdf-converter/): Fotoğrafları ve belgeleri PDF'e dönüştür — kamera, galeri, Word, Excel ve daha fazlası. Tümü cihazında işlenir.
+- [Planly: Cute Daily Planner](https://ergunsu.com/tr/projects/planner/): Gününü tarzla düzenle — günlük görevler, takvim planlama, akıllı hatırlatıcılar ve ana ekran widget'ları tek bir şık planlayıcıda.
+- [Pandi: GLP-1 Tracker App](https://ergunsu.com/tr/projects/pandi/): Dozunu iki dokunuşla kaydet, tahmini ilaç seviyeni gör ve bir sonraki randevuna net bir özetle git. Sağlık verilerin cihazında kalır.
+
+## Optional
+
+- [Full text of the English site](https://ergunsu.com/llms-full.txt): CV, every app page and FAQ as plain text
+- [Legal Notice](https://ergunsu.com/de/imprint/): provider and contact details (German original)
+- [Privacy Policy (website)](https://ergunsu.com/de/privacy/): how this website handles personal data (German original)
+- [Precise Bubble Level — Privacy Policy](https://ergunsu.com/en/projects/bubble-level/privacy/)
+- [Precise Bubble Level — Terms & Conditions](https://ergunsu.com/en/projects/bubble-level/terms/)
+- [File2PDF: PDF Converter — Privacy Policy](https://ergunsu.com/en/projects/pdf-converter/privacy/)
+- [File2PDF: PDF Converter — Terms & Conditions](https://ergunsu.com/en/projects/pdf-converter/terms/)
+- [Planly: Cute Daily Planner — Privacy Policy](https://ergunsu.com/en/projects/planner/privacy/)
+- [Planly: Cute Daily Planner — Terms & Conditions](https://ergunsu.com/en/projects/planner/terms/)
+- [Pandi: GLP-1 Tracker App — Privacy Policy](https://ergunsu.com/en/projects/pandi/privacy/)
+- [Pandi: GLP-1 Tracker App — Terms & Conditions](https://ergunsu.com/en/projects/pandi/terms/)
+- [WaterSync: Water Tracker — Privacy Policy](https://ergunsu.com/en/projects/water-sync/privacy/)
+- [WaterSync: Water Tracker — Terms & Conditions](https://ergunsu.com/en/projects/water-sync/terms/)
