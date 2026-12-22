@@ -1,125 +1,145 @@
 {
   "ui": {
-    "langName": "English",
     "languageLabel": "Language",
-    "header": {
-      "role": "Software Engineer",
-      "openMenu": "Open menu",
-      "closeMenu": "Close menu",
-      "toLight": "Switch to light mode",
-      "toDark": "Switch to dark mode",
-      "sectionsLabel": "Page sections"
+    "skip": "Skip to content",
+    "themeLabel": "Switch between light and dark mode",
+    "home": "Home",
+    "nav": {
+      "label": "Main",
+      "apps": "Apps",
+      "about": "About",
+      "contact": "Contact"
     },
     "hero": {
-      "tags": "Passionate · Results-driven · Innovative",
-      "requestCv": "Request CV",
-      "cvSubject": "CV request",
-      "cvBody": "Hello Turan Hürkan,\n\nI would like to receive your CV.\n\nName:\nCompany:\nPosition / reason:\n\nKind regards",
-      "viewProjects": "View Projects"
+      "title": "Small apps with real character.",
+      "text": "I'm Turan Hürkan Ergünsu, an independent mobile app developer in Hannover. I design and build iOS and Android apps that each do one job well.",
+      "explore": "Explore the apps",
+      "follow": "Follow on X",
+      "shelf": "My apps"
     },
-    "sections": {
+    "apps": {
+      "title": "The apps",
+      "intro": "Three are in the stores. Four more are on the way.",
+      "visit": "View the app",
+      "live": "Available now",
+      "soon": "Coming soon"
+    },
+    "about": {
+      "title": "One person, start to finish.",
+      "principlesTitle": "How I build",
+      "principles": [
+        {
+          "title": "AI for narrow problems",
+          "text": "I use AI where it saves real effort, like turning a page of loose thoughts into a tidy plan."
+        },
+        {
+          "title": "Clean UX",
+          "text": "One clear job per app and as few steps as possible to get it done."
+        },
+        {
+          "title": "Native feel",
+          "text": "Widgets, haptics, light and dark mode. An app should feel like it belongs on your phone."
+        },
+        {
+          "title": "Measurable growth",
+          "text": "Store data and user feedback decide what I build next."
+        }
+      ]
+    },
+    "cv": {
+      "title": "Background",
       "experience": "Experience",
-      "skills": "Skills",
       "education": "Education",
-      "academic": "Academic",
-      "languageCourses": "Language courses",
-      "projects": "Projects",
-      "projectsIntro": "Indie mobile apps I designed, built, and shipped.",
-      "comingSoon": "Coming soon",
-      "viewDetails": "View details",
-      "detailsSoon": "Details soon"
+      "courses": "Language courses",
+      "skills": "Skills",
+      "languages": "Languages",
+      "request": "Request my CV",
+      "subject": "CV request",
+      "details": "Details"
     },
     "contact": {
-      "title": "Contact",
-      "intro": "Based in {location}. Open to opportunities and collaborations.",
-      "emailLabel": "Email:",
-      "projectsButton": "Projects",
+      "title": "Let's talk.",
+      "text": "Questions about an app, an idea for a new one or a project to work on together: I read every message.",
+      "email": "Send an email",
+      "elsewhere": "Elsewhere",
+      "legal": "Legal",
       "rights": "All rights reserved."
     },
-    "form": {
-      "firstName": "First Name",
-      "lastName": "Last Name",
-      "email": "Email",
-      "subject": "Subject",
-      "message": "Message",
-      "firstNamePlaceholder": "Jane",
-      "lastNamePlaceholder": "Doe",
-      "emailPlaceholder": "jane@example.com",
-      "subjectPlaceholder": "How can I help?",
-      "messagePlaceholder": "Tell me what's on your mind...",
-      "send": "Send Message",
-      "sending": "Sending...",
-      "success": "Thanks! I'll get back to you soon.",
-      "error": "Your message could not be sent. Please try again or email {email}.",
-      "noForm": "Email me at {email}"
-    },
     "app": {
-      "getInTouch": "Get in touch",
-      "getInTouchIntro": "Questions, feedback, or partnership ideas? We'd love to hear from you.",
-      "whyTitle": "Why {name}?",
-      "whyIntro": "The essentials at a glance — no fluff, just what makes this app worth downloading.",
-      "faqTitle": "Frequently Asked Questions",
-      "faqIntro": "Quick answers to the things people ask us most about {name}.",
-      "visualsTitle": "See it in action",
-      "download": "Download",
-      "navLabel": "Page sections",
-      "nav": {
-        "visuals": "Screens",
-        "features": "Features",
-        "faq": "FAQ",
-        "contact": "Contact"
-      },
-      "footerProduct": "Product",
-      "footerSupport": "Support",
-      "allApps": "All Apps",
-      "privacy": "Privacy Policy",
-      "terms": "Terms of Use"
+      "screens": "A look inside",
+      "placeholder": "Screenshot coming soon",
+      "standout": "What sets it apart",
+      "features": "Everything else it does",
+      "how": "How it works",
+      "faq": "Questions and answers",
+      "more": "More apps",
+      "support": "Support",
+      "supportCta": "Get support",
+      "privacy": "Privacy",
+      "terms": "Terms"
     },
     "badges": {
       "appStore": "Download on the App Store",
-      "appStoreSoon": "App Store — Coming Soon",
       "googlePlay": "Get it on Google Play",
-      "googlePlaySoon": "Google Play — Coming Soon",
-      "comingSoon": "Coming Soon"
+      "soon": "Coming soon to {store}"
     },
-    "pages": {
-      "projectsTitle": "Projects",
-      "notFoundTitle": "Page not found",
-      "notFoundText": "This page doesn't exist or has moved.",
-      "home": "Home"
+    "support": {
+      "title": "{app} support",
+      "text": "Something not working, or an idea to share? Write to me and I will get back to you.",
+      "email": "Email support",
+      "include": "This helps me help you faster",
+      "items": [
+        "Your phone model and iOS or Android version",
+        "What you did and what happened instead",
+        "A screenshot, if you have one"
+      ],
+      "faq": "Read the questions and answers",
+      "purchases": "Subscriptions and refunds",
+      "purchasesText": "Purchases are handled by Apple and Google. You can cancel a subscription or ask for a refund in your store account.",
+      "description": "Help and contact for {app}: email support, frequently asked questions, subscriptions, privacy policy and terms of use."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "text": "This page doesn't exist or has moved."
+    },
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": "Thanks! I'll get back to you soon.",
+      "error": "Your message could not be sent. Please try again or email {email}."
     },
     "legal": {
       "privacyTitle": "Privacy Policy",
       "termsTitle": "Terms & Conditions",
-      "back": "Back",
       "translationNotice": "",
       "imprintTitle": "Legal Notice",
       "sitePrivacyTitle": "Privacy Policy (website)",
       "siteTranslationNotice": "This translation is provided for convenience only; the German version is legally binding."
     },
     "meta": {
-      "homeDescription": "Turan Hürkan Ergünsu — Technical Computer Science student at Leibniz University Hannover and indie developer of iOS and Android apps.",
-      "projectsDescription": "Indie iOS and Android apps by Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF and Planly, with Pandi and WaterSync coming soon.",
+      "role": "Mobile App Developer",
+      "homeDescription": "Turan Hürkan Ergünsu, independent mobile app developer in Hannover: Planly, File2PDF, Precise Bubble Level and more apps for iOS and Android.",
       "privacyDescription": "Privacy policy for the {app} mobile app by Turan Hürkan Ergünsu.",
       "termsDescription": "Terms and conditions for the {app} mobile app by Turan Hürkan Ergünsu.",
-      "breadcrumb": "Breadcrumb",
-      "lastUpdated": "Last updated: {date}",
       "imprintDescription": "Legal notice (Impressum) for ergunsu.com: provider, address and contact details under § 5 DDG.",
-      "sitePrivacyDescription": "How ergunsu.com handles personal data: hosting, contact form, no cookies, no tracking, and your rights under the GDPR."
+      "sitePrivacyDescription": "How ergunsu.com handles personal data: hosting, contact form, no cookies, no tracking, and your rights under the GDPR.",
+      "breadcrumb": "Breadcrumb",
+      "lastUpdated": "Last updated: {date}"
     }
   },
   "portfolio": {
-    "role": "Technical Computer Science Student | Web & Mobile App Developer",
-    "tagline": "I focus on mobile and cross-platform development with clean architecture. I’m driven by user-centered, performant, and scalable products.",
     "location": "Hannover, Germany",
-    "logoAlt": "Turan Hürkan Ergünsu",
     "portraitAlt": "Portrait of Turan Hürkan Ergünsu",
     "experience": [
       {
         "id": "dunkin",
         "role": "Team Member — Barista / Sales",
         "company": "Dunkin' Donuts",
-        "period": "01/2025 — 10/2026",
+        "period": "01/2025 – 10/2026",
         "city": "Oberhausen",
         "country": "Germany",
         "employmentType": "Part-time",
@@ -134,7 +154,7 @@
         "id": "drdfleet-toloka",
         "role": "Student Trainee — Software Development",
         "company": "DRDFleet & Toloka AI",
-        "period": "10/2023 — 07/2024",
+        "period": "10/2023 – 07/2024",
         "city": "Istanbul",
         "country": "Turkey",
         "employmentType": "Part-time",
@@ -159,7 +179,7 @@
         "id": "atasehir",
         "title": "Anadolu High School Diploma",
         "place": "Ataşehir Anadolu Lisesi",
-        "period": "08/2017 — 07/2021",
+        "period": "08/2017 – 07/2021",
         "detail": "Completed Anadolu high school with a general university entrance qualification. Graduated with a diploma grade of 80.65 / 100."
       }
     ],
@@ -173,9 +193,9 @@
       },
       {
         "id": "american-culture",
-        "title": "English courses (B1 — C1)",
+        "title": "English courses (B1 – C1)",
         "place": "American Culture Language School",
-        "period": "2017 — 2018",
+        "period": "2017 – 2018",
         "detail": "Completed structured English courses from B1 to C1. Built a strong base for later academic and technical communication."
       }
     ],
@@ -234,255 +254,70 @@
     },
     "bio": "Turan Hürkan Ergünsu is a Technical Computer Science student at Leibniz University Hannover, based in Hannover, Germany, who builds and publishes iOS and Android apps."
   },
-  "nav": {
-    "experience": "Experience",
-    "skills": "Skills",
-    "education": "Education",
-    "projects": "Projects",
-    "contact": "Contact"
-  },
   "apps": {
-    "bubble-level": {
-      "name": "Precise Bubble Level",
-      "shortName": "Bubble Level",
-      "slogan": "4 leveling modes, real-time precision & haptic feedback — 100% offline.",
-      "hero": {
-        "badge": "Precise Bubble Level is now on iOS & Android!",
-        "headline": [
-          [
-            {
-              "text": "Real-time ",
-              "accent": true
-            },
-            {
-              "text": "precision",
-              "accent": true
-            }
-          ],
-          [
-            {
-              "text": " on any surface.",
-              "accent": false
-            }
-          ]
-        ]
-      },
-      "trustLine": "★ 4.8 Rating on App Store • Now on Google Play • 100% Secure & Offline",
-      "visualsDescription": "Swipe through real app screens — precision leveling, calibration, and every mode in a polished, offline-first experience.",
-      "footerDescription": "Four smart leveling modes with real-time precision and haptic feedback — fully offline, no account required.",
-      "logoAlt": "Precise Bubble Level app icon",
-      "tldrCards": [
-        {
-          "icon": "📐",
-          "title": "4 Leveling Modes",
-          "description": "XY square, horizontal tube, vertical tube, and all-in-one cockpit — built for every angle and surface."
-        },
-        {
-          "icon": "🎯",
-          "title": "Real-Time Precision",
-          "description": "Accelerometer + gyroscope fusion with calibration, axis lock, and ±0.35° haptic feedback when level."
-        },
-        {
-          "icon": "📴",
-          "title": "100% Offline",
-          "description": "No account required. All sensor processing happens on your device — works anywhere, anytime."
-        },
-        {
-          "icon": "✨",
-          "title": "Ads-Free Option",
-          "description": "Core leveling is free. Upgrade once to remove ads and support indie development."
-        }
-      ],
-      "faq": [
-        {
-          "question": "How do I calibrate the level?",
-          "answer": "Place your phone on a trusted flat surface, then press and hold the Calibrate button until the ring completes. The app stores that baseline for all future readings."
-        },
-        {
-          "question": "Which leveling modes are available?",
-          "answer": "Precise Bubble Level includes XY square, horizontal tube, vertical tube, and an all-in-one cockpit view. Switch modes from the toolbar to match your project."
-        },
-        {
-          "question": "Does the app need internet access?",
-          "answer": "No. Level measurement works fully offline. Internet is only used for optional ads and in-app purchases."
-        },
-        {
-          "question": "How do I remove ads?",
-          "answer": "Tap the upgrade option in Settings to purchase the ads-free entitlement via the App Store or Google Play. Restore purchases anytime from the same screen."
-        },
-        {
-          "question": "How can I contact support?",
-          "answer": "Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. We typically respond within 48 hours."
-        }
-      ],
-      "contact": {
-        "successMessage": "Thanks! We'll get back to you soon."
-      },
-      "screenshotLabels": [
-        "Main Page",
-        "Settings Page"
-      ],
-      "whatIs": "Precise Bubble Level is a spirit-level app for iOS and Android. It offers four leveling modes — XY square, horizontal tube, vertical tube and an all-in-one cockpit — and combines accelerometer and gyroscope data with calibration, axis lock and haptic feedback when level. It works fully offline without an account; a one-time upgrade removes ads."
-    },
-    "pdf-converter": {
-      "name": "File2PDF: PDF Converter",
-      "shortName": "File2PDF",
-      "slogan": "Turn photos and documents into PDFs — camera, gallery, Word, Excel & more. Processed on your device.",
-      "hero": {
-        "badge": "File2PDF is now on the App Store!",
-        "headline": [
-          [
-            {
-              "text": "Professional ",
-              "accent": true
-            },
-            {
-              "text": "PDFs",
-              "accent": true
-            }
-          ],
-          [
-            {
-              "text": " from your photos.",
-              "accent": false
-            }
-          ]
-        ]
-      },
-      "trustLine": "100% On-Device Processing • Your files never leave your phone",
-      "visualsDescription": "Swipe through File2PDF’s screens — convert any file, scan documents, merge, compress and sign, all offline on your device.",
-      "footerDescription": "Turn photos and office documents into PDFs on your phone — merged, formatted, and exported locally on your device.",
-      "logoAlt": "File2PDF: PDF Converter app icon",
-      "tldrCards": [
-        {
-          "icon": "📷",
-          "title": "Camera, Gallery & Documents",
-          "description": "Capture receipts and notes, pick photos from your library, or import Word, Excel, PowerPoint, text, and image files."
-        },
-        {
-          "icon": "📄",
-          "title": "Merge & Reorder Pages",
-          "description": "Combine multiple sources into one PDF. Long-press to drag and reorder pages before you export."
-        },
-        {
-          "icon": "⚙️",
-          "title": "Format Your PDF",
-          "description": "Choose page size (Original, A4, US Letter), orientation, margins, and export quality up to 300 DPI."
-        },
-        {
-          "icon": "🔒",
-          "title": "100% On-Device",
-          "description": "All conversion happens on your phone. Your documents are never uploaded to any server."
-        }
-      ],
-      "faq": [
-        {
-          "question": "Are my files uploaded to a server?",
-          "answer": "No. PDF Converter processes everything locally on your device. Your photos and documents never leave your phone."
-        },
-        {
-          "question": "What file types can I convert?",
-          "answer": "Images (JPEG, PNG, GIF, WebP, AVIF, HEIC, Live Photos) plus .txt, .html, .csv, .docx, .xlsx, and .pptx files."
-        },
-        {
-          "question": "What is the difference between free and Plus?",
-          "answer": "Free users can include up to 3 pages per PDF, export at low quality (~150 DPI), and may see a small watermark. Plus unlocks unlimited pages, medium and high quality (up to ~300 DPI), and an ad-free experience."
-        },
-        {
-          "question": "Can I reorder or remove pages?",
-          "answer": "Yes. In the editor, long-press any page to drag and reorder. Tap the × on a thumbnail to remove a page before exporting."
-        },
-        {
-          "question": "How do I restore my Plus purchase?",
-          "answer": "Open Settings and tap Restore Purchases. Your subscription is managed through the App Store or Google Play."
-        },
-        {
-          "question": "How can I contact support?",
-          "answer": "Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. You can also use Get help in Settings."
-        }
-      ],
-      "contact": {
-        "successMessage": "Thanks! We'll get back to you soon."
-      },
-      "screenshotLabels": [
-        "Any file to PDF: photos, Word, Excel and more",
-        "Scan anything: receipts, contracts, notes and IDs",
-        "100% offline: your files never leave your phone",
-        "Merge and shrink: reorder pages, compress files",
-        "Sign anywhere: fill and sign contracts in seconds",
-        "No account, no uploads, works in airplane mode"
-      ],
-      "whatIs": "File2PDF: PDF Converter is a mobile app that turns photos, scans and documents into PDFs. It imports camera captures, gallery images and Word, Excel, PowerPoint, text and image files, lets you merge and reorder pages, and exports with your chosen page size, margins and quality. All conversion happens on the device; Plus removes the free version's limits."
-    },
     "planner": {
       "name": "Planly: Cute Daily Planner",
       "shortName": "Planly",
-      "slogan": "A cute daily planner for your routines, habits and to-do list — with Hazel, a little squirrel who cheers you on.",
-      "hero": {
-        "badge": "New: the 2027 New Year Reset",
-        "headline": [
-          [
-            {
-              "text": "Your cute daily planner",
-              "accent": false
-            }
-          ],
-          [
-            {
-              "text": "for gentle routines",
-              "accent": true
-            },
-            {
-              "text": "",
-              "accent": false
-            }
-          ]
-        ]
-      },
-      "trustLine": "No account needed • Your plans stay on your device",
-      "visualsDescription": "Swipe through Planly’s screens — your day, routines, habit streaks, weekly recap, brain dump and Home Screen widgets.",
-      "footerDescription": "A cute daily planner for routines, habits and to-dos. Your plans stay on your device, no account needed.",
-      "logoAlt": "Planly: Cute Daily Planner app icon",
-      "tldrCards": [
+      "tag": "Daily planner",
+      "headline": "Plan your day, gently.",
+      "slogan": "A cute daily planner for your routines, habits and to-do list, with Hazel the squirrel cheering you on.",
+      "whatIs": "Planly: Cute Daily Planner is an app for your routines, habits and to-do list, with Hazel, a little squirrel who cheers you on. Plan tasks with time, color and emoji, start from cozy routine templates and grow an oak day by day. Your plans stay on your device and you don't need an account.",
+      "features": [
         {
-          "icon": "🗓️",
-          "title": "Plan Your Day",
-          "description": "Add tasks with time, duration, color and emoji, and see your whole week at a glance."
-        },
-        {
-          "icon": "💧",
-          "title": "Mood & Water",
-          "description": "Log your mood and your water in one tap."
-        },
-        {
-          "icon": "🌸",
-          "title": "Routines That Feel Like Self-Care",
-          "description": "Start from cozy templates for morning, evening, self-care and study. Check off steps and build gentle habits."
-        },
-        {
-          "icon": "🌳",
-          "title": "Grow an Oak",
-          "description": "Every day you show up, your acorn grows into an oak. Collect stickers and celebrate perfect days."
-        },
-        {
-          "icon": "🧠",
           "title": "Brain Dump",
-          "description": "Write down everything on your mind and get a tidy plan back."
+          "text": "Write down everything on your mind and get a tidy plan back."
         },
         {
-          "icon": "💌",
+          "title": "Grow an Oak",
+          "text": "Every day you show up, your acorn grows into an oak. Collect stickers and celebrate perfect days."
+        },
+        {
+          "title": "Plan Your Day",
+          "text": "Add tasks with time, duration, color and emoji, and see your whole week at a glance."
+        },
+        {
+          "title": "Mood & Water",
+          "text": "Log your mood and your water in one tap."
+        },
+        {
+          "title": "Routines That Feel Like Self-Care",
+          "text": "Start from cozy templates for morning, evening, self-care and study. Check off steps and build gentle habits."
+        },
+        {
           "title": "Share Your Week",
-          "description": "Turn your week into a pretty recap card for your Stories."
+          "text": "Turn your week into a pretty recap card for your Stories."
         },
         {
-          "icon": "🎀",
           "title": "Make It Yours",
-          "description": "Add Home Screen widgets in cute styles and choose a Hazel app icon."
+          "text": "Add Home Screen widgets in cute styles and choose a Hazel app icon."
         },
         {
-          "icon": "🔒",
           "title": "Private by Design",
-          "description": "Your plans stay on your device, with no account needed. On iPhone, back them up to iCloud Drive anytime."
+          "text": "Your plans stay on your device, with no account needed. On iPhone, back them up to iCloud Drive anytime."
+        }
+      ],
+      "demo": {
+        "title": "Show up and an oak grows",
+        "text": "Every day you plan, your streak grows. Miss a day and nobody scolds you. Slide through the days to see what your acorn turns into.",
+        "label": "Days in a row",
+        "value": "Day {n}",
+        "acorn": "Acorn",
+        "sprout": "Sprout",
+        "sapling": "Sapling",
+        "oak": "Oak"
+      },
+      "steps": [
+        {
+          "title": "Pick a routine",
+          "text": "Start from a cozy template for morning, evening, self-care or study."
+        },
+        {
+          "title": "Fill your day",
+          "text": "Add tasks with time, color and emoji, or write a brain dump and let Planly sort it."
+        },
+        {
+          "title": "Check things off",
+          "text": "Tick your steps, log mood and water, and watch your oak grow."
         }
       ],
       "faq": [
@@ -519,9 +354,6 @@
           "answer": "Email us at ergunsu.apps@gmail.com with your device model and a description of the issue."
         }
       ],
-      "contact": {
-        "successMessage": "Thanks! We'll get back to you soon."
-      },
       "screenshotLabels": [
         "Your cute daily routine planner",
         "Plan your whole day in one place",
@@ -532,53 +364,256 @@
         "Your day on your Home Screen",
         "Make it totally yours"
       ],
-      "whatIs": "Planly: Cute Daily Planner is an app for your routines, habits and to-do list, with Hazel, a little squirrel who cheers you on. Plan tasks with time, color and emoji, start from cozy routine templates and grow an oak day by day. Your plans stay on your device and you don't need an account."
+      "note": ""
     },
-    "pandi": {
+    "pdf-converter": {
+      "name": "File2PDF: PDF Converter",
+      "shortName": "File2PDF",
+      "tag": "PDF scanner and converter",
+      "headline": "Any file to PDF. Fully offline.",
+      "slogan": "Convert photos, scans, Word and Excel to PDF in seconds, 100% offline. Your files never leave your phone.",
+      "whatIs": "File2PDF: PDF Converter turns photos, scans and office documents into PDFs, 100% offline. It works entirely on your phone, so your contracts, IDs and personal photos never leave your device. Scan with the camera, combine files, sign, compress and lock PDFs. No account, no uploads.",
+      "features": [
+        {
+          "title": "Scan with your camera",
+          "text": "Receipts, contracts, notes and IDs. Auto edge detection crops each page instantly."
+        },
+        {
+          "title": "Zero uploads",
+          "text": "Files are processed on your device. It works in airplane mode, with no account and no sign-up."
+        },
+        {
+          "title": "Photos to PDF",
+          "text": "JPG, PNG, HEIC, WebP, GIF and AVIF."
+        },
+        {
+          "title": "Office to PDF",
+          "text": "Word (DOCX, DOC), Excel (XLSX) and PowerPoint (PPTX)."
+        },
+        {
+          "title": "Text and web",
+          "text": "TXT, CSV and HTML files."
+        },
+        {
+          "title": "Merge, split, reorder",
+          "text": "Combine several files into one PDF and put the pages in order."
+        },
+        {
+          "title": "Sign and fill",
+          "text": "Sign contracts and fill in forms on screen."
+        },
+        {
+          "title": "Compress",
+          "text": "Make PDFs small enough for email and messaging."
+        },
+        {
+          "title": "OCR",
+          "text": "Copy text from scanned documents."
+        },
+        {
+          "title": "Password lock",
+          "text": "Protect a PDF with a password."
+        }
+      ],
+      "demo": {
+        "title": "Drop in anything, get one PDF",
+        "text": "Pick a few files. File2PDF combines them into a single document without sending a byte to a server.",
+        "label": "Files to combine",
+        "value": "{n} files, 1 PDF",
+        "one": "1 file, 1 PDF",
+        "none": "Pick a file",
+        "upload": "0 bytes uploaded"
+      },
+      "steps": [
+        {
+          "title": "Add your files",
+          "text": "Scan a page, pick photos or import Word, Excel, PowerPoint and text files."
+        },
+        {
+          "title": "Arrange and edit",
+          "text": "Drag pages into order, crop, sign or fill in a form."
+        },
+        {
+          "title": "Export the PDF",
+          "text": "Compress it, lock it with a password and share it."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Are my files uploaded to a server?",
+          "answer": "No. File2PDF processes everything locally on your device. Your photos and documents never leave your phone."
+        },
+        {
+          "question": "What file types can I convert?",
+          "answer": "Photos (JPG, PNG, HEIC, WebP, GIF, AVIF), Word (DOCX, DOC), Excel (XLSX), PowerPoint (PPTX) and TXT, CSV and HTML files."
+        },
+        {
+          "question": "What is the difference between free and Plus?",
+          "answer": "Free users can include up to 3 pages per PDF, export at low quality (~150 DPI), and may see a small watermark. Plus unlocks unlimited pages, medium and high quality (up to ~300 DPI), and an ad-free experience."
+        },
+        {
+          "question": "Can I reorder or remove pages?",
+          "answer": "Yes. In the editor, long-press any page to drag and reorder. Tap the × on a thumbnail to remove a page before exporting."
+        },
+        {
+          "question": "How do I restore my Plus purchase?",
+          "answer": "Open Settings and tap Restore Purchases. Your subscription is managed through the App Store or Google Play."
+        },
+        {
+          "question": "How can I contact support?",
+          "answer": "Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. You can also use Get help in Settings."
+        }
+      ],
+      "screenshotLabels": [
+        "Any file to PDF: photos, Word, Excel and more",
+        "Scan anything: receipts, contracts, notes and IDs",
+        "100% offline: your files never leave your phone",
+        "Merge and shrink: reorder pages, compress files",
+        "Sign anywhere: fill and sign contracts in seconds",
+        "No account, no uploads, works in airplane mode"
+      ],
+      "note": ""
+    },
+    "bubble-level": {
+      "name": "Precise Bubble Level",
+      "shortName": "Bubble Level",
+      "tag": "Spirit level",
+      "headline": "Straight. Down to a fraction of a degree.",
+      "slogan": "A precise spirit level in your pocket: four modes, real-time readings and a gentle buzz when it is level. Works offline.",
+      "whatIs": "Precise Bubble Level is a spirit-level app for iOS and Android. It offers four leveling modes: XY square, horizontal tube, vertical tube and an all-in-one cockpit, and combines accelerometer and gyroscope data with calibration, axis lock and haptic feedback when level. It works fully offline without an account; a one-time upgrade removes ads.",
+      "features": [
+        {
+          "title": "4 Leveling Modes",
+          "text": "XY square, horizontal tube, vertical tube, and all-in-one cockpit: built for every angle and surface."
+        },
+        {
+          "title": "Real-Time Precision",
+          "text": "Accelerometer + gyroscope fusion with calibration, axis lock, and ±0.35° haptic feedback when level."
+        },
+        {
+          "title": "100% Offline",
+          "text": "No account required. All sensor processing happens on your device: works anywhere, anytime."
+        },
+        {
+          "title": "Ads-Free Option",
+          "text": "Core leveling is free. Upgrade once to remove ads and support indie development."
+        }
+      ],
+      "demo": {
+        "title": "You feel it when it is level",
+        "text": "The phone buzzes as soon as you are within ±0.35°. Tilt the tube and find the centre.",
+        "label": "Tilt",
+        "ok": "Level",
+        "off": "Keep going"
+      },
+      "steps": [
+        {
+          "title": "Calibrate once",
+          "text": "Put the phone on a flat surface and hold Calibrate until the ring completes."
+        },
+        {
+          "title": "Choose a mode",
+          "text": "Square, horizontal tube, vertical tube or all of them in one view."
+        },
+        {
+          "title": "Place and read",
+          "text": "Lay the phone on the object and stop when it buzzes."
+        }
+      ],
+      "faq": [
+        {
+          "question": "How do I calibrate the level?",
+          "answer": "Place your phone on a trusted flat surface, then press and hold the Calibrate button until the ring completes. The app stores that baseline for all future readings."
+        },
+        {
+          "question": "Which leveling modes are available?",
+          "answer": "Precise Bubble Level includes XY square, horizontal tube, vertical tube, and an all-in-one cockpit view. Switch modes from the toolbar to match your project."
+        },
+        {
+          "question": "Does the app need internet access?",
+          "answer": "No. Level measurement works fully offline. Internet is only used for optional ads and in-app purchases."
+        },
+        {
+          "question": "How do I remove ads?",
+          "answer": "Tap the upgrade option in Settings to purchase the ads-free entitlement via the App Store or Google Play. Restore purchases anytime from the same screen."
+        },
+        {
+          "question": "How can I contact support?",
+          "answer": "Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. We typically respond within 48 hours."
+        }
+      ],
+      "screenshotLabels": [
+        "Level",
+        "Settings"
+      ],
+      "note": ""
+    },
+    "glp1-tracker": {
       "name": "Pandi: GLP-1 Tracker App",
       "shortName": "Pandi",
+      "tag": "GLP-1 tracker",
+      "headline": "Your GLP-1 journey, made kinder.",
       "slogan": "Log a dose in two taps, see your estimated medication level and bring a clear summary to your next appointment. Your health data stays on your device.",
-      "hero": {
-        "badge": "Coming soon to the App Store",
-        "headline": [
-          [
-            {
-              "text": "Your GLP-1 journey,",
-              "accent": false
-            }
-          ],
-          [
-            {
-              "text": "made kinder.",
-              "accent": true
-            }
-          ]
-        ]
+      "whatIs": "Pandi is a calm, private companion for life on a GLP-1 medication. Log a dose in two taps, see when the next one is due, and keep weight, side effects, water and protein in one place. Your health data stays on your device. Pandi is a tracking tool and does not give medical advice.",
+      "features": [
+        {
+          "title": "Injection site heat map",
+          "text": "See which sites you used recently, get a rotation score and a suggestion for a site you have not used in a while."
+        },
+        {
+          "title": "Food noise journal",
+          "text": "Rate how loud food noise is and compare it with your estimated medication level."
+        },
+        {
+          "title": "Doses in two taps",
+          "text": "Pens, vials and tablets, weekly or daily, with a countdown to the next one."
+        },
+        {
+          "title": "Doctor report",
+          "text": "A clean PDF summary for your next appointment."
+        },
+        {
+          "title": "Time zone guard",
+          "text": "Travelling? A time zone check keeps your dose schedule on track."
+        },
+        {
+          "title": "Weight and side effects",
+          "text": "A chart that shows when your dose changed, plus side effects with severity."
+        },
+        {
+          "title": "Daily goals",
+          "text": "Water, protein, fiber and calories against your own goals."
+        },
+        {
+          "title": "Private by design",
+          "text": "No account. Health data stays on your device, with app lock and discreet notifications."
+        }
+      ],
+      "demo": {
+        "title": "Rotate sites without keeping count",
+        "text": "Tap the sites as you use them. The darker a site, the more recently it was used. The outlined one has rested the longest.",
+        "label": "Injection sites",
+        "next": "Rested longest: {site}",
+        "l1": "Left arm",
+        "r1": "Right arm",
+        "l2": "Belly, left",
+        "r2": "Belly, right",
+        "l3": "Left thigh",
+        "r3": "Right thigh",
+        "note": "Example only. Follow the instructions of your prescriber."
       },
-      "trustLine": "No account needed • Health data stays on your device • Not a medical device",
-      "visualsDescription": "Swipe through Pandi’s screens — today view, dose log, injection sites, estimated level, insights and the doctor report.",
-      "footerDescription": "A calm, private companion for life on a GLP-1 medication. Pandi is a tracking tool, not a medical device, and does not give medical advice.",
-      "logoAlt": "Pandi: GLP-1 Tracker App icon",
-      "tldrCards": [
+      "steps": [
         {
-          "icon": "💉",
-          "title": "Doses in Two Taps",
-          "description": "Log weekly or daily doses — injection pens, vials and tablets — with the site you used. Gentle reminders and a countdown show when the next one is due."
+          "title": "Set your schedule",
+          "text": "Choose your medication, dose and rhythm. Pandi reminds you gently."
         },
         {
-          "icon": "📈",
-          "title": "Weight & Side Effects",
-          "description": "A weight chart that shows when your dose changed, side effects with severity, and water, protein, fiber and calories against your own goals."
+          "title": "Log in seconds",
+          "text": "Record the dose, the site and how you feel."
         },
         {
-          "icon": "🩺",
-          "title": "Pandi Plus Insights",
-          "description": "A clean PDF report for your doctor, the estimated medication level curve, an injection-site heat map, and food noise and side-effect insights."
-        },
-        {
-          "icon": "🔒",
-          "title": "Private by Design",
-          "description": "No account needed. Your health data stays on your device and is never sold or used for ads. App lock with Face ID and discreet notifications."
+          "title": "Bring the summary",
+          "text": "Take one clean PDF to your appointment."
         }
       ],
       "faq": [
@@ -615,9 +650,6 @@
           "answer": "Email us at ergunsu.apps@gmail.com with your device model and a description of the issue."
         }
       ],
-      "contact": {
-        "successMessage": "Thanks! We'll get back to you soon."
-      },
       "screenshotLabels": [
         "Your GLP-1 journey, made kinder",
         "Never miss a shot day",
@@ -626,59 +658,259 @@
         "Food noise, decoded",
         "Your doctor gets one clean PDF"
       ],
-      "whatIs": "Pandi is a calm, private companion for life on a GLP-1 medication. Log a dose in two taps, see when the next one is due, and keep weight, side effects, water and protein in one place. Your health data stays on your device. Pandi is a tracking tool and does not give medical advice."
+      "note": "Pandi is a tracking tool, not a medical device, and does not give medical advice. Always follow your prescriber's instructions."
     },
-    "water-sync": {
+    "nap-schedule": {
+      "name": "KoalaNap: Power Nap Timer",
+      "shortName": "KoalaNap",
+      "tag": "Nap planner",
+      "headline": "Smart naps that fit your day.",
+      "slogan": "KoalaNap finds your best nap window, wakes you gently and keeps an eye on your caffeine. Your entries stay on your phone.",
+      "whatIs": "KoalaNap helps you take the right nap at the right time. Tell it when you usually wake up and go to bed, and each day it suggests a nap window, the stretch of the afternoon when a short nap fits best, and keeps you clear of naps too close to bedtime. No account is needed and your entries stay on your device.",
+      "features": [
+        {
+          "title": "Caffeine half-life engine",
+          "text": "Log coffee, tea or energy drinks and see how much caffeine is still active and when to stop for the day."
+        },
+        {
+          "title": "Sleep debt and gentle wake",
+          "text": "A soft, rising wake sound with backup alerts. Rate how you feel and KoalaNap learns your best nap length."
+        },
+        {
+          "title": "Power nap or full cycle",
+          "text": "One tap starts 20 minutes or a full 90-minute cycle."
+        },
+        {
+          "title": "Your nap window",
+          "text": "A daily suggestion based on when you wake up and go to bed."
+        },
+        {
+          "title": "Shift mode",
+          "text": "Protective naps before night shifts."
+        },
+        {
+          "title": "Exam mode",
+          "text": "Short focus breaks between study blocks."
+        },
+        {
+          "title": "Jet lag and new parents",
+          "text": "Shift your schedule by up to an hour a day, or rest whenever the baby sleeps."
+        },
+        {
+          "title": "Coffee nap",
+          "text": "A quick coffee right before a short nap, timed for you."
+        }
+      ],
+      "demo": {
+        "title": "That afternoon coffee is still awake",
+        "text": "Caffeine fades slowly: about half is left after five hours. Move the time and see what remains of one 95 mg coffee.",
+        "label": "Hours after the coffee",
+        "value": "{h} h later",
+        "unit": "{n} mg still active",
+        "note": "Estimate with a 5-hour half-life. Yours can differ."
+      },
+      "steps": [
+        {
+          "title": "Tell it your rhythm",
+          "text": "Enter when you usually wake up and go to bed."
+        },
+        {
+          "title": "Nap in the window",
+          "text": "Start a power nap or a full cycle with one tap."
+        },
+        {
+          "title": "Wake up and rate it",
+          "text": "A few ratings later, KoalaNap knows the length that suits you."
+        }
+      ],
+      "faq": [
+        {
+          "question": "When is KoalaNap coming out?",
+          "answer": "KoalaNap is in development for iPhone and Android. The store buttons on this page will work as soon as it is live."
+        },
+        {
+          "question": "How does KoalaNap pick my nap window?",
+          "answer": "It uses your usual wake-up time and bedtime to find the stretch of the afternoon when a short nap fits best, and avoids naps that are too close to bedtime."
+        },
+        {
+          "question": "Where are my entries stored?",
+          "answer": "On your device. There is no account, and you can delete your entries at any time. Usage statistics are only sent if you allow it."
+        },
+        {
+          "question": "What does KoalaNap Pro include?",
+          "answer": "Pro adds nap windows that account for active caffeine, nap lengths that adapt to you, calendar conflict checks, shift, exam and jet lag modes, 30- and 90-day insights, your full history, PDF reports and data export."
+        },
+        {
+          "question": "Is KoalaNap medical advice?",
+          "answer": "No. KoalaNap is a wellness tool. If you have ongoing tiredness, heavy snoring, pauses in breathing during sleep, or fall asleep without meaning to, talk to a healthcare professional."
+        }
+      ],
+      "screenshotLabels": [
+        "Today and your nap window",
+        "Nap timer",
+        "Active caffeine",
+        "Modes for shifts and exams"
+      ],
+      "note": "KoalaNap is a wellness tool, not medical advice."
+    },
+    "strength-tracker": {
+      "name": "Strength Tracker",
+      "shortName": "Strength Tracker",
+      "tag": "Workout log",
+      "headline": "Lift a little more than last time.",
+      "slogan": "A strength log that suggests your next set, shows which muscles have recovered and does the plate math for you.",
+      "whatIs": "Strength Tracker is a workout log for iOS and Android, currently in development. It suggests weight and reps based on what you logged last time, estimates how recovered each muscle is, works out which plates to load and tracks personal records and your estimated one-rep max. Your training data stays on your device.",
+      "features": [
+        {
+          "title": "Progressive overload suggestions",
+          "text": "After each session you get a target for the next one: add weight, add a rep, repeat or back off."
+        },
+        {
+          "title": "Muscle fatigue heat map",
+          "text": "A body map that estimates how recovered each of 16 muscles is, based on your recent sets."
+        },
+        {
+          "title": "Plate calculator",
+          "text": "Type a weight and see which plates go on each side, using the plates you own."
+        },
+        {
+          "title": "PRs and 1RM",
+          "text": "Heaviest weight, rep records and your estimated one-rep max for every exercise."
+        },
+        {
+          "title": "Ready-made programs",
+          "text": "Full body, upper/lower, push pull legs, dumbbell and bodyweight plans."
+        },
+        {
+          "title": "Rest timer",
+          "text": "A notification tells you when your rest is over."
+        },
+        {
+          "title": "Plateau help",
+          "text": "When progress stalls, the app suggests a lighter week or a new rep range."
+        },
+        {
+          "title": "Your data, exportable",
+          "text": "Everything stays on your device and exports as CSV or JSON."
+        }
+      ],
+      "demo": {
+        "title": "No more plate math between sets",
+        "text": "Set the weight you want to lift. The bar shows what to load on each side.",
+        "label": "Target weight",
+        "value": "{n} kg",
+        "side": "Each side: {plates}",
+        "bar": "Just the bar",
+        "note": "With a 20 kg bar"
+      },
+      "steps": [
+        {
+          "title": "Choose a program",
+          "text": "Answer a few questions and start with a plan that fits your days and equipment."
+        },
+        {
+          "title": "Log your sets",
+          "text": "Enter weight, reps and effort. The rest timer starts for you."
+        },
+        {
+          "title": "Beat your last session",
+          "text": "Use the suggested target and watch your records move."
+        }
+      ],
+      "faq": [
+        {
+          "question": "When is Strength Tracker coming out?",
+          "answer": "It is in development for iPhone and Android. The store buttons on this page will work as soon as it is live."
+        },
+        {
+          "question": "How are the suggestions calculated?",
+          "answer": "From your own log: the weight, reps and effort of your last session decide whether you add weight, add a rep, repeat or back off. They are estimates, not coaching."
+        },
+        {
+          "question": "Do I need a gym?",
+          "answer": "No. There are programs for a full gym, for home training with dumbbells and for bodyweight only."
+        },
+        {
+          "question": "Can I use pounds?",
+          "answer": "Yes. You can switch between kilograms and pounds, and your logs keep their full precision."
+        },
+        {
+          "question": "Where is my training data stored?",
+          "answer": "On your device. You can export it as CSV or JSON, or delete all of it, at any time."
+        },
+        {
+          "question": "Does the app give medical advice?",
+          "answer": "No. If you have a health condition or an injury, or if you are pregnant, talk to a qualified professional first. If an exercise hurts, stop doing it."
+        }
+      ],
+      "screenshotLabels": [
+        "Today's workout",
+        "Set log and suggestions",
+        "Muscle recovery map",
+        "Records and 1RM"
+      ],
+      "note": "Strength Tracker does not give medical or professional coaching advice. Suggestions are estimates based on what you log."
+    },
+    "water-tracker": {
       "name": "WaterSync: Water Tracker",
       "shortName": "WaterSync",
-      "slogan": "Circadian hydration tracker — sync fluid intake with your biological clock to boost focus and protect sleep.",
-      "hero": {
-        "badge": "WaterSync is now on iOS & Android!",
-        "headline": [
-          [
-            {
-              "text": "Master daily hydration",
-              "accent": false
-            }
-          ],
-          [
-            {
-              "text": "with your circadian rhythm.",
-              "accent": true
-            }
-          ]
-        ]
+      "tag": "Smart water tracker",
+      "headline": "Drink with your body clock.",
+      "slogan": "A smart water tracker that follows your day: drinking windows set around when you wake up and go to sleep.",
+      "whatIs": "WaterSync: Water Tracker is an upcoming hydration app that links drinking reminders to the time of day. It splits the day into morning, afternoon and evening windows based on your sleep-wake cycle, counts water, tea and coffee toward a net fluid balance, and shows daily to yearly reports. It is not a medical device and gives no medical advice.",
+      "features": [
+        {
+          "title": "Windows, not alarms",
+          "text": "Your day is split into morning, afternoon and evening windows that move with your sleep and wake times."
+        },
+        {
+          "title": "Net fluid balance",
+          "text": "Water, tea and coffee do not count the same. WaterSync applies a hydration factor to each drink."
+        },
+        {
+          "title": "Measured evenings",
+          "text": "Smaller sips toward bedtime, so the evening window winds down with you."
+        },
+        {
+          "title": "A goal that fits you",
+          "text": "Your daily goal starts from your body data and activity level, and you can change it."
+        },
+        {
+          "title": "Reports",
+          "text": "Daily, weekly, monthly and yearly views of what you drank and when."
+        },
+        {
+          "title": "Light and dark",
+          "text": "Themes, units and notifications you can set your way."
+        }
+      ],
+      "demo": {
+        "title": "Your windows move with your wake-up time",
+        "text": "Get up later and the whole day shifts with you. Try it with a bedtime at 23:00.",
+        "label": "Wake-up time",
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "evening": "Evening",
+        "note": "Example with a bedtime at 23:00"
       },
-      "trustLine": "Science-backed windows • Water, tea & coffee net balance • iOS & Android",
-      "visualsDescription": "Swipe through real app screens — daily progress, circadian windows, analytics, and settings in a clean hydration experience.",
-      "footerDescription": "Circadian hydration tracking with smart drinking windows, beverage net balance, and long-term analytics — on iOS and Android.",
-      "logoAlt": "WaterSync: Water Tracker app icon",
-      "tldrCards": [
+      "steps": [
         {
-          "icon": "🕐",
-          "title": "Smart Drinking Windows",
-          "description": "Personalized Morning, Afternoon, and Evening windows that adapt to your sleep-wake cycle instead of treating every hour the same."
+          "title": "Set wake and sleep times",
+          "text": "WaterSync builds your three drinking windows from them."
         },
         {
-          "icon": "🧬",
-          "title": "Circadian Optimization",
-          "description": "Hydration insights that account for circadian rhythm and melatonin rise — measured evening sipping to protect sleep architecture."
+          "title": "Log what you drink",
+          "text": "Water, tea or coffee, each with its own hydration factor."
         },
         {
-          "icon": "📊",
-          "title": "Deep Analytics",
-          "description": "Daily, weekly, monthly, and yearly reports across water, tea, and coffee — with true net fluid balance using beverage coefficients."
-        },
-        {
-          "icon": "⚙️",
-          "title": "Custom Goals & Themes",
-          "description": "Configure daily goals, notifications, and Light/Dark themes to match your lifestyle."
+          "title": "Follow the window",
+          "text": "A nudge comes when you have not had a drink for a while, and a daily summary shows how it went."
         }
       ],
       "faq": [
         {
           "question": "What makes WaterSync different from generic water trackers?",
-          "answer": "Generic reminders treat every hour the same. WaterSync divides your day into biological phases and adjusts guidance as melatonin rises, helping prevent afternoon crashes and late-night sleep disruption."
+          "answer": "Generic reminders treat every hour the same. WaterSync splits your day into morning, afternoon and evening windows that follow your own sleep and wake times."
         },
         {
           "question": "Does WaterSync only count plain water?",
@@ -701,15 +933,12 @@
           "answer": "Email us at ergunsu.apps@gmail.com with your device model and a short description of the issue. You can also use Get Help in Settings."
         }
       ],
-      "contact": {
-        "successMessage": "Thanks! We'll get back to you soon."
-      },
       "screenshotLabels": [
         "Today",
         "Analytics",
         "Settings"
       ],
-      "whatIs": "WaterSync: Water Tracker is an upcoming hydration app that links drinking reminders to the time of day. It splits the day into morning, afternoon and evening windows based on your sleep-wake cycle, counts water, tea and coffee toward a net fluid balance, and shows daily to yearly reports. It is not a medical device and gives no medical advice."
+      "note": "WaterSync is not a medical device and does not give medical advice."
     }
   }
 }

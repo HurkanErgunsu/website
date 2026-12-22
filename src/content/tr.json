@@ -1,125 +1,145 @@
 {
   "ui": {
-    "langName": "Türkçe",
     "languageLabel": "Dil",
-    "header": {
-      "role": "Yazılım Mühendisi",
-      "openMenu": "Menüyü aç",
-      "closeMenu": "Menüyü kapat",
-      "toLight": "Açık temaya geç",
-      "toDark": "Koyu temaya geç",
-      "sectionsLabel": "Sayfa bölümleri"
+    "skip": "İçeriğe geç",
+    "themeLabel": "Açık ve koyu tema arasında geçiş yap",
+    "home": "Ana sayfa",
+    "nav": {
+      "label": "Ana menü",
+      "apps": "Uygulamalar",
+      "about": "Hakkımda",
+      "contact": "İletişim"
     },
     "hero": {
-      "tags": "Tutkulu · Sonuç odaklı · Yenilikçi",
-      "requestCv": "CV talep et",
-      "cvSubject": "CV talebi",
-      "cvBody": "Merhaba Turan Hürkan,\n\nCV'nizi rica ediyorum.\n\nAd soyad:\nŞirket:\nPozisyon / talep nedeni:\n\nSaygılarımla",
-      "viewProjects": "Projeleri gör"
+      "title": "Karakteri olan küçük uygulamalar.",
+      "text": "Ben Turan Hürkan Ergünsu, Hannover'da yaşayan bağımsız bir mobil uygulama geliştiricisiyim. Her biri tek bir işi iyi yapan iOS ve Android uygulamaları tasarlayıp geliştiriyorum.",
+      "explore": "Uygulamaları keşfet",
+      "follow": "X'te takip et",
+      "shelf": "Uygulamalarım"
     },
-    "sections": {
+    "apps": {
+      "title": "Uygulamalar",
+      "intro": "Üçü mağazalarda. Dördü yolda.",
+      "visit": "Sayfasını incele",
+      "live": "Şimdi yayında",
+      "soon": "Çok yakında"
+    },
+    "about": {
+      "title": "Baştan sona tek kişi.",
+      "principlesTitle": "Nasıl geliştiriyorum",
+      "principles": [
+        {
+          "title": "Niş sorunlara AI",
+          "text": "AI'ı gerçekten emek kazandırdığı yerde kullanıyorum; örneğin dağınık notları düzenli bir plana çevirmek için."
+        },
+        {
+          "title": "Temiz UX",
+          "text": "Her uygulamada tek ve net bir iş, onu bitirmek için mümkün olan en az adım."
+        },
+        {
+          "title": "Native hissiyat",
+          "text": "Widget, titreşim, açık ve koyu tema. Bir uygulama telefonunun parçası gibi hissettirmeli."
+        },
+        {
+          "title": "Ölçülebilir büyüme",
+          "text": "Sırada ne geliştireceğime mağaza verileri ve kullanıcı geri bildirimleri karar verir."
+        }
+      ]
+    },
+    "cv": {
+      "title": "Geçmişim",
       "experience": "Deneyim",
-      "skills": "Yetenekler",
       "education": "Eğitim",
-      "academic": "Akademik",
-      "languageCourses": "Dil kursları",
-      "projects": "Projeler",
-      "projectsIntro": "Tasarlayıp geliştirdiğim ve yayınladığım bağımsız mobil uygulamalar.",
-      "comingSoon": "Çok yakında",
-      "viewDetails": "Detayları gör",
-      "detailsSoon": "Detaylar yakında"
+      "courses": "Dil kursları",
+      "skills": "Yetenekler",
+      "languages": "Diller",
+      "request": "CV talep et",
+      "subject": "CV talebi",
+      "details": "Ayrıntılar"
     },
     "contact": {
-      "title": "İletişim",
-      "intro": "Konum: {location}. Yeni fırsatlara ve iş birliklerine açığım.",
-      "emailLabel": "E-posta:",
-      "projectsButton": "Projeler",
+      "title": "Konuşalım.",
+      "text": "Bir uygulamayla ilgili soru, yeni bir fikir ya da birlikte yapılacak bir proje: her mesajı okuyorum.",
+      "email": "E-posta gönder",
+      "elsewhere": "Diğer yerler",
+      "legal": "Yasal",
       "rights": "Tüm hakları saklıdır."
     },
-    "form": {
-      "firstName": "Ad",
-      "lastName": "Soyad",
-      "email": "E-posta",
-      "subject": "Konu",
-      "message": "Mesaj",
-      "firstNamePlaceholder": "Ayşe",
-      "lastNamePlaceholder": "Yılmaz",
-      "emailPlaceholder": "ayse@example.com",
-      "subjectPlaceholder": "Nasıl yardımcı olabilirim?",
-      "messagePlaceholder": "Aklından geçenleri yaz...",
-      "send": "Mesaj Gönder",
-      "sending": "Gönderiliyor...",
-      "success": "Teşekkürler! En kısa sürede sana dönüş yapacağım.",
-      "error": "Mesajın gönderilemedi. Lütfen tekrar dene ya da şu adrese e-posta gönder: {email}",
-      "noForm": "Bana e-posta gönder: {email}"
-    },
     "app": {
-      "getInTouch": "Bize ulaş",
-      "getInTouchIntro": "Soruların, geri bildirimlerin veya iş birliği fikirlerin mi var? Senden haber almak isteriz.",
-      "whyTitle": "Neden {name}?",
-      "whyIntro": "Öne çıkanlar bir bakışta — gereksiz laf yok, sadece bu uygulamayı indirmeye değer kılan şeyler.",
-      "faqTitle": "Sıkça Sorulan Sorular",
-      "faqIntro": "{name} hakkında en çok sorulan sorulara kısa yanıtlar.",
-      "visualsTitle": "Uygulamayı iş başında gör",
-      "download": "İndir",
-      "navLabel": "Sayfa bölümleri",
-      "nav": {
-        "visuals": "Ekranlar",
-        "features": "Özellikler",
-        "faq": "SSS",
-        "contact": "İletişim"
-      },
-      "footerProduct": "Ürün",
-      "footerSupport": "Destek",
-      "allApps": "Tüm Uygulamalar",
-      "privacy": "Gizlilik Politikası",
-      "terms": "Kullanım Koşulları"
+      "screens": "İçeriden bir bakış",
+      "placeholder": "Ekran görüntüsü yakında",
+      "standout": "Farkı nerede",
+      "features": "Yaptığı diğer her şey",
+      "how": "Nasıl çalışır?",
+      "faq": "Sıkça sorulan sorular",
+      "more": "Diğer uygulamalar",
+      "support": "Destek",
+      "supportCta": "Destek al",
+      "privacy": "Gizlilik",
+      "terms": "Koşullar"
     },
     "badges": {
       "appStore": "App Store'dan indir",
-      "appStoreSoon": "App Store — Çok Yakında",
       "googlePlay": "Google Play'den edinin",
-      "googlePlaySoon": "Google Play — Çok Yakında",
-      "comingSoon": "Çok Yakında"
+      "soon": "Çok yakında: {store}"
     },
-    "pages": {
-      "projectsTitle": "Projeler",
-      "notFoundTitle": "Sayfa bulunamadı",
-      "notFoundText": "Bu sayfa mevcut değil veya taşınmış.",
-      "home": "Ana Sayfa"
+    "support": {
+      "title": "{app} desteği",
+      "text": "Çalışmayan bir şey mi var ya da bir fikrin mi? Bana yaz, sana dönüş yapayım.",
+      "email": "Desteğe yaz",
+      "include": "Daha hızlı yardımcı olabilmem için",
+      "items": [
+        "Telefon modelin ve iOS ya da Android sürümün",
+        "Ne yaptığın ve bunun yerine ne olduğu",
+        "Varsa bir ekran görüntüsü"
+      ],
+      "faq": "Sıkça sorulan soruları oku",
+      "purchases": "Abonelik ve iade",
+      "purchasesText": "Satın alımları Apple ve Google yürütür. Aboneliğini mağaza hesabından iptal edebilir ya da iade isteyebilirsin.",
+      "description": "{app} için yardım ve iletişim: e-posta desteği, sıkça sorulan sorular, abonelikler, gizlilik politikası ve koşullar."
+    },
+    "notFound": {
+      "title": "Sayfa bulunamadı",
+      "text": "Bu sayfa mevcut değil veya taşınmış."
+    },
+    "form": {
+      "name": "Ad soyad",
+      "email": "E-posta",
+      "subject": "Konu",
+      "message": "Mesaj",
+      "send": "Mesaj Gönder",
+      "sending": "Gönderiliyor...",
+      "success": "Teşekkürler! En kısa sürede sana dönüş yapacağım.",
+      "error": "Mesajın gönderilemedi. Lütfen tekrar dene ya da şu adrese e-posta gönder: {email}"
     },
     "legal": {
       "privacyTitle": "Gizlilik Politikası",
       "termsTitle": "Kullanım Koşulları",
-      "back": "Geri",
       "translationNotice": "Bu metin kolaylık sağlamak amacıyla sunulan bir çeviridir; herhangi bir farklılık durumunda İngilizce sürüm esas alınır.",
       "imprintTitle": "Yasal Bildirim",
       "sitePrivacyTitle": "Gizlilik Politikası (web sitesi)",
       "siteTranslationNotice": "Bu çeviri yalnızca kolaylık amacıyla sunulmuştur; hukuken bağlayıcı olan Almanca sürümdür."
     },
     "meta": {
-      "homeDescription": "Turan Hürkan Ergünsu – Leibniz Universität Hannover'da Teknik Bilgisayar Bilimleri öğrencisi, iOS ve Android uygulamaları geliştiren bağımsız geliştirici.",
-      "projectsDescription": "Turan Hürkan Ergünsu'nun iOS ve Android uygulamaları: Precise Bubble Level, File2PDF ve Planly – Pandi ve WaterSync yakında geliyor.",
+      "role": "Mobil Uygulama Geliştirici",
+      "homeDescription": "Turan Hürkan Ergünsu, Hannover'da bağımsız mobil uygulama geliştiricisi: iOS ve Android için Planly, File2PDF, Precise Bubble Level ve daha fazlası.",
       "privacyDescription": "Turan Hürkan Ergünsu tarafından geliştirilen {app} mobil uygulamasının gizlilik politikası.",
       "termsDescription": "Turan Hürkan Ergünsu tarafından geliştirilen {app} mobil uygulamasının kullanım koşulları.",
-      "breadcrumb": "Sayfa konumu",
-      "lastUpdated": "Son güncelleme: {date}",
       "imprintDescription": "ergunsu.com yasal bildirimi (Impressum): § 5 DDG uyarınca sağlayıcı, adres ve iletişim bilgileri.",
-      "sitePrivacyDescription": "ergunsu.com kişisel verileri nasıl işler: barındırma, iletişim formu, çerez yok, takip yok ve GDPR kapsamındaki haklarınız."
+      "sitePrivacyDescription": "ergunsu.com kişisel verileri nasıl işler: barındırma, iletişim formu, çerez yok, takip yok ve GDPR kapsamındaki haklarınız.",
+      "breadcrumb": "Sayfa konumu",
+      "lastUpdated": "Son güncelleme: {date}"
     }
   },
   "portfolio": {
-    "role": "Teknik Bilgisayar Bilimleri Öğrencisi | Web ve Mobil Uygulama Geliştirici",
-    "tagline": "Temiz mimariyle mobil ve platformlar arası geliştirmeye odaklanıyorum. Kullanıcı odaklı, yüksek performanslı ve ölçeklenebilir ürünler beni motive ediyor.",
     "location": "Hannover, Almanya",
-    "logoAlt": "Turan Hürkan Ergünsu",
     "portraitAlt": "Turan Hürkan Ergünsu'nun portresi",
     "experience": [
       {
         "id": "dunkin",
         "role": "Ekip Üyesi — Barista / Satış",
         "company": "Dunkin' Donuts",
-        "period": "01/2025 — 10/2026",
+        "period": "01/2025 – 10/2026",
         "city": "Oberhausen",
         "country": "Almanya",
         "employmentType": "Yarı zamanlı",
@@ -134,7 +154,7 @@
         "id": "drdfleet-toloka",
         "role": "Öğrenci Stajyer — Yazılım Geliştirme",
         "company": "DRDFleet & Toloka AI",
-        "period": "10/2023 — 07/2024",
+        "period": "10/2023 – 07/2024",
         "city": "İstanbul",
         "country": "Türkiye",
         "employmentType": "Yarı zamanlı",
@@ -159,7 +179,7 @@
         "id": "atasehir",
         "title": "Anadolu Lisesi Diploması",
         "place": "Ataşehir Anadolu Lisesi",
-        "period": "08/2017 — 07/2021",
+        "period": "08/2017 – 07/2021",
         "detail": "Anadolu lisesini genel üniversiteye giriş yeterliliğiyle tamamladı. 80,65 / 100 diploma notuyla mezun oldu."
       }
     ],
@@ -173,9 +193,9 @@
       },
       {
         "id": "american-culture",
-        "title": "İngilizce kursları (B1 — C1)",
+        "title": "İngilizce kursları (B1 – C1)",
         "place": "American Culture Language School",
-        "period": "2017 — 2018",
+        "period": "2017 – 2018",
         "detail": "B1'den C1'e kadar yapılandırılmış İngilizce kurslarını tamamladı. Sonraki akademik ve teknik iletişim için güçlü bir temel oluşturdu."
       }
     ],
@@ -234,255 +254,70 @@
     },
     "bio": "Turan Hürkan Ergünsu, Hannover'da yaşayan, Leibniz Universität Hannover'da Teknik Bilgisayar Bilimleri okuyan ve kendi iOS ve Android uygulamalarını geliştirip yayınlayan bir yazılımcıdır."
   },
-  "nav": {
-    "experience": "Deneyim",
-    "skills": "Yetenekler",
-    "education": "Eğitim",
-    "projects": "Projeler",
-    "contact": "İletişim"
-  },
   "apps": {
-    "bubble-level": {
-      "name": "Precise Bubble Level",
-      "shortName": "Bubble Level",
-      "slogan": "4 ölçüm modu, gerçek zamanlı hassasiyet ve dokunsal geri bildirim — %100 çevrimdışı.",
-      "hero": {
-        "badge": "Precise Bubble Level artık iOS ve Android'de!",
-        "headline": [
-          [
-            {
-              "text": "Gerçek zamanlı ",
-              "accent": true
-            },
-            {
-              "text": "hassasiyet",
-              "accent": true
-            }
-          ],
-          [
-            {
-              "text": " her yüzeyde.",
-              "accent": false
-            }
-          ]
-        ]
-      },
-      "trustLine": "★ App Store'da 4,8 puan • Artık Google Play'de • %100 Güvenli ve Çevrimdışı",
-      "visualsDescription": "Gerçek uygulama ekranlarına göz at — hassas ölçüm, kalibrasyon ve tüm modlar, çevrimdışı öncelikli, özenle tasarlanmış bir deneyimde.",
-      "footerDescription": "Gerçek zamanlı hassasiyet ve dokunsal geri bildirim sunan dört akıllı ölçüm modu — tamamen çevrimdışı, hesap gerekmez.",
-      "logoAlt": "Precise Bubble Level uygulama simgesi",
-      "tldrCards": [
-        {
-          "icon": "📐",
-          "title": "4 Ölçüm Modu",
-          "description": "XY kare, yatay tüp, dikey tüp ve hepsi bir arada kokpit — her açı ve yüzey için tasarlandı."
-        },
-        {
-          "icon": "🎯",
-          "title": "Gerçek Zamanlı Hassasiyet",
-          "description": "İvmeölçer + jiroskop füzyonu; kalibrasyon, eksen kilidi ve düzlükte ±0,35° dokunsal geri bildirim."
-        },
-        {
-          "icon": "📴",
-          "title": "%100 Çevrimdışı",
-          "description": "Hesap gerekmez. Tüm sensör işlemleri cihazında gerçekleşir — her yerde, her zaman çalışır."
-        },
-        {
-          "icon": "✨",
-          "title": "Reklamsız Seçenek",
-          "description": "Temel ölçüm özellikleri ücretsiz. Reklamları kaldırmak ve bağımsız geliştirmeyi desteklemek için tek seferlik yükseltme yap."
-        }
-      ],
-      "faq": [
-        {
-          "question": "Su terazisini nasıl kalibre ederim?",
-          "answer": "Telefonunu düz olduğundan emin olduğun bir yüzeye koy, ardından halka tamamlanana kadar Kalibre Et düğmesine basılı tut. Uygulama bu referans değeri sonraki tüm ölçümler için kaydeder."
-        },
-        {
-          "question": "Hangi ölçüm modları var?",
-          "answer": "Precise Bubble Level; XY kare, yatay tüp, dikey tüp ve hepsi bir arada kokpit görünümü sunar. Projene uygun modu araç çubuğundan seçebilirsin."
-        },
-        {
-          "question": "Uygulama internet bağlantısı gerektiriyor mu?",
-          "answer": "Hayır. Ölçüm tamamen çevrimdışı çalışır. İnternet yalnızca isteğe bağlı reklamlar ve uygulama içi satın alımlar için kullanılır."
-        },
-        {
-          "question": "Reklamları nasıl kaldırabilirim?",
-          "answer": "Reklamsız sürümü App Store veya Google Play üzerinden satın almak için Ayarlar'daki yükseltme seçeneğine dokun. Satın alımlarını aynı ekrandan istediğin zaman geri yükleyebilirsin."
-        },
-        {
-          "question": "Destek ekibine nasıl ulaşabilirim?",
-          "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder. Genellikle 48 saat içinde yanıt veriyoruz."
-        }
-      ],
-      "contact": {
-        "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
-      },
-      "screenshotLabels": [
-        "Ana Sayfa",
-        "Ayarlar Sayfası"
-      ],
-      "whatIs": "Precise Bubble Level, iOS ve Android için bir su terazisi uygulamasıdır. XY kare, yatay tüp, dikey tüp ve hepsi bir arada kokpit olmak üzere dört ölçüm modu sunar; ivmeölçer ve jiroskop verilerini kalibrasyon, eksen kilidi ve tam düzlükte titreşimli geri bildirimle birleştirir. Hesap gerektirmeden tamamen çevrimdışı çalışır; tek seferlik bir yükseltme reklamları kaldırır."
-    },
-    "pdf-converter": {
-      "name": "File2PDF: PDF Converter",
-      "shortName": "File2PDF",
-      "slogan": "Fotoğrafları ve belgeleri PDF'e dönüştür — kamera, galeri, Word, Excel ve daha fazlası. Tümü cihazında işlenir.",
-      "hero": {
-        "badge": "File2PDF artık App Store'da!",
-        "headline": [
-          [
-            {
-              "text": "Profesyonel ",
-              "accent": true
-            },
-            {
-              "text": "PDF'ler",
-              "accent": true
-            }
-          ],
-          [
-            {
-              "text": " doğrudan fotoğraflarından.",
-              "accent": false
-            }
-          ]
-        ]
-      },
-      "trustLine": "%100 Cihaz İçi İşleme • Dosyaların telefonundan asla çıkmaz",
-      "visualsDescription": "File2PDF ekranlarına göz at — her dosyayı dönüştür, belge tara, birleştir, sıkıştır ve imzala; hepsi cihazında, çevrimdışı.",
-      "footerDescription": "Fotoğrafları ve ofis belgelerini telefonunda PDF'e dönüştür — birleştirme, biçimlendirme ve dışa aktarma tamamen cihazında yapılır.",
-      "logoAlt": "File2PDF: PDF Converter uygulama simgesi",
-      "tldrCards": [
-        {
-          "icon": "📷",
-          "title": "Kamera, Galeri ve Belgeler",
-          "description": "Fişleri ve notları tara, kitaplığından fotoğraf seç ya da Word, Excel, PowerPoint, metin ve görsel dosyalarını içe aktar."
-        },
-        {
-          "icon": "📄",
-          "title": "Sayfaları Birleştir ve Sırala",
-          "description": "Birden fazla kaynağı tek bir PDF'te birleştir. Dışa aktarmadan önce sayfaları basılı tutup sürükleyerek yeniden sırala."
-        },
-        {
-          "icon": "⚙️",
-          "title": "PDF'ini Biçimlendir",
-          "description": "Sayfa boyutunu (Orijinal, A4, US Letter), yönlendirmeyi, kenar boşluklarını ve 300 DPI'ya kadar dışa aktarma kalitesini seç."
-        },
-        {
-          "icon": "🔒",
-          "title": "%100 Cihaz İçi",
-          "description": "Tüm dönüştürme işlemleri telefonunda yapılır. Belgelerin hiçbir sunucuya yüklenmez."
-        }
-      ],
-      "faq": [
-        {
-          "question": "Dosyalarım bir sunucuya yükleniyor mu?",
-          "answer": "Hayır. PDF Converter her şeyi cihazında yerel olarak işler. Fotoğrafların ve belgelerin telefonundan asla çıkmaz."
-        },
-        {
-          "question": "Hangi dosya türlerini dönüştürebilirim?",
-          "answer": "Görseller (JPEG, PNG, GIF, WebP, AVIF, HEIC, Live Photos) ile .txt, .html, .csv, .docx, .xlsx ve .pptx dosyaları."
-        },
-        {
-          "question": "Ücretsiz sürüm ile Plus arasındaki fark nedir?",
-          "answer": "Ücretsiz kullanıcılar PDF başına en fazla 3 sayfa ekleyebilir, düşük kalitede (~150 DPI) dışa aktarabilir ve küçük bir filigran görebilir. Plus ile sınırsız sayfa, orta ve yüksek kalite (~300 DPI'ya kadar) ve reklamsız bir deneyimin kilidi açılır."
-        },
-        {
-          "question": "Sayfaları yeniden sıralayabilir veya silebilir miyim?",
-          "answer": "Evet. Düzenleyicide herhangi bir sayfayı basılı tutup sürükleyerek yeniden sıralayabilirsin. Dışa aktarmadan önce bir sayfayı kaldırmak için küçük resmin üzerindeki ×'e dokun."
-        },
-        {
-          "question": "Plus satın alımımı nasıl geri yüklerim?",
-          "answer": "Ayarlar'ı aç ve Satın Alımları Geri Yükle'ye dokun. Aboneliğin App Store veya Google Play üzerinden yönetilir."
-        },
-        {
-          "question": "Destek ekibine nasıl ulaşabilirim?",
-          "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder. Ayarlar'daki Yardım Al seçeneğini de kullanabilirsin."
-        }
-      ],
-      "contact": {
-        "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
-      },
-      "screenshotLabels": [
-        "Her dosyadan PDF: fotoğraf, Word, Excel ve fazlası",
-        "Her şeyi tara: fiş, sözleşme, not ve kimlik",
-        "%100 çevrimdışı: dosyaların telefonundan çıkmaz",
-        "Birleştir ve küçült: sayfaları sırala, dosyaları sıkıştır",
-        "Her yerde imzala: sözleşmeleri saniyeler içinde doldur ve imzala",
-        "Hesap yok, yükleme yok, uçak modunda çalışır"
-      ],
-      "whatIs": "File2PDF: PDF Converter, fotoğrafları, taramaları ve belgeleri PDF'ye dönüştüren bir mobil uygulamadır. Kamera çekimlerini, galeri görsellerini ve Word, Excel, PowerPoint, metin ve görsel dosyalarını içe aktarır; sayfaları birleştirip yeniden sıralamanı sağlar ve seçtiğin sayfa boyutu, kenar boşluğu ve kaliteyle dışa aktarır. Tüm dönüştürme cihazda yapılır; Plus ücretsiz sürümün sınırlarını kaldırır."
-    },
     "planner": {
       "name": "Planly: Cute Daily Planner",
       "shortName": "Planly",
-      "slogan": "Rutinlerin, alışkanlıkların ve yapılacakların için sevimli bir günlük planlayıcı — sana destek olan minik sincap Hazel ile.",
-      "hero": {
-        "badge": "Yeni: 2027 Yeni Yıl Başlangıcı",
-        "headline": [
-          [
-            {
-              "text": "Sevimli günlük planlayıcın",
-              "accent": false
-            }
-          ],
-          [
-            {
-              "text": "nazik rutinler",
-              "accent": true
-            },
-            {
-              "text": " için",
-              "accent": false
-            }
-          ]
-        ]
-      },
-      "trustLine": "Hesap gerekmez • Planların cihazında kalır",
-      "visualsDescription": "Planly ekranlarına göz at — günün, rutinler, alışkanlık serileri, haftalık özet, brain dump ve ana ekran widget’ları.",
-      "footerDescription": "Rutinler, alışkanlıklar ve yapılacaklar için sevimli bir günlük planlayıcı. Planların cihazında kalır, hesap gerekmez.",
-      "logoAlt": "Planly: Cute Daily Planner uygulama simgesi",
-      "tldrCards": [
+      "tag": "Günlük planlayıcı",
+      "headline": "Gününü nazikçe planla.",
+      "slogan": "Rutinlerin, alışkanlıkların ve yapılacakların için sevimli bir planlayıcı. Sincap Hazel hep yanında.",
+      "whatIs": "Planly: Cute Daily Planner; rutinlerin, alışkanlıkların ve yapılacaklar listen için bir uygulamadır. Minik sincap Hazel sana hep destek olur. Görevlerini saat, renk ve emojiyle planla, sıcacık rutin şablonlarıyla başla ve her gün meşe ağacını biraz daha büyüt. Planların cihazında kalır ve hesap açman gerekmez.",
+      "features": [
         {
-          "icon": "🗓️",
-          "title": "Gününü Planla",
-          "description": "Saat, süre, renk ve emojiyle görev ekle, tüm haftanı bir bakışta gör."
-        },
-        {
-          "icon": "💧",
-          "title": "Ruh Hali ve Su",
-          "description": "Ruh halini ve içtiğin suyu tek dokunuşla kaydet."
-        },
-        {
-          "icon": "🌸",
-          "title": "Kendine Bakım Gibi Rutinler",
-          "description": "Sabah, akşam, kişisel bakım ve ders için sıcacık şablonlarla başla. Adımları işaretle, nazik alışkanlıklar edin."
-        },
-        {
-          "icon": "🌳",
-          "title": "Bir Meşe Büyüt",
-          "description": "Geldiğin her gün meşe palamudun büyüyüp bir meşeye dönüşür. Çıkartmalar topla, mükemmel günleri kutla."
-        },
-        {
-          "icon": "🧠",
           "title": "Brain Dump",
-          "description": "Aklındaki her şeyi yaz, karşılığında derli toplu bir plan al."
+          "text": "Aklındaki her şeyi yaz, karşılığında derli toplu bir plan al."
         },
         {
-          "icon": "💌",
+          "title": "Bir Meşe Büyüt",
+          "text": "Geldiğin her gün meşe palamudun büyüyüp bir meşeye dönüşür. Çıkartmalar topla, mükemmel günleri kutla."
+        },
+        {
+          "title": "Gününü Planla",
+          "text": "Saat, süre, renk ve emojiyle görev ekle, tüm haftanı bir bakışta gör."
+        },
+        {
+          "title": "Ruh Hali ve Su",
+          "text": "Ruh halini ve içtiğin suyu tek dokunuşla kaydet."
+        },
+        {
+          "title": "Kendine Bakım Gibi Rutinler",
+          "text": "Sabah, akşam, kişisel bakım ve ders için sıcacık şablonlarla başla. Adımları işaretle, nazik alışkanlıklar edin."
+        },
+        {
           "title": "Haftanı Paylaş",
-          "description": "Haftanı, hikâyelerinde paylaşabileceğin hoş bir özet kartına dönüştür."
+          "text": "Haftanı, hikâyelerinde paylaşabileceğin hoş bir özet kartına dönüştür."
         },
         {
-          "icon": "🎀",
           "title": "Kendine Göre Ayarla",
-          "description": "Sevimli tarzlardaki ana ekran widget'larını kullan ve Hazel'lı bir uygulama simgesi seç."
+          "text": "Sevimli tarzlardaki ana ekran widget'larını kullan ve Hazel'lı bir uygulama simgesi seç."
         },
         {
-          "icon": "🔒",
           "title": "Gizlilik Odaklı",
-          "description": "Planların cihazında kalır, hesap gerekmez. iPhone'da istediğin zaman iCloud Drive'a yedekleyebilirsin."
+          "text": "Planların cihazında kalır, hesap gerekmez. iPhone'da istediğin zaman iCloud Drive'a yedekleyebilirsin."
+        }
+      ],
+      "demo": {
+        "title": "Sen geldikçe bir meşe büyür",
+        "text": "Plan yaptığın her gün serin uzar. Bir gün kaçırırsan kimse sana kızmaz. Günleri kaydır, palamudunun neye dönüştüğünü gör.",
+        "label": "Üst üste gün",
+        "value": "{n}. gün",
+        "acorn": "Palamut",
+        "sprout": "Filiz",
+        "sapling": "Fidan",
+        "oak": "Meşe"
+      },
+      "steps": [
+        {
+          "title": "Bir rutin seç",
+          "text": "Sabah, akşam, kişisel bakım ya da ders için hazır bir şablonla başla."
+        },
+        {
+          "title": "Gününü doldur",
+          "text": "Saat, renk ve emojiyle görev ekle ya da aklındakileri yaz, Planly düzene soksun."
+        },
+        {
+          "title": "İşaretle ve büyüt",
+          "text": "Adımları işaretle, ruh halini ve suyu kaydet, meşenin büyümesini izle."
         }
       ],
       "faq": [
@@ -519,9 +354,6 @@
           "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder."
         }
       ],
-      "contact": {
-        "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
-      },
       "screenshotLabels": [
         "Sevimli günlük rutin planlayıcın",
         "Tüm gününü tek yerde planla",
@@ -532,53 +364,256 @@
         "Günün ana ekranında",
         "Tamamen sana özel yap"
       ],
-      "whatIs": "Planly: Cute Daily Planner; rutinlerin, alışkanlıkların ve yapılacaklar listen için bir uygulamadır. Minik sincap Hazel sana hep destek olur. Görevlerini saat, renk ve emojiyle planla, sıcacık rutin şablonlarıyla başla ve her gün meşe ağacını biraz daha büyüt. Planların cihazında kalır ve hesap açman gerekmez."
+      "note": ""
     },
-    "pandi": {
+    "pdf-converter": {
+      "name": "File2PDF: PDF Converter",
+      "shortName": "File2PDF",
+      "tag": "PDF tarayıcı ve dönüştürücü",
+      "headline": "Her dosyadan PDF. Tamamen çevrimdışı.",
+      "slogan": "Fotoğrafları, taramaları, Word ve Excel dosyalarını saniyeler içinde PDF yap. %100 çevrimdışı, dosyaların telefonundan çıkmaz.",
+      "whatIs": "File2PDF: PDF Converter; fotoğrafları, taramaları ve ofis belgelerini %100 çevrimdışı olarak PDF'e dönüştürür. Tamamen telefonunda çalışır; sözleşmelerin, kimliklerin ve kişisel fotoğrafların cihazından çıkmaz. Kamerayla tara, dosyaları birleştir, PDF'leri imzala, sıkıştır ve şifrele. Hesap yok, yükleme yok.",
+      "features": [
+        {
+          "title": "Kameranla tara",
+          "text": "Fişler, sözleşmeler, notlar ve kimlikler. Otomatik kenar algılama her sayfayı anında kırpar."
+        },
+        {
+          "title": "Sıfır yükleme",
+          "text": "Dosyalar cihazında işlenir. Uçak modunda çalışır; hesap ve üyelik gerekmez."
+        },
+        {
+          "title": "Fotoğraftan PDF'e",
+          "text": "JPG, PNG, HEIC, WebP, GIF ve AVIF."
+        },
+        {
+          "title": "Ofisten PDF'e",
+          "text": "Word (DOCX, DOC), Excel (XLSX) ve PowerPoint (PPTX)."
+        },
+        {
+          "title": "Metin ve web",
+          "text": "TXT, CSV ve HTML dosyaları."
+        },
+        {
+          "title": "Birleştir, böl, sırala",
+          "text": "Birden fazla dosyayı tek PDF'te topla, sayfaları sıraya koy."
+        },
+        {
+          "title": "İmzala ve doldur",
+          "text": "Sözleşmeleri imzala, formları ekranda doldur."
+        },
+        {
+          "title": "Sıkıştır",
+          "text": "PDF'leri e-posta ve mesajlaşma için küçült."
+        },
+        {
+          "title": "OCR",
+          "text": "Taranan belgelerdeki metni kopyala."
+        },
+        {
+          "title": "Şifreyle kilitle",
+          "text": "PDF'ini bir şifreyle koru."
+        }
+      ],
+      "demo": {
+        "title": "Ne verirsen ver, tek PDF al",
+        "text": "Birkaç dosya seç. File2PDF hepsini tek belgede birleştirir, sunucuya tek bir bayt bile göndermez.",
+        "label": "Birleştirilecek dosyalar",
+        "value": "{n} dosya, 1 PDF",
+        "one": "1 dosya, 1 PDF",
+        "none": "Bir dosya seç",
+        "upload": "0 bayt yüklendi"
+      },
+      "steps": [
+        {
+          "title": "Dosyalarını ekle",
+          "text": "Bir sayfa tara, fotoğraf seç ya da Word, Excel, PowerPoint ve metin dosyalarını içe aktar."
+        },
+        {
+          "title": "Sırala ve düzenle",
+          "text": "Sayfaları sürükleyerek sırala, kırp, imzala ya da formu doldur."
+        },
+        {
+          "title": "PDF'i dışa aktar",
+          "text": "Sıkıştır, şifreyle kilitle ve paylaş."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Dosyalarım bir sunucuya yükleniyor mu?",
+          "answer": "Hayır. File2PDF her şeyi cihazında yerel olarak işler. Fotoğrafların ve belgelerin telefonundan asla çıkmaz."
+        },
+        {
+          "question": "Hangi dosya türlerini dönüştürebilirim?",
+          "answer": "Fotoğraflar (JPG, PNG, HEIC, WebP, GIF, AVIF), Word (DOCX, DOC), Excel (XLSX), PowerPoint (PPTX) ile TXT, CSV ve HTML dosyaları."
+        },
+        {
+          "question": "Ücretsiz sürüm ile Plus arasındaki fark nedir?",
+          "answer": "Ücretsiz kullanıcılar PDF başına en fazla 3 sayfa ekleyebilir, düşük kalitede (~150 DPI) dışa aktarabilir ve küçük bir filigran görebilir. Plus ile sınırsız sayfa, orta ve yüksek kalite (~300 DPI'ya kadar) ve reklamsız bir deneyimin kilidi açılır."
+        },
+        {
+          "question": "Sayfaları yeniden sıralayabilir veya silebilir miyim?",
+          "answer": "Evet. Düzenleyicide herhangi bir sayfayı basılı tutup sürükleyerek yeniden sıralayabilirsin. Dışa aktarmadan önce bir sayfayı kaldırmak için küçük resmin üzerindeki ×'e dokun."
+        },
+        {
+          "question": "Plus satın alımımı nasıl geri yüklerim?",
+          "answer": "Ayarlar'ı aç ve Satın Alımları Geri Yükle'ye dokun. Aboneliğin App Store veya Google Play üzerinden yönetilir."
+        },
+        {
+          "question": "Destek ekibine nasıl ulaşabilirim?",
+          "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder. Ayarlar'daki Yardım Al seçeneğini de kullanabilirsin."
+        }
+      ],
+      "screenshotLabels": [
+        "Her dosyadan PDF: fotoğraf, Word, Excel ve fazlası",
+        "Her şeyi tara: fiş, sözleşme, not ve kimlik",
+        "%100 çevrimdışı: dosyaların telefonundan çıkmaz",
+        "Birleştir ve küçült: sayfaları sırala, dosyaları sıkıştır",
+        "Her yerde imzala: sözleşmeleri saniyeler içinde doldur ve imzala",
+        "Hesap yok, yükleme yok, uçak modunda çalışır"
+      ],
+      "note": ""
+    },
+    "bubble-level": {
+      "name": "Precise Bubble Level",
+      "shortName": "Bubble Level",
+      "tag": "Su terazisi",
+      "headline": "Düz. Derecenin kesrine kadar.",
+      "slogan": "Cebinde hassas bir su terazisi: dört mod, anlık ölçüm ve tam düzlükte hafif bir titreşim. Çevrimdışı çalışır.",
+      "whatIs": "Precise Bubble Level, iOS ve Android için bir su terazisi uygulamasıdır. XY kare, yatay tüp, dikey tüp ve hepsi bir arada kokpit olmak üzere dört ölçüm modu sunar; ivmeölçer ve jiroskop verilerini kalibrasyon, eksen kilidi ve tam düzlükte titreşimli geri bildirimle birleştirir. Hesap gerektirmeden tamamen çevrimdışı çalışır; tek seferlik bir yükseltme reklamları kaldırır.",
+      "features": [
+        {
+          "title": "4 Ölçüm Modu",
+          "text": "XY kare, yatay tüp, dikey tüp ve hepsi bir arada kokpit: her açı ve yüzey için tasarlandı."
+        },
+        {
+          "title": "Gerçek Zamanlı Hassasiyet",
+          "text": "İvmeölçer + jiroskop füzyonu; kalibrasyon, eksen kilidi ve düzlükte ±0,35° dokunsal geri bildirim."
+        },
+        {
+          "title": "%100 Çevrimdışı",
+          "text": "Hesap gerekmez. Tüm sensör işlemleri cihazında gerçekleşir: her yerde, her zaman çalışır."
+        },
+        {
+          "title": "Reklamsız Seçenek",
+          "text": "Temel ölçüm özellikleri ücretsiz. Reklamları kaldırmak ve bağımsız geliştirmeyi desteklemek için tek seferlik yükseltme yap."
+        }
+      ],
+      "demo": {
+        "title": "Düz olduğunda hissedersin",
+        "text": "±0,35° içine girdiğin anda telefon titrer. Tüpü eğ ve merkezi bul.",
+        "label": "Eğim",
+        "ok": "Düz",
+        "off": "Devam et"
+      },
+      "steps": [
+        {
+          "title": "Bir kez kalibre et",
+          "text": "Telefonu düz bir yüzeye koy ve halka tamamlanana kadar Kalibre Et düğmesini basılı tut."
+        },
+        {
+          "title": "Mod seç",
+          "text": "Kare, yatay tüp, dikey tüp ya da hepsi tek ekranda."
+        },
+        {
+          "title": "Yerleştir ve oku",
+          "text": "Telefonu nesnenin üstüne koy, titrediğinde dur."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Su terazisini nasıl kalibre ederim?",
+          "answer": "Telefonunu düz olduğundan emin olduğun bir yüzeye koy, ardından halka tamamlanana kadar Kalibre Et düğmesine basılı tut. Uygulama bu referans değeri sonraki tüm ölçümler için kaydeder."
+        },
+        {
+          "question": "Hangi ölçüm modları var?",
+          "answer": "Precise Bubble Level; XY kare, yatay tüp, dikey tüp ve hepsi bir arada kokpit görünümü sunar. Projene uygun modu araç çubuğundan seçebilirsin."
+        },
+        {
+          "question": "Uygulama internet bağlantısı gerektiriyor mu?",
+          "answer": "Hayır. Ölçüm tamamen çevrimdışı çalışır. İnternet yalnızca isteğe bağlı reklamlar ve uygulama içi satın alımlar için kullanılır."
+        },
+        {
+          "question": "Reklamları nasıl kaldırabilirim?",
+          "answer": "Reklamsız sürümü App Store veya Google Play üzerinden satın almak için Ayarlar'daki yükseltme seçeneğine dokun. Satın alımlarını aynı ekrandan istediğin zaman geri yükleyebilirsin."
+        },
+        {
+          "question": "Destek ekibine nasıl ulaşabilirim?",
+          "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder. Genellikle 48 saat içinde yanıt veriyoruz."
+        }
+      ],
+      "screenshotLabels": [
+        "Ölçüm ekranı",
+        "Ayarlar"
+      ],
+      "note": ""
+    },
+    "glp1-tracker": {
       "name": "Pandi: GLP-1 Tracker App",
       "shortName": "Pandi",
+      "tag": "GLP-1 takibi",
+      "headline": "GLP-1 yolculuğun artık daha nazik.",
       "slogan": "Dozunu iki dokunuşla kaydet, tahmini ilaç seviyeni gör ve bir sonraki randevuna net bir özetle git. Sağlık verilerin cihazında kalır.",
-      "hero": {
-        "badge": "Çok yakında App Store'da",
-        "headline": [
-          [
-            {
-              "text": "GLP-1 yolculuğun",
-              "accent": false
-            }
-          ],
-          [
-            {
-              "text": "artık daha nazik.",
-              "accent": true
-            }
-          ]
-        ]
+      "whatIs": "Pandi, GLP-1 ilacı kullanırken yanında olan sakin ve gizli bir yol arkadaşıdır. Dozunu iki dokunuşla kaydet, sıradakinin ne zaman olduğunu gör; kiloyu, yan etkileri, suyu ve proteini tek yerde tut. Sağlık verilerin cihazında kalır. Pandi bir takip aracıdır ve tıbbi tavsiye vermez.",
+      "features": [
+        {
+          "title": "Enjeksiyon bölgesi ısı haritası",
+          "text": "Son kullandığın bölgeleri gör, rotasyon skorunu öğren ve bir süredir kullanmadığın bir bölge için öneri al."
+        },
+        {
+          "title": "Yeme isteği günlüğü",
+          "text": "Yeme isteğinin (food noise) ne kadar yüksek olduğunu puanla ve tahmini ilaç seviyenle karşılaştır."
+        },
+        {
+          "title": "İki dokunuşla doz",
+          "text": "Kalem, flakon ve tablet; haftalık ya da günlük. Sıradaki doza geri sayımla birlikte."
+        },
+        {
+          "title": "Doktor özeti",
+          "text": "Bir sonraki randevun için düzenli bir PDF."
+        },
+        {
+          "title": "Saat dilimi koruyucu",
+          "text": "Seyahatte misin? Saat dilimi kontrolü doz takvimini yolunda tutar."
+        },
+        {
+          "title": "Kilo ve yan etkiler",
+          "text": "Dozunun ne zaman değiştiğini gösteren grafik ve şiddetiyle birlikte yan etkiler."
+        },
+        {
+          "title": "Günlük hedefler",
+          "text": "Kendi hedeflerine göre su, protein, lif ve kalori."
+        },
+        {
+          "title": "Gizlilik öncelikli",
+          "text": "Hesap yok. Sağlık verilerin cihazında kalır; uygulama kilidi ve gizli bildirimler var."
+        }
+      ],
+      "demo": {
+        "title": "Bölgeleri saymadan değiştir",
+        "text": "Kullandıkça bölgelere dokun. Bölge ne kadar koyuysa o kadar yakın zamanda kullanılmıştır. Çerçeveli olan en uzun süre dinlenendir.",
+        "label": "Enjeksiyon bölgeleri",
+        "next": "En uzun dinlenen: {site}",
+        "l1": "Sol kol",
+        "r1": "Sağ kol",
+        "l2": "Karın, sol",
+        "r2": "Karın, sağ",
+        "l3": "Sol uyluk",
+        "r3": "Sağ uyluk",
+        "note": "Yalnızca örnektir. Hekiminin talimatlarına uy."
       },
-      "trustLine": "Hesap gerekmez • Sağlık verilerin cihazında kalır • Tıbbi cihaz değildir",
-      "visualsDescription": "Pandi'nin ekranlarına göz at — bugün görünümü, doz kaydı, enjeksiyon bölgeleri, tahmini seviye, içgörüler ve doktor raporu.",
-      "footerDescription": "GLP-1 ilacı kullanırken yanında olan sakin ve gizli bir yol arkadaşı. Pandi bir takip aracıdır; tıbbi cihaz değildir ve tıbbi tavsiye vermez.",
-      "logoAlt": "Pandi: GLP-1 Tracker App uygulama simgesi",
-      "tldrCards": [
+      "steps": [
         {
-          "icon": "💉",
-          "title": "İki Dokunuşla Doz",
-          "description": "Haftalık ya da günlük dozlarını kaydet: kalem, flakon ve tablet, kullandığın enjeksiyon bölgesiyle birlikte. Nazik hatırlatıcılar ve geri sayım sıradaki dozu gösterir."
+          "title": "Takvimini kur",
+          "text": "İlacını, dozunu ve sıklığını seç. Pandi nazikçe hatırlatır."
         },
         {
-          "icon": "📈",
-          "title": "Kilo ve Yan Etkiler",
-          "description": "Dozunun ne zaman değiştiğini gösteren kilo grafiği, şiddetiyle birlikte yan etkiler ve kendi hedeflerine göre su, protein, lif ve kalori takibi."
+          "title": "Saniyeler içinde kaydet",
+          "text": "Dozu, bölgeyi ve nasıl hissettiğini kaydet."
         },
         {
-          "icon": "🩺",
-          "title": "Pandi Plus İçgörüleri",
-          "description": "Doktorun için düzenli bir PDF raporu, tahmini ilaç seviyesi eğrisi, enjeksiyon bölgesi ısı haritası, yeme isteği ve yan etki içgörüleri."
-        },
-        {
-          "icon": "🔒",
-          "title": "Gizlilik Öncelikli",
-          "description": "Hesap gerekmez. Sağlık verilerin cihazında kalır; asla satılmaz ve reklam için kullanılmaz. Face ID ile uygulama kilidi ve gizli bildirimler."
+          "title": "Özeti götür",
+          "text": "Randevuna tek ve düzenli bir PDF ile git."
         }
       ],
       "faq": [
@@ -623,62 +658,259 @@
         "Yeme isteğini anla",
         "Doktoruna tek ve düzenli bir PDF"
       ],
-      "whatIs": "Pandi, GLP-1 ilacı kullanırken yanında olan sakin ve gizli bir yol arkadaşıdır. Dozunu iki dokunuşla kaydet, sıradakinin ne zaman olduğunu gör; kiloyu, yan etkileri, suyu ve proteini tek yerde tut. Sağlık verilerin cihazında kalır. Pandi bir takip aracıdır ve tıbbi tavsiye vermez.",
-      "contact": {
-        "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
-      }
+      "note": "Pandi bir takip aracıdır; tıbbi cihaz değildir ve tıbbi tavsiye vermez. Her zaman hekiminin talimatlarına uy."
     },
-    "water-sync": {
+    "nap-schedule": {
+      "name": "KoalaNap: Şekerleme Alarmı",
+      "shortName": "KoalaNap",
+      "tag": "Şekerleme planlayıcı",
+      "headline": "Gününe uyan akıllı şekerlemeler.",
+      "slogan": "KoalaNap en iyi şekerleme aralığını bulur, seni nazikçe uyandırır ve kafeinini takip eder. Kayıtların telefonunda kalır.",
+      "whatIs": "KoalaNap, doğru zamanda doğru şekerlemeyi yapmana yardımcı olur. Genellikle ne zaman uyandığını ve yattığını söyle; her gün sana öğleden sonra kısa bir uykunun en iyi oturduğu aralığı önerir ve yatma saatine çok yakın şekerlemelerden uzak tutar. Hesap gerekmez ve kayıtların cihazında kalır.",
+      "features": [
+        {
+          "title": "Kafein yarı ömür motoru",
+          "text": "Kahve, çay ya da enerji içeceğini kaydet; ne kadar kafeinin hâlâ etkili olduğunu ve gün için ne zaman bırakman gerektiğini gör."
+        },
+        {
+          "title": "Uyku borcu ve nazik uyanış",
+          "text": "Yavaşça yükselen yumuşak bir ses ve yedek alarmlar. Nasıl hissettiğini puanla, KoalaNap sana en uygun süreyi öğrensin."
+        },
+        {
+          "title": "Power nap ya da tam döngü",
+          "text": "Tek dokunuşla 20 dakika ya da tam 90 dakikalık bir döngü."
+        },
+        {
+          "title": "Şekerleme aralığın",
+          "text": "Uyanma ve yatma saatine göre her gün bir öneri."
+        },
+        {
+          "title": "Vardiya modu",
+          "text": "Gece vardiyalarından önce koruyucu şekerlemeler."
+        },
+        {
+          "title": "Sınav modu",
+          "text": "Ders blokları arasında kısa odak molaları."
+        },
+        {
+          "title": "Jet lag ve yeni ebeveynler",
+          "text": "Programını günde bir saate kadar kaydır ya da bebek uyudukça dinlen."
+        },
+        {
+          "title": "Kahve şekerlemesi",
+          "text": "Kısa bir uykudan hemen önce hızlı bir kahve, zamanlaması hazır."
+        }
+      ],
+      "demo": {
+        "title": "Öğleden sonraki kahven hâlâ ayakta",
+        "text": "Kafein yavaş azalır: beş saat sonra yaklaşık yarısı kalır. Zamanı kaydır, 95 mg kafeinli bir kahveden geriye ne kaldığını gör.",
+        "label": "Kahveden sonra geçen saat",
+        "value": "{h} saat sonra",
+        "unit": "{n} mg hâlâ etkili",
+        "note": "5 saatlik yarı ömürle yapılan bir tahmindir. Sende farklı olabilir."
+      },
+      "steps": [
+        {
+          "title": "Ritmini söyle",
+          "text": "Genellikle ne zaman uyandığını ve yattığını gir."
+        },
+        {
+          "title": "Aralıkta şekerleme yap",
+          "text": "Tek dokunuşla power nap ya da tam döngü başlat."
+        },
+        {
+          "title": "Uyan ve puanla",
+          "text": "Birkaç puandan sonra KoalaNap sana uyan süreyi bilir."
+        }
+      ],
+      "faq": [
+        {
+          "question": "KoalaNap ne zaman çıkıyor?",
+          "answer": "KoalaNap, iPhone ve Android için geliştiriliyor. Uygulama yayına girdiğinde bu sayfadaki mağaza düğmeleri çalışacak."
+        },
+        {
+          "question": "KoalaNap şekerleme aralığımı nasıl seçiyor?",
+          "answer": "Genel uyanma ve yatma saatini kullanarak öğleden sonra kısa bir uykunun en iyi oturduğu aralığı bulur ve yatma saatine çok yakın şekerlemelerden kaçınır."
+        },
+        {
+          "question": "Kayıtlarım nerede saklanıyor?",
+          "answer": "Cihazında. Hesap yok ve kayıtlarını istediğin zaman silebilirsin. Kullanım istatistikleri yalnızca izin verirsen gönderilir."
+        },
+        {
+          "question": "KoalaNap Pro neler içeriyor?",
+          "answer": "Pro; etkin kafeini hesaba katan şekerleme aralıklarını, sana uyum sağlayan süreleri, takvim çakışması kontrolünü, vardiya, sınav ve jet lag modlarını, 30 ve 90 günlük içgörüleri, tüm geçmişini, PDF raporlarını ve veri dışa aktarmayı ekler."
+        },
+        {
+          "question": "KoalaNap tıbbi tavsiye verir mi?",
+          "answer": "Hayır. KoalaNap bir sağlıklı yaşam aracıdır. Sürekli yorgunluk, şiddetli horlama, uyku sırasında nefes durmaları yaşıyorsan ya da istemeden uyuyakalıyorsan bir sağlık uzmanıyla görüş."
+        }
+      ],
+      "screenshotLabels": [
+        "Bugün ve şekerleme aralığın",
+        "Şekerleme zamanlayıcı",
+        "Etkin kafein",
+        "Vardiya ve sınav modları"
+      ],
+      "note": "KoalaNap bir sağlıklı yaşam aracıdır, tıbbi tavsiye değildir."
+    },
+    "strength-tracker": {
+      "name": "Strength Tracker",
+      "shortName": "Strength Tracker",
+      "tag": "Antrenman günlüğü",
+      "headline": "Her seferinde biraz daha fazlasını kaldır.",
+      "slogan": "Sıradaki setini öneren, hangi kaslarının toparlandığını gösteren ve plaka hesabını senin yerine yapan antrenman günlüğü.",
+      "whatIs": "Strength Tracker, iOS ve Android için geliştirilmekte olan bir antrenman günlüğüdür. Son kayıtlarına göre ağırlık ve tekrar önerir, her kasının ne kadar toparlandığını tahmin eder, hangi plakaları takacağını hesaplar, kişisel rekorlarını ve tahmini tek tekrar maksimumunu takip eder. Antrenman verilerin cihazında kalır.",
+      "features": [
+        {
+          "title": "Progressive overload önerileri",
+          "text": "Her antrenmandan sonra bir sonraki için hedef alırsın: ağırlık ekle, tekrar ekle, aynısını yap ya da geri çekil."
+        },
+        {
+          "title": "Kas yorgunluğu ısı haritası",
+          "text": "Son setlerine bakarak 16 kasın her birinin ne kadar toparlandığını tahmin eden bir vücut haritası."
+        },
+        {
+          "title": "Plaka hesaplayıcı",
+          "text": "Ağırlığı yaz, sahip olduğun plakalarla her tarafa ne takacağını gör."
+        },
+        {
+          "title": "PR ve 1RM",
+          "text": "Her egzersiz için en ağır kaldırış, tekrar rekorları ve tahmini tek tekrar maksimumu."
+        },
+        {
+          "title": "Hazır programlar",
+          "text": "Tüm vücut, üst/alt, push pull legs, dambıl ve vücut ağırlığı planları."
+        },
+        {
+          "title": "Dinlenme sayacı",
+          "text": "Dinlenmen bittiğinde bir bildirim haber verir."
+        },
+        {
+          "title": "Plato desteği",
+          "text": "İlerleme durduğunda uygulama daha hafif bir hafta ya da yeni bir tekrar aralığı önerir."
+        },
+        {
+          "title": "Dışa aktarılabilir veri",
+          "text": "Her şey cihazında kalır, CSV ya da JSON olarak dışa aktarılır."
+        }
+      ],
+      "demo": {
+        "title": "Set arasında plaka hesabı yok",
+        "text": "Kaldırmak istediğin ağırlığı seç. Bar, her tarafa ne takacağını göstersin.",
+        "label": "Hedef ağırlık",
+        "value": "{n} kg",
+        "side": "Her taraf: {plates}",
+        "bar": "Sadece bar",
+        "note": "20 kg bar ile"
+      },
+      "steps": [
+        {
+          "title": "Program seç",
+          "text": "Birkaç soruyu yanıtla, günlerine ve ekipmanına uyan bir planla başla."
+        },
+        {
+          "title": "Setlerini kaydet",
+          "text": "Ağırlık, tekrar ve zorluğu gir. Dinlenme sayacı senin için başlar."
+        },
+        {
+          "title": "Son antrenmanını geç",
+          "text": "Önerilen hedefi kullan ve rekorlarının ilerleyişini izle."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Strength Tracker ne zaman çıkıyor?",
+          "answer": "iPhone ve Android için geliştiriliyor. Uygulama yayına girdiğinde bu sayfadaki mağaza düğmeleri çalışacak."
+        },
+        {
+          "question": "Öneriler nasıl hesaplanıyor?",
+          "answer": "Kendi kayıtlarından: son antrenmanındaki ağırlık, tekrar ve zorluk; ağırlık mı ekleyeceğini, tekrar mı ekleyeceğini, aynısını mı yapacağını yoksa geri mi çekileceğini belirler. Bunlar tahmindir, antrenörlük tavsiyesi değildir."
+        },
+        {
+          "question": "Spor salonu şart mı?",
+          "answer": "Hayır. Tam donanımlı salon, evde dambıl ve yalnızca vücut ağırlığı için programlar var."
+        },
+        {
+          "question": "Pound kullanabilir miyim?",
+          "answer": "Evet. Kilogram ve pound arasında geçiş yapabilirsin; kayıtların tam hassasiyetini korur."
+        },
+        {
+          "question": "Antrenman verilerim nerede saklanıyor?",
+          "answer": "Cihazında. İstediğin zaman CSV ya da JSON olarak dışa aktarabilir veya tamamını silebilirsin."
+        },
+        {
+          "question": "Uygulama tıbbi tavsiye verir mi?",
+          "answer": "Hayır. Bir sağlık sorunun veya sakatlığın varsa ya da hamileysen önce uzman bir kişiye danış. Bir egzersiz ağrı veriyorsa bırak."
+        }
+      ],
+      "screenshotLabels": [
+        "Bugünün antrenmanı",
+        "Set kaydı ve öneriler",
+        "Kas toparlanma haritası",
+        "Rekorlar ve 1RM"
+      ],
+      "note": "Strength Tracker tıbbi veya profesyonel antrenörlük tavsiyesi vermez. Öneriler, kaydettiklerine dayalı tahminlerdir."
+    },
+    "water-tracker": {
       "name": "WaterSync: Water Tracker",
       "shortName": "WaterSync",
-      "slogan": "Sirkadiyen su takibi — sıvı alımını biyolojik saatinle uyumlu hale getir, odağını artır ve uykunu koru.",
-      "hero": {
-        "badge": "WaterSync artık iOS ve Android'de!",
-        "headline": [
-          [
-            {
-              "text": "Günlük su tüketimini",
-              "accent": false
-            }
-          ],
-          [
-            {
-              "text": "sirkadiyen ritminle yönet.",
-              "accent": true
-            }
-          ]
-        ]
+      "tag": "Akıllı su takibi",
+      "headline": "Biyolojik saatinle birlikte iç.",
+      "slogan": "Gününü takip eden akıllı su takibi: uyandığın ve uyuduğun saate göre belirlenen içme aralıkları.",
+      "whatIs": "WaterSync: Water Tracker, su içme hatırlatmalarını günün saatine bağlayan, yakında çıkacak bir uygulamadır. Günü uyku-uyanıklık döngüne göre sabah, öğleden sonra ve akşam pencerelerine ayırır; su, çay ve kahveyi net sıvı dengesine katar ve günlükten yıllığa raporlar gösterir. Tıbbi bir cihaz değildir ve tıbbi tavsiye vermez.",
+      "features": [
+        {
+          "title": "Alarm değil, aralık",
+          "text": "Günün; uyku ve uyanma saatlerinle birlikte kayan sabah, öğleden sonra ve akşam aralıklarına bölünür."
+        },
+        {
+          "title": "Net sıvı dengesi",
+          "text": "Su, çay ve kahve aynı sayılmaz. WaterSync her içeceğe bir hidrasyon katsayısı uygular."
+        },
+        {
+          "title": "Ölçülü akşamlar",
+          "text": "Yatma saatine doğru daha küçük yudumlar; akşam aralığı seninle birlikte yavaşlar."
+        },
+        {
+          "title": "Sana uyan hedef",
+          "text": "Günlük hedefin vücut verilerin ve aktivite düzeyinle başlar, istediğinde değiştirirsin."
+        },
+        {
+          "title": "Raporlar",
+          "text": "Ne içtiğini ve ne zaman içtiğini günlük, haftalık, aylık ve yıllık gör."
+        },
+        {
+          "title": "Açık ve koyu",
+          "text": "Temayı, birimleri ve bildirimleri kendine göre ayarla."
+        }
+      ],
+      "demo": {
+        "title": "Aralıkların uyanma saatinle kayar",
+        "text": "Geç kalkarsan bütün gün seninle birlikte kayar. Yatma saati 23:00 iken dene.",
+        "label": "Uyanma saati",
+        "morning": "Sabah",
+        "afternoon": "Öğleden sonra",
+        "evening": "Akşam",
+        "note": "Yatma saati 23:00 olan örnek"
       },
-      "trustLine": "Bilimsel temelli zaman aralıkları • Su, çay ve kahve için net denge • iOS ve Android",
-      "visualsDescription": "Gerçek uygulama ekranlarına göz at — günlük ilerleme, sirkadiyen zaman aralıkları, analizler ve ayarlar, sade bir su takibi deneyiminde.",
-      "footerDescription": "Akıllı içme aralıkları, içecek bazında net sıvı dengesi ve uzun vadeli analizlerle sirkadiyen su takibi — iOS ve Android'de.",
-      "logoAlt": "WaterSync: Water Tracker uygulama simgesi",
-      "tldrCards": [
+      "steps": [
         {
-          "icon": "🕐",
-          "title": "Akıllı İçme Aralıkları",
-          "description": "Her saati aynı saymak yerine uyku-uyanıklık döngüne uyum sağlayan, sana özel Sabah, Öğleden Sonra ve Akşam aralıkları."
+          "title": "Uyku saatlerini gir",
+          "text": "WaterSync üç içme aralığını bunlardan oluşturur."
         },
         {
-          "icon": "🧬",
-          "title": "Sirkadiyen Optimizasyon",
-          "description": "Sirkadiyen ritmi ve melatonin artışını hesaba katan su tüketimi önerileri — uyku düzenini korumak için akşamları ölçülü yudumlar."
+          "title": "İçtiğini kaydet",
+          "text": "Su, çay ya da kahve; her birinin kendi katsayısı var."
         },
         {
-          "icon": "📊",
-          "title": "Detaylı Analizler",
-          "description": "Su, çay ve kahve için günlük, haftalık, aylık ve yıllık raporlar — içecek katsayılarıyla hesaplanan gerçek net sıvı dengesiyle."
-        },
-        {
-          "icon": "⚙️",
-          "title": "Özel Hedefler ve Temalar",
-          "description": "Günlük hedeflerini, bildirimlerini ve Açık/Koyu temayı yaşam tarzına göre ayarla."
+          "title": "Aralığı takip et",
+          "text": "Bir süredir içmediysen küçük bir hatırlatma gelir, günlük özet de nasıl gittiğini gösterir."
         }
       ],
       "faq": [
         {
           "question": "WaterSync'i sıradan su takip uygulamalarından farklı kılan ne?",
-          "answer": "Sıradan hatırlatıcılar her saati aynı sayar. WaterSync ise gününü biyolojik evrelere ayırır ve melatonin yükseldikçe önerilerini uyarlar; böylece öğleden sonra yaşanan enerji düşüşlerini ve gece geç saatlerdeki uyku bozulmalarını önlemeye yardımcı olur."
+          "answer": "Sıradan hatırlatmalar her saati aynı sayar. WaterSync gününü, kendi uyku ve uyanma saatlerini takip eden sabah, öğleden sonra ve akşam aralıklarına böler."
         },
         {
           "question": "WaterSync sadece sade suyu mu sayıyor?",
@@ -701,15 +933,12 @@
           "answer": "Cihaz modelini ve sorunun kısa bir açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder. Ayarlar'daki Yardım Al seçeneğini de kullanabilirsin."
         }
       ],
-      "contact": {
-        "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
-      },
       "screenshotLabels": [
         "Bugün",
         "Analizler",
         "Ayarlar"
       ],
-      "whatIs": "WaterSync: Water Tracker, su içme hatırlatmalarını günün saatine bağlayan, yakında çıkacak bir uygulamadır. Günü uyku-uyanıklık döngüne göre sabah, öğleden sonra ve akşam pencerelerine ayırır; su, çay ve kahveyi net sıvı dengesine katar ve günlükten yıllığa raporlar gösterir. Tıbbi bir cihaz değildir ve tıbbi tavsiye vermez."
+      "note": "WaterSync tıbbi bir cihaz değildir ve tıbbi tavsiye vermez."
     }
   }
 }

@@ -23,6 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 public/img
+src/images.gen.json
 
 # Personal files that must never be published (CV)
 private

@@ -2,16 +2,51 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Runs before first paint: colour mode, plus the two controls every page shares (theme button, menus).
+      // Plain script so the static legal pages work without the app bundle.
+      ;(function () {
+        var html = document.documentElement
+        var store = function (key, value) {
+          try {
+            if (value === undefined) return localStorage.getItem(key)
+            localStorage.setItem(key, value)
+          } catch (e) {}
+        }
+        var saved = store('theme')
+        var dark = matchMedia('(prefers-color-scheme: dark)').matches
+        html.dataset.theme = saved === 'light' || saved === 'dark' ? saved : dark ? 'dark' : 'light'
+        document.addEventListener('click', function (event) {
+          if (event.target.closest('[data-theme-toggle]')) {
+            html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark'
+            store('theme', html.dataset.theme)
+          }
+          var language = event.target.closest('[data-set-lang]')
+          if (language) store('lang', language.hreflang)
+          document.querySelectorAll('details[data-menu][open]').forEach(function (menu) {
+            if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false
+          })
+        })
+        document.addEventListener('keydown', function (event) {
+          if (event.key !== 'Escape') return
+          var menu = document.querySelector('details[data-menu][open]')
+          if (menu) {
+            menu.open = false
+            menu.firstElementChild.focus()
+          }
+        })
+      })()
+    </script>
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
     <title>Turan Hürkan Ergünsu</title>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

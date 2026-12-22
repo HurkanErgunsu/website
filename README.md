@@ -1,16 +1,38 @@
-# React + Vite
+# ergunsu.com
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfolio of Turan Hürkan Ergünsu and the landing pages of his apps. Vite, React, TypeScript and Tailwind, prerendered to static HTML in English, Turkish and German.
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev        # dev server; open /en/ (the language redirect at / exists only in the build)
+npm run build      # images, type check, prerender and checks, into dist/
+npm run deploy     # build, then publish dist/ to GitHub Pages
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Where things are
 
-## React Compiler
+| What | Where |
+| --- | --- |
+| Texts, one file per language | `src/content/{en,tr,de}.json` |
+| Email, X, GitHub and other profile links | `src/config/site.ts` |
+| Store links per app | `src/config/apps.ts` |
+| Colours per app / all other design tokens | `src/theme/tokens.ts` / `src/theme/tokens.css` |
+| Privacy policies, terms, imprint | `src/content/legal/{lang}/{app or site}/` |
+| Contact form key | `VITE_WEB3FORMS_KEY` in `.env.production.local`; without it the form is hidden |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Images
 
-## Expanding the ESLint configuration
+Put the original in `src/images/`; the build makes the AVIF and WebP sizes. A missing file shows a placeholder.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Image | File |
+| --- | --- |
+| App icon (square) | `src/images/icons/{app}.png` |
+| Mascot (square, transparent) | `src/images/mascots/{app}.png` |
+| Screenshot n | `src/images/screenshots/{app}/{n}.png` |
+| Screenshot n for one language | `src/images/screenshots/{app}/{lang}/{n}.png` |
+
+Set `rawScreens: true` in `src/config/apps.ts` for bare phone screens (the page draws a phone frame), leave it out for finished store images. The number of screenshots is the number of `screenshotLabels` in the content files.
+
+## Do not change
+
+`/apps/{app}/privacy/` and `/apps/{app}/terms/` are linked from the App Store, Google Play and the apps.
