@@ -131,7 +131,8 @@ for (const lang of LANGS) {
 }
 
 // 3. Old legal URLs (may be linked from store listings)
-const OLD_SLUGS = { 'bubble-level': 'bubble-level', 'pdf-converter': 'pdf-converter', planner: 'planner', 'water-tracker': 'water-sync' }
+// glp1-tracker is the URL the Pandi store listings and the app itself link to
+const OLD_SLUGS = { 'glp1-tracker': 'pandi', 'bubble-level': 'bubble-level', 'pdf-converter': 'pdf-converter', planner: 'planner', 'water-tracker': 'water-sync' }
 for (const [oldSlug, newSlug] of Object.entries(OLD_SLUGS)) {
   for (const type of ['privacy', 'terms']) {
     const target = `/en/projects/${newSlug}/${type}/`

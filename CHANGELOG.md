@@ -1,5 +1,12 @@
 # Changelog
 
+## Pandi: GLP-1 Tracker App (2026-12-22)
+- Landing page, project card, screenshots and legal pages for Pandi in EN/DE/TR, from its App Store text. German and Turkish legal translations are REVIEW REQUIRED.
+- Privacy policy describes what the app really does: health data stays on the device, Mixpanel only after opt-in, RevenueCat for purchases.
+- `/apps/glp1-tracker/{privacy|terms}/` (linked from the store listings and the app) redirects to the Pandi legal pages.
+- An app with an empty `links.appStore` shows a "Coming soon" App Store badge.
+- Imprint and site privacy policy: address filled in, placeholders removed; house number still missing.
+
 ## Phase 6 — Performance and GDPR (2026-12-19)
 - Inter is self-hosted (WOFF2, latin + latin-ext); nothing loads from Google or any other third party.
 - Images are generated as AVIF + WebP at two sizes (about 9 MB of originals → 0.9 MB of variants) and lazy-loaded with explicit dimensions.

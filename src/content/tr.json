@@ -75,6 +75,7 @@
     },
     "badges": {
       "appStore": "App Store'dan indir",
+      "appStoreSoon": "App Store — Çok Yakında",
       "googlePlay": "Google Play'den edinin",
       "googlePlaySoon": "Google Play — Çok Yakında",
       "comingSoon": "Çok Yakında"
@@ -96,7 +97,7 @@
     },
     "meta": {
       "homeDescription": "Turan Hürkan Ergünsu – Leibniz Universität Hannover'da Teknik Bilgisayar Bilimleri öğrencisi, iOS ve Android uygulamaları geliştiren bağımsız geliştirici.",
-      "projectsDescription": "Turan Hürkan Ergünsu'nun iOS ve Android uygulamaları: Precise Bubble Level, File2PDF ve Planly – WaterSync yakında geliyor.",
+      "projectsDescription": "Turan Hürkan Ergünsu'nun iOS ve Android uygulamaları: Precise Bubble Level, File2PDF ve Planly – Pandi ve WaterSync yakında geliyor.",
       "privacyDescription": "Turan Hürkan Ergünsu tarafından geliştirilen {app} mobil uygulamasının gizlilik politikası.",
       "termsDescription": "Turan Hürkan Ergünsu tarafından geliştirilen {app} mobil uygulamasının kullanım koşulları.",
       "breadcrumb": "Sayfa konumu",
@@ -412,7 +413,7 @@
       "whatIs": "File2PDF: PDF Converter, fotoğrafları, taramaları ve belgeleri PDF'ye dönüştüren bir mobil uygulamadır. Kamera çekimlerini, galeri görsellerini ve Word, Excel, PowerPoint, metin ve görsel dosyalarını içe aktarır; sayfaları birleştirip yeniden sıralamanı sağlar ve seçtiğin sayfa boyutu, kenar boşluğu ve kaliteyle dışa aktarır. Tüm dönüştürme cihazda yapılır; Plus ücretsiz sürümün sınırlarını kaldırır."
     },
     "planner": {
-      "name": "Planly: Smart Planner",
+      "name": "Planly: Cute Daily Planner",
       "shortName": "Planly",
       "slogan": "Gününü tarzla düzenle — günlük görevler, takvim planlama, akıllı hatırlatıcılar ve ana ekran widget'ları tek bir şık planlayıcıda.",
       "hero": {
@@ -439,7 +440,7 @@
       "trustLine": "Cihazında şifreli • Sabah özeti ve günlük değerlendirme hatırlatıcıları",
       "visualsDescription": "Planly ekranlarına göz at — günün, rutinler, alışkanlık serileri, haftalık özet, brain dump ve ana ekran widget’ları.",
       "footerDescription": "Gününü görevler, takvim planlama, akıllı hatırlatıcılar ve widget'larla düzenle — şifrelenmiş ve cihazında saklanır.",
-      "logoAlt": "Planly: Smart Planner uygulama simgesi",
+      "logoAlt": "Planly: Cute Daily Planner uygulama simgesi",
       "tldrCards": [
         {
           "icon": "☀️",
@@ -505,7 +506,101 @@
         "Günün ana ekranında",
         "Tamamen sana özel yap"
       ],
-      "whatIs": "Planly: Smart Planner, görevler ve etkinlikler için günlük bir planlayıcı uygulamasıdır. İlerleme takibi olan bir bugün görünümünü, takvimi, kategori etiketlerini, sabah özeti ve akşam değerlendirmesi içeren zamanlı hatırlatıcıları ve ana ekran widget'larını bir araya getirir. Veriler şifrelenerek cihazda saklanır; isteğe bağlı iCloud yedeklemesi ve bulut senkronizasyonu vardır. Plus sınırsız görev ve planlama sunar."
+      "whatIs": "Planly: Cute Daily Planner, görevler ve etkinlikler için günlük bir planlayıcı uygulamasıdır. İlerleme takibi olan bir bugün görünümünü, takvimi, kategori etiketlerini, sabah özeti ve akşam değerlendirmesi içeren zamanlı hatırlatıcıları ve ana ekran widget'larını bir araya getirir. Veriler şifrelenerek cihazda saklanır; isteğe bağlı iCloud yedeklemesi ve bulut senkronizasyonu vardır. Plus sınırsız görev ve planlama sunar."
+    },
+    "pandi": {
+      "name": "Pandi: GLP-1 Tracker App",
+      "shortName": "Pandi",
+      "slogan": "Dozunu iki dokunuşla kaydet, tahmini ilaç seviyeni gör ve bir sonraki randevuna net bir özetle git. Sağlık verilerin cihazında kalır.",
+      "hero": {
+        "badge": "Çok yakında App Store'da",
+        "headline": [
+          [
+            {
+              "text": "GLP-1 yolculuğun",
+              "accent": false
+            }
+          ],
+          [
+            {
+              "text": "artık daha nazik.",
+              "accent": true
+            }
+          ]
+        ]
+      },
+      "trustLine": "Hesap gerekmez • Sağlık verilerin cihazında kalır • Tıbbi cihaz değildir",
+      "visualsDescription": "Pandi'nin ekranlarına göz at — bugün görünümü, doz kaydı, enjeksiyon bölgeleri, tahmini seviye, içgörüler ve doktor raporu.",
+      "footerDescription": "GLP-1 ilacı kullanırken yanında olan sakin ve gizli bir yol arkadaşı. Pandi bir takip aracıdır; tıbbi cihaz değildir ve tıbbi tavsiye vermez.",
+      "logoAlt": "Pandi: GLP-1 Tracker App uygulama simgesi",
+      "tldrCards": [
+        {
+          "icon": "💉",
+          "title": "İki Dokunuşla Doz",
+          "description": "Haftalık ya da günlük dozlarını kaydet: kalem, flakon ve tablet, kullandığın enjeksiyon bölgesiyle birlikte. Nazik hatırlatıcılar ve geri sayım sıradaki dozu gösterir."
+        },
+        {
+          "icon": "📈",
+          "title": "Kilo ve Yan Etkiler",
+          "description": "Dozunun ne zaman değiştiğini gösteren kilo grafiği, şiddetiyle birlikte yan etkiler ve kendi hedeflerine göre su, protein, lif ve kalori takibi."
+        },
+        {
+          "icon": "🩺",
+          "title": "Pandi Plus İçgörüleri",
+          "description": "Doktorun için düzenli bir PDF raporu, tahmini ilaç seviyesi eğrisi, enjeksiyon bölgesi ısı haritası, yeme isteği ve yan etki içgörüleri."
+        },
+        {
+          "icon": "🔒",
+          "title": "Gizlilik Öncelikli",
+          "description": "Hesap gerekmez. Sağlık verilerin cihazında kalır; asla satılmaz ve reklam için kullanılmaz. Face ID ile uygulama kilidi ve gizli bildirimler."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Pandi nedir?",
+          "answer": "Pandi, GLP-1 ilacı kullananlar için gizliliğe önem veren bir takip uygulamasıdır. Dozları, enjeksiyon bölgelerini, kiloyu, yan etkileri, suyu ve proteini tek yerde tutar; seni neşeyle destekleyen bir kırmızı panda da yanındadır."
+        },
+        {
+          "question": "Pandi hangi ilaçları destekliyor?",
+          "answer": "Pandi; semaglutid (Ozempic®, Wegovy®, Rybelsus®), tirzepatid (Mounjaro®, Zepbound®), liraglutid (Saxenda®, Victoza®), dulaglutid (Trulicity®), orforglipron (Foundayo™) ve kendi eklediğin ilaçları destekler. Tüm ürün adları sahiplerinin ticari markalarıdır; Pandi bu şirketlerle bağlantılı değildir ve onlar tarafından onaylanmamıştır."
+        },
+        {
+          "question": "Pandi tıbbi tavsiye verir mi?",
+          "answer": "Hayır. Pandi bir takip aracıdır, tıbbi cihaz değildir. Hiçbir hastalığı teşhis etmez, tedavi etmez, iyileştirmez ya da önlemez; asla doz değiştirmeni, atlamanı ya da almanı söylemez. Tahmini seviyeler genel yaklaşımlardır, ölçüm değildir. Her zaman ilacını yazan hekimin talimatlarına uy."
+        },
+        {
+          "question": "Sağlık verilerim nerede saklanıyor?",
+          "answer": "Sağlık verilerin cihazında kalır. Hesap yoktur; verilerin asla satılmaz ve reklam için kullanılmaz. Kullanım istatistikleri, sen açmadıkça kapalıdır."
+        },
+        {
+          "question": "Pandi Plus neler içeriyor?",
+          "answer": "Pandi Plus; PDF doktor raporu, sınırsız geçmişle tahmini ilaç seviyesi eğrisi, enjeksiyon bölgesi ısı haritası ve rotasyon skoru, yeme isteği ve yan etki içgörüleri, stok takibi, ilerleme fotoğrafları ve vücut ölçüleri, Apple Sağlık eşitlemesi (kilo, adım, su) ile açık ve koyu temaları içerir."
+        },
+        {
+          "question": "Pandi Plus nasıl ücretlendiriliyor?",
+          "answer": "Pandi Plus, aylık ya da yıllık abonelik veya tek seferlik ömür boyu satın alma olarak sunulur. Yıllık plan 7 günlük ücretsiz deneme içerir. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Apple Hesabı ayarlarından yönetebilir ya da iptal edebilirsin."
+        },
+        {
+          "question": "Verilerimi dışa aktarabilir miyim?",
+          "answer": "Evet. Verilerini istediğin zaman CSV ya da JSON olarak dışa aktarabilirsin."
+        },
+        {
+          "question": "Destek ekibine nasıl ulaşabilirim?",
+          "answer": "Cihaz modelini ve sorunun açıklamasını ergunsu.apps@gmail.com adresine e-postayla gönder."
+        }
+      ],
+      "screenshotLabels": [
+        "GLP-1 yolculuğun artık daha nazik",
+        "Enjeksiyon gününü asla kaçırma",
+        "Enjeksiyon bölgelerini ustaca değiştir",
+        "Tahmini ilaç seviyen bir bakışta",
+        "Yeme isteğini anla",
+        "Doktoruna tek ve düzenli bir PDF"
+      ],
+      "whatIs": "Pandi, GLP-1 ilacı kullanırken yanında olan sakin ve gizli bir yol arkadaşıdır. Dozunu iki dokunuşla kaydet, sıradakinin ne zaman olduğunu gör; kiloyu, yan etkileri, suyu ve proteini tek yerde tut. Sağlık verilerin cihazında kalır. Pandi bir takip aracıdır ve tıbbi tavsiye vermez.",
+      "contact": {
+        "successMessage": "Teşekkürler! En kısa sürede sana dönüş yapacağız."
+      }
     },
     "water-sync": {
       "name": "WaterSync: Water Tracker",

@@ -234,6 +234,43 @@ export const APPS_DATA = {
       }
     ]
   },
+  pandi: {
+    id: "pandi",
+    // schema.org applicationCategory — TODO(owner): confirm it matches the store category
+    category: "HealthApplication",
+    stores: {
+      ios: true,
+      android: false
+    },
+    logo: "/img/icons/pandi",
+    theme: {
+      primary: "#C8553D",
+      primaryText: "#A8431C", // darkest-needed shade of primary for text / white-on-colour (WCAG AA 4.5:1)
+      primaryLight: "#E08A45",
+      primaryDark: "#6B2D1F",
+      background: "#FAF5EC",
+      surface: "#FFFFFF",
+      text: "#2A1810",
+      textMuted: "#6B5548",
+      footerBg: "#1F120C",
+      footerText: "#C4B2A6"
+    },
+    links: {
+      appStore: "", // empty = "Coming soon" badge; set once the app is live
+      playStore: "",
+      tiktok: null,
+      instagram: null,
+      facebook: null
+    },
+    screenshots: [
+      { id: 1, src: "/img/screenshots/pandi/1", framed: true },
+      { id: 2, src: "/img/screenshots/pandi/2", framed: true },
+      { id: 3, src: "/img/screenshots/pandi/3", framed: true },
+      { id: 4, src: "/img/screenshots/pandi/4", framed: true },
+      { id: 5, src: "/img/screenshots/pandi/5", framed: true },
+      { id: 6, src: "/img/screenshots/pandi/6", framed: true }
+    ]
+  },
   "water-sync": {
     id: "water-sync",
     // schema.org applicationCategory — TODO(owner): confirm it matches the store category

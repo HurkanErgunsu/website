@@ -19,11 +19,37 @@ const badgeSizes = {
   },
 }
 
-function AppStoreBadge({ href, size = 'md', available = true }) {
+function SoonLabel({ text, color }) {
+  return (
+    <span
+      aria-hidden="true"
+      className="pointer-events-none absolute -right-1 -top-2 rounded px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-white sm:text-[10px]"
+      style={{ backgroundColor: color }}
+    >
+      {text}
+    </span>
+  )
+}
+
+function AppStoreBadge({ href, size = 'md', available = true, accentColor }) {
   const t = useContent().ui.badges
   if (!available) return null
 
   const boxClass = badgeSizes[size]?.appStore ?? badgeSizes.md.appStore
+
+  if (!href) {
+    return (
+      <div className={`relative inline-flex shrink-0 cursor-not-allowed ${boxClass}`}>
+        <img
+          src={BADGES.appStore}
+          alt={t.appStoreSoon}
+          className="h-full w-full object-contain object-center opacity-40 grayscale"
+          draggable={false}
+        />
+        <SoonLabel text={t.comingSoon} color={accentColor} />
+      </div>
+    )
+  }
 
   return (
     <a
@@ -78,12 +104,7 @@ function PlayStoreBadge({ href, size = 'md', available = true, accentColor }) {
       >
         {image}
       </span>
-      <span
-        className="pointer-events-none absolute -right-1 -top-2 rounded px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-white sm:text-[10px]"
-        style={{ backgroundColor: accentColor }}
-      >
-        {t.comingSoon}
-      </span>
+      <SoonLabel text={t.comingSoon} color={accentColor} />
     </div>
   )
 }
@@ -93,7 +114,7 @@ export default function StoreBadges({ currentApp, size = 'md', className = '' })
 
   return (
     <div className={`flex flex-wrap items-center justify-center gap-3.5 px-3 py-4 sm:gap-4 sm:px-4 sm:py-5 ${className}`}>
-      <AppStoreBadge href={links.appStore} size={size} available={stores.ios} />
+      <AppStoreBadge href={links.appStore} size={size} available={stores.ios} accentColor={theme.primaryText} />
       <PlayStoreBadge
         href={links.playStore}
         size={size}

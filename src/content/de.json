@@ -75,6 +75,7 @@
     },
     "badges": {
       "appStore": "Laden im App Store",
+      "appStoreSoon": "App Store – demnächst verfügbar",
       "googlePlay": "Jetzt bei Google Play",
       "googlePlaySoon": "Google Play – demnächst verfügbar",
       "comingSoon": "Demnächst verfügbar"
@@ -96,7 +97,7 @@
     },
     "meta": {
       "homeDescription": "Turan Hürkan Ergünsu – Student der Technischen Informatik an der Leibniz Universität Hannover und Entwickler eigener iOS- und Android-Apps.",
-      "projectsDescription": "Indie-Apps für iOS und Android von Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF und Planly – WaterSync folgt bald.",
+      "projectsDescription": "Indie-Apps für iOS und Android von Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF und Planly – Pandi und WaterSync folgen bald.",
       "privacyDescription": "Datenschutzerklärung für die App {app} von Turan Hürkan Ergünsu.",
       "termsDescription": "Nutzungsbedingungen für die App {app} von Turan Hürkan Ergünsu.",
       "breadcrumb": "Brotkrumen-Navigation",
@@ -412,7 +413,7 @@
       "whatIs": "File2PDF: PDF Converter ist eine App, die Fotos, Scans und Dokumente in PDFs umwandelt. Sie übernimmt Kameraaufnahmen, Bilder aus der Galerie sowie Word-, Excel-, PowerPoint-, Text- und Bilddateien, lässt dich Seiten zusammenführen und neu anordnen und exportiert mit gewählter Seitengröße, Rändern und Qualität. Alles wird auf dem Gerät verarbeitet; Plus hebt die Grenzen der Gratisversion auf."
     },
     "planner": {
-      "name": "Planly: Smart Planner",
+      "name": "Planly: Cute Daily Planner",
       "shortName": "Planly",
       "slogan": "Organisiere deinen Tag mit Stil – Tagesaufgaben, Kalenderplanung, smarte Erinnerungen und Homescreen-Widgets in einem schönen Planer.",
       "hero": {
@@ -439,7 +440,7 @@
       "trustLine": "Verschlüsselt auf deinem Gerät • Erinnerungen für Morgenüberblick & Tagesrückblick",
       "visualsDescription": "Wisch dich durch Planlys Screens – dein Tag, Routinen, Gewohnheitsserien, Wochenrückblick, Brain Dump und Homescreen-Widgets.",
       "footerDescription": "Organisiere deinen Tag mit Aufgaben, Kalenderplanung, smarten Erinnerungen und Widgets – verschlüsselt und auf deinem Gerät gespeichert.",
-      "logoAlt": "App-Symbol von Planly: Smart Planner",
+      "logoAlt": "App-Symbol von Planly: Cute Daily Planner",
       "tldrCards": [
         {
           "icon": "☀️",
@@ -505,7 +506,101 @@
         "Dein Tag auf deinem Homescreen",
         "Mach sie ganz zu deiner"
       ],
-      "whatIs": "Planly: Smart Planner ist eine Planer-App für Aufgaben und Termine. Sie verbindet eine Tagesansicht mit Fortschrittsanzeige, einen Kalender, Kategorien, zeitgesteuerte Erinnerungen mit Morgenüberblick und Tagesrückblick sowie Widgets für den Homescreen. Die Daten werden verschlüsselt auf dem Gerät gespeichert, optional mit iCloud-Backup und Cloud-Sync. Plus schaltet unbegrenzte Aufgaben und Planung frei."
+      "whatIs": "Planly: Cute Daily Planner ist eine Planer-App für Aufgaben und Termine. Sie verbindet eine Tagesansicht mit Fortschrittsanzeige, einen Kalender, Kategorien, zeitgesteuerte Erinnerungen mit Morgenüberblick und Tagesrückblick sowie Widgets für den Homescreen. Die Daten werden verschlüsselt auf dem Gerät gespeichert, optional mit iCloud-Backup und Cloud-Sync. Plus schaltet unbegrenzte Aufgaben und Planung frei."
+    },
+    "pandi": {
+      "name": "Pandi: GLP-1 Tracker App",
+      "shortName": "Pandi",
+      "slogan": "Dosis mit zwei Tipps eintragen, geschätzten Medikamentenspiegel sehen, klare Übersicht zum Termin mitbringen. Gesundheitsdaten bleiben auf dem Gerät.",
+      "hero": {
+        "badge": "Demnächst im App Store",
+        "headline": [
+          [
+            {
+              "text": "Dein Weg mit GLP-1,",
+              "accent": false
+            }
+          ],
+          [
+            {
+              "text": "ganz ohne Druck.",
+              "accent": true
+            }
+          ]
+        ]
+      },
+      "trustLine": "Kein Konto nötig • Gesundheitsdaten bleiben auf deinem Gerät • Kein Medizinprodukt",
+      "visualsDescription": "Wisch dich durch Pandis Screens – Tagesansicht, Dosis-Eintrag, Injektionsstellen, geschätzter Spiegel, Erkenntnisse und Arztbericht.",
+      "footerDescription": "Ein ruhiger, privater Begleiter für das Leben mit einem GLP-1-Medikament. Pandi ist ein Tracking-Tool, kein Medizinprodukt, und bietet keine medizinische Beratung.",
+      "logoAlt": "App-Symbol von Pandi: GLP-1 Tracker App",
+      "tldrCards": [
+        {
+          "icon": "💉",
+          "title": "Dosis mit zwei Tipps",
+          "description": "Trag wöchentliche oder tägliche Dosen ein – Injektionspens, Fläschchen und Tabletten – inklusive Injektionsstelle. Sanfte Erinnerungen und ein Countdown zeigen, wann die nächste fällig ist."
+        },
+        {
+          "icon": "📈",
+          "title": "Gewicht & Nebenwirkungen",
+          "description": "Ein Gewichtsdiagramm, das deine Dosisänderungen zeigt, Nebenwirkungen mit ihrer Stärke sowie Wasser, Protein, Ballaststoffe und Kalorien im Abgleich mit deinen eigenen Zielen."
+        },
+        {
+          "icon": "🩺",
+          "title": "Erkenntnisse mit Pandi Plus",
+          "description": "Ein übersichtlicher Arztbericht als PDF, die Kurve des geschätzten Medikamentenspiegels, eine Heatmap der Injektionsstellen und Erkenntnisse zu Food Noise und Nebenwirkungen."
+        },
+        {
+          "icon": "🔒",
+          "title": "Privat von Grund auf",
+          "description": "Kein Konto nötig. Deine Gesundheitsdaten bleiben auf deinem Gerät und werden nie verkauft oder für Werbung genutzt. App-Sperre mit Face ID und diskrete Mitteilungen."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Was ist Pandi?",
+          "answer": "Pandi ist ein privates Tagebuch für Menschen, die ein GLP-1-Medikament nehmen. Dosen, Injektionsstellen, Gewicht, Nebenwirkungen, Wasser und Protein bleiben an einem Ort im Blick – mit einem freundlichen Roten Panda, der dich anfeuert."
+        },
+        {
+          "question": "Welche Medikamente unterstützt Pandi?",
+          "answer": "Pandi unterstützt Semaglutid (Ozempic®, Wegovy®, Rybelsus®), Tirzepatid (Mounjaro®, Zepbound®), Liraglutid (Saxenda®, Victoza®), Dulaglutid (Trulicity®), Orforglipron (Foundayo™) sowie eigene Medikamente. Alle Produktnamen sind Marken ihrer jeweiligen Inhaber; Pandi steht in keiner Verbindung zu ihnen und wird nicht von ihnen unterstützt."
+        },
+        {
+          "question": "Bietet Pandi medizinische Beratung?",
+          "answer": "Nein. Pandi ist ein Tracking-Tool, kein Medizinprodukt. Die App dient nicht dazu, Krankheiten zu diagnostizieren, zu behandeln, zu heilen oder ihnen vorzubeugen, und fordert dich nie auf, eine Dosis zu ändern, auszulassen oder zu nehmen. Geschätzte Spiegel sind allgemeine Näherungswerte, keine Messungen. Folge immer den ärztlichen Anweisungen."
+        },
+        {
+          "question": "Wo werden meine Gesundheitsdaten gespeichert?",
+          "answer": "Deine Gesundheitsdaten bleiben auf deinem Gerät. Es gibt kein Konto, und deine Daten werden nie verkauft oder für Werbung genutzt. Nutzungsstatistiken sind aus, solange du sie nicht einschaltest."
+        },
+        {
+          "question": "Was enthält Pandi Plus?",
+          "answer": "Pandi Plus ergänzt den Arztbericht als PDF, die Kurve des geschätzten Medikamentenspiegels mit unbegrenztem Verlauf, die Heatmap der Injektionsstellen mit Rotations-Score, Erkenntnisse zu Food Noise und Nebenwirkungen, die Vorratsübersicht, Fortschrittsfotos und Körpermaße, den Sync mit Apple Health (Gewicht, Schritte, Wasser) sowie helles und dunkles Design."
+        },
+        {
+          "question": "Wie wird Pandi Plus abgerechnet?",
+          "answer": "Pandi Plus gibt es als monatliches oder jährliches Abo oder als einmaligen lebenslangen Kauf. Das Jahresabo enthält eine 7-tägige kostenlose Testphase. Abos verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden; verwalten oder kündigen kannst du sie in den Einstellungen deines Apple Accounts."
+        },
+        {
+          "question": "Kann ich meine Daten exportieren?",
+          "answer": "Ja. Du kannst deine Daten jederzeit als CSV oder JSON exportieren."
+        },
+        {
+          "question": "Wie erreiche ich den Support?",
+          "answer": "Schreib uns an ergunsu.apps@gmail.com und nenne dein Gerätemodell sowie eine Beschreibung des Problems."
+        }
+      ],
+      "screenshotLabels": [
+        "Dein Weg mit GLP-1, ganz ohne Druck",
+        "Verpasse keinen Spritzentag",
+        "Injektionsstellen clever wechseln",
+        "Dein geschätzter Medikamentenspiegel auf einen Blick",
+        "Food Noise verstehen",
+        "Ein übersichtliches PDF für deine Arztpraxis"
+      ],
+      "whatIs": "Pandi ist ein ruhiger, privater Begleiter für das Leben mit einem GLP-1-Medikament. Trag eine Dosis mit zwei Tipps ein, sieh, wann die nächste fällig ist, und behalte Gewicht, Nebenwirkungen, Wasser und Protein an einem Ort im Blick. Deine Gesundheitsdaten bleiben auf deinem Gerät. Pandi ist ein Tracking-Tool und bietet keine medizinische Beratung.",
+      "contact": {
+        "successMessage": "Danke! Wir melden uns bald bei dir."
+      }
     },
     "water-sync": {
       "name": "WaterSync: Water Tracker",
