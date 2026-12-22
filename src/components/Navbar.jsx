@@ -17,7 +17,7 @@ export default function Navbar({ currentApp }) {
     <m.nav
       className="sticky top-0 z-50 w-full border-b border-white/50 bg-white/55 shadow-sm shadow-black/[0.04] backdrop-blur-2xl backdrop-saturate-200 supports-[backdrop-filter]:bg-white/45"
     >
-      <div className={`${pageShellClass} flex h-[80px] items-center justify-between gap-3 md:grid md:grid-cols-[1fr_auto_1fr] md:gap-4`}>
+      <div className={`${pageShellClass} flex h-[80px] items-center justify-between gap-3 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-4`}>
         <a
           href="#"
           onClick={(e) => {
@@ -28,7 +28,7 @@ export default function Navbar({ currentApp }) {
         >
           <AppLogo currentApp={currentApp} size="nav" className="rounded-xl" />
           <span
-            className="truncate text-lg font-extrabold leading-none tracking-tight sm:text-xl"
+            className="max-sm:sr-only truncate text-lg font-extrabold leading-none tracking-tight sm:text-xl"
             style={{ color: theme.text }}
           >
             {currentApp.shortName ?? currentApp.name}
@@ -36,7 +36,7 @@ export default function Navbar({ currentApp }) {
         </a>
 
         <nav
-          className="hidden items-center gap-8 justify-self-center md:flex lg:gap-10"
+          className="hidden items-center gap-8 justify-self-center lg:flex xl:gap-10"
           aria-label={ui.app.navLabel}
         >
           {APP_SECTION_IDS.map((id) => (
@@ -52,7 +52,7 @@ export default function Navbar({ currentApp }) {
         </nav>
 
         <div className="flex items-center gap-3 justify-self-end">
-        <LanguageSwitcher className="hidden md:block" color="#475569" activeColor={theme.text} />
+        <LanguageSwitcher color="#475569" activeColor={theme.text} />
         <m.button
           type="button"
           onClick={scrollToHero}

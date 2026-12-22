@@ -5,13 +5,13 @@ import App from './App.jsx'
 import { APPS_DATA } from './config/appConfig'
 import { legalJsonLd, pageJsonLd } from './structuredData'
 import { buildContent, fmt, formatDate, LANG_NAMES, LANGS, pageDescription, pageTitle } from './i18n'
-import { alternateLinks, LEGAL_TYPES, pathInLang, releasedApps, resolveRoute, ROUTES, SITE_ORIGIN } from './routes'
+import { alternateLinks, LEGAL_TYPES, legalKey, pathInLang, releasedApps, resolveRoute, ROUTES, SITE_ORIGIN } from './routes'
 import en from './content/en.json'
 import de from './content/de.json'
 import tr from './content/tr.json'
 
 const RAW = { en, de, tr }
-export { ROUTES, LANGS, LEGAL_TYPES, APPS_DATA }
+export { ROUTES, LANGS, LEGAL_TYPES, APPS_DATA, legalKey, pathInLang }
 export const contentFor = (lang) => buildContent(lang, RAW[lang])
 
 const escapeHtml = (s) =>
@@ -90,7 +90,6 @@ export function render(pathname, updated) {
   return { html, lang: route.lang, title: escapeHtml(title), description, head }
 }
 
-/** Full static HTML for a legal page; body is the translated article HTML. */
 /** Static legal page: an app's privacy/terms (slug = app id) or the site's imprint/privacy (slug = null). */
 export function renderLegal(lang, slug, type, body, updated) {
   const content = buildContent(lang, RAW[lang])
@@ -100,7 +99,7 @@ export function renderLegal(lang, slug, type, body, updated) {
   let key, title, typeTitle, back, description, other, otherTitle, crumbs, notice, owner
   if (slug) {
     const released = releasedApps.includes(slug)
-    key = `/projects/${slug}/${type}/`
+    key = legalKey(slug, type)
     typeTitle = type === 'privacy' ? t.privacyTitle : t.termsTitle
     title = `${typeTitle} — ${apps[slug].name}`
     back = released ? `/${lang}/projects/${slug}/` : `/${lang}/projects/`
@@ -129,7 +128,7 @@ export function renderLegal(lang, slug, type, body, updated) {
   const url = SITE_ORIGIN + pathInLang(key, lang)
   const switcher = LANGS.map(
     (l) =>
-      `<a class="legal-lang" href="${pathInLang(key, l)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${l.toUpperCase()}<span class="sr-only"> ${LANG_NAMES[l]}</span></a>`,
+      `<li><a href="${pathInLang(key, l)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${LANG_NAMES[l]}</a></li>`,
   ).join('')
   const noticeHtml = notice ? `<p class="legal-notice">${escapeHtml(notice)}</p>\n` : ''
   const crumbHtml = crumbs
@@ -159,7 +158,10 @@ export function renderLegal(lang, slug, type, body, updated) {
       <a class="legal-back" href="${back}" aria-label="${escapeHtml(t.back)}">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="M12 19l-7-7 7-7"></path></svg>
       </a>
-      <nav class="legal-langs" aria-label="${escapeHtml(ui.languageLabel)}">${switcher}</nav>
+      <details class="legal-langs">
+        <summary><span class="sr-only">${escapeHtml(ui.languageLabel)}: </span>${lang.toUpperCase()}<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
+        <ul>${switcher}</ul>
+      </details>
     </div>
   </header>
   <main class="legal-shell legal-main">
@@ -177,6 +179,11 @@ ${noticeHtml}${body.trim()}
       <p class="legal-footer-copy">© ${escapeHtml(owner)}. ${escapeHtml(ui.contact.rights)}</p>
     </footer>
   </main>
+  <script>
+    const langs = document.querySelector('.legal-langs')
+    document.addEventListener('pointerdown', (e) => { if (!langs.contains(e.target)) langs.open = false })
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && langs.open) { langs.open = false; langs.firstElementChild.focus() } })
+  </script>
 </body>
 </html>
 `

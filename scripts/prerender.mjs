@@ -10,7 +10,7 @@ const DIST = path.join(ROOT, 'dist')
 const SSR_DIR = path.join(ROOT, 'dist-ssr')
 const ORIGIN = 'https://ergunsu.com'
 
-const { render, renderLegal, contentFor, ROUTES, LANGS, LEGAL_TYPES, APPS_DATA } = await import(path.join(SSR_DIR, 'entry-server.js'))
+const { render, renderLegal, contentFor, ROUTES, LANGS, LEGAL_TYPES, APPS_DATA, legalKey, pathInLang } = await import(path.join(SSR_DIR, 'entry-server.js'))
 const LEGAL_DIR = path.join(ROOT, 'src/content/legal')
 const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8')
 assert.ok(template.includes('<div id="root"></div>'), 'index.html must contain an empty #root')
@@ -111,8 +111,9 @@ for (const lang of LANGS) {
       const src = path.join(LEGAL_DIR, lang, slug, `${type}.html`)
       // The REVIEW REQUIRED marker is for the owner, not for visitors.
       const body = fs.readFileSync(src, 'utf8').replace(/<!--\s*REVIEW REQUIRED[\s\S]*?-->\s*/, '')
-      write(`/${lang}/projects/${slug}/${type}/`, renderLegal(lang, slug, type, body, lastModified([path.relative(ROOT, src)])))
-      pages.push({ lang, key: `/projects/${slug}/${type}/`, sources: [path.relative(ROOT, src)] })
+      const key = legalKey(slug, type)
+      write(pathInLang(key, lang), renderLegal(lang, slug, type, body, lastModified([path.relative(ROOT, src)])))
+      pages.push({ lang, key, sources: [path.relative(ROOT, src)] })
     }
   }
 }
@@ -130,14 +131,15 @@ for (const lang of LANGS) {
   }
 }
 
-// 3. Old legal URLs (may be linked from store listings)
-// glp1-tracker is the URL the Pandi store listings and the app itself link to
-const OLD_SLUGS = { 'glp1-tracker': 'pandi', 'bubble-level': 'bubble-level', 'pdf-converter': 'pdf-converter', planner: 'planner', 'water-tracker': 'water-sync' }
-for (const [oldSlug, newSlug] of Object.entries(OLD_SLUGS)) {
-  for (const type of ['privacy', 'terms']) {
-    const target = `/en/projects/${newSlug}/${type}/`
-    assert.ok(fs.existsSync(path.join(DIST, target, 'index.html')), `missing legal page ${target}`)
-    write(`/apps/${oldSlug}/${type}/`, redirectPage(target))
+// The store listings and the apps link to these; they must stay real pages.
+for (const slug of ['glp1-tracker', 'water-tracker', 'planner', 'pdf-converter', 'bubble-level']) {
+  for (const type of LEGAL_TYPES) assert.ok(fs.existsSync(path.join(DIST, 'apps', slug, type, 'index.html')), `missing /apps/${slug}/${type}/`)
+}
+
+// 3. The legal pages were at /{lang}/projects/{id}/{type}/ for a short time
+for (const lang of LANGS) {
+  for (const slug of Object.keys(APPS_DATA)) {
+    for (const type of LEGAL_TYPES) write(`/${lang}/projects/${slug}/${type}/`, redirectPage(pathInLang(legalKey(slug, type), lang)))
   }
 }
 
@@ -148,7 +150,7 @@ if(a){a=al[a]||a;var p='/en/projects/'+a+'/';location.replace(pages.indexOf(p)>-
 write('/', redirectPage('/en/', rootScript))
 
 // 5. sitemap.xml: every page with its language alternates
-const urlOf = (lang, key) => `${ORIGIN}/${lang}${key}`
+const urlOf = (lang, key) => ORIGIN + pathInLang(key, lang)
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${pages
@@ -173,7 +175,7 @@ const llms = [
   '',
   `> ${en.portfolio.bio}`,
   '',
-  `The site is available in English, German and Turkish; every page exists under /en/, /de/ and /tr/. Contact: ${en.portfolio.email}.`,
+  `The site is available in English, German and Turkish; every page exists under /en/, /de/ and /tr/ (English app legal pages: /apps/). Contact: ${en.portfolio.email}.`,
   '',
   ...LANGS.flatMap((lang) => {
     const c = contentFor(lang)
@@ -192,7 +194,7 @@ const llms = [
   `- [${en.ui.legal.imprintTitle}](${urlOf('de', '/imprint/')}): provider and contact details (German original)`,
   `- [${en.ui.legal.sitePrivacyTitle}](${urlOf('de', '/privacy/')}): how this website handles personal data (German original)`,
   ...Object.keys(APPS_DATA).flatMap((id) =>
-    LEGAL_TYPES.map((type) => `- [${en.apps[id].name} — ${type === 'privacy' ? en.ui.legal.privacyTitle : en.ui.legal.termsTitle}](${urlOf('en', `/projects/${id}/${type}/`)})`),
+    LEGAL_TYPES.map((type) => `- [${en.apps[id].name} — ${type === 'privacy' ? en.ui.legal.privacyTitle : en.ui.legal.termsTitle}](${urlOf('en', legalKey(id, type))})`),
   ),
   '',
 ].join('\n')
@@ -227,7 +229,7 @@ const llmsFull = [
     '',
     ...(released.includes(id) ? [`Page: ${urlOf('en', `/projects/${id}/`)}`] : []),
     ...[a.stores.ios && a.links.appStore && `App Store: ${a.links.appStore}`, a.stores.android && a.links.playStore && `Google Play: ${a.links.playStore}`].filter(Boolean),
-    `Privacy policy: ${urlOf('en', `/projects/${id}/privacy/`)}`,
+    `Privacy policy: ${urlOf('en', legalKey(id, 'privacy'))}`,
     '',
     '### Features',
     '',
@@ -242,4 +244,4 @@ fs.writeFileSync(path.join(DIST, 'llms-full.txt'), llmsFull)
 
 fs.rmSync(SSR_DIR, { recursive: true, force: true })
 if (ownerTodos.size) console.warn(`⚠ owner TODOs still visible in:\n  ${[...ownerTodos].join('\n  ')}`)
-console.log(`prerendered ${Object.keys(ROUTES).length} pages + 404, ${LANGS.length * SITE_LEGAL_TYPES.length} site legal pages, ${LANGS.length * Object.keys(APPS_DATA).length * LEGAL_TYPES.length} legal pages, ${Object.keys(OLD_SLUGS).length * 2} legal redirects, root redirect`)
+console.log(`prerendered ${Object.keys(ROUTES).length} pages + 404, ${LANGS.length * SITE_LEGAL_TYPES.length} site legal pages, ${LANGS.length * Object.keys(APPS_DATA).length * LEGAL_TYPES.length} legal pages, as many legal redirects, root redirect`)

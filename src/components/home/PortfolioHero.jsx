@@ -58,12 +58,11 @@ export default function PortfolioHero() {
               </p>
               <div className="flex flex-wrap items-center justify-start gap-3">
                 <a
-                  href={portfolio.cvUrl}
-                  download
+                  href={`mailto:${portfolio.email}?subject=${encodeURIComponent(ui.hero.cvSubject)}&body=${encodeURIComponent(ui.hero.cvBody)}`}
                   className={`inline-flex items-center justify-center rounded-xl px-5 py-2.5 text-white shadow-lg shadow-blue-500/20 transition hover:brightness-110 ${buttonTextClass}`}
                   style={{ backgroundColor: theme.accentSolid }}
                 >
-                  {ui.hero.downloadCv}
+                  {ui.hero.requestCv}
                 </a>
                 <button
                   type="button"

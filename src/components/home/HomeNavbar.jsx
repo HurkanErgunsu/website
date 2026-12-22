@@ -55,7 +55,7 @@ export default function HomeNavbar({ onHome = true }) {
     const onPointer = (e) => {
       if (!headerRef.current?.contains(e.target)) setMenuOpen(false)
     }
-    const onResize = () => window.matchMedia('(min-width: 768px)').matches && setMenuOpen(false)
+    const onResize = () => window.matchMedia('(min-width: 1024px)').matches && setMenuOpen(false)
     document.addEventListener('keydown', onKey)
     document.addEventListener('pointerdown', onPointer)
     window.addEventListener('resize', onResize)
@@ -92,7 +92,7 @@ export default function HomeNavbar({ onHome = true }) {
           : '0 1px 0 rgba(15,23,42,0.06), 0 8px 28px -18px rgba(15,23,42,0.12)',
       }}
     >
-      <div className={`${pageShellClass} flex h-[4.5rem] items-center justify-between gap-4 sm:h-20`}>
+      <div className={`${pageShellClass} flex h-[4.5rem] items-center justify-between gap-3 sm:h-20`}>
         <a
           href={`/${lang}/`}
           onClick={(e) => {
@@ -122,7 +122,9 @@ export default function HomeNavbar({ onHome = true }) {
           </div>
         </a>
 
-        <div className="flex min-w-0 items-center gap-3 sm:gap-5">
+        <div className="flex shrink-0 items-center gap-2 sm:gap-5">
+          <LanguageSwitcher color={theme.text} activeColor={theme.text} menuBg={isDark ? theme.footerBg : '#ffffff'} />
+
           <button
             type="button"
             onClick={toggleMode}
@@ -140,15 +142,13 @@ export default function HomeNavbar({ onHome = true }) {
             aria-expanded={menuOpen}
             aria-controls="home-mobile-nav"
             aria-label={menuOpen ? ui.header.closeMenu : ui.header.openMenu}
-            className={`glass-button glass-button-hover flex h-10 w-10 shrink-0 items-center justify-center rounded-full md:hidden ${focusRing}`}
+            className={`glass-button glass-button-hover flex h-10 w-10 shrink-0 items-center justify-center rounded-full lg:hidden ${focusRing}`}
             style={{ color: theme.text, outlineColor: theme.accent }}
           >
             <MenuIcon open={menuOpen} />
           </button>
 
-          <LanguageSwitcher className="hidden md:block" color={theme.textMuted} activeColor={theme.text} />
-
-          <nav className="hidden items-center gap-6 md:flex lg:gap-7" aria-label={ui.header.sectionsLabel}>
+          <nav className="hidden items-center gap-6 lg:flex xl:gap-7" aria-label={ui.header.sectionsLabel}>
             {HOME_SECTION_IDS.map((id) => (
               <a key={id} {...linkProps(id)} className={`shrink-0 rounded uppercase transition-colors ${navLinkClass} ${focusRing}`}>
                 {nav[id]}
@@ -161,7 +161,7 @@ export default function HomeNavbar({ onHome = true }) {
       {menuOpen && (
         <div
           id="home-mobile-nav"
-          className="border-t md:hidden"
+          className="border-t lg:hidden"
           style={{ borderColor: theme.navBorder }}
         >
           <nav aria-label={ui.header.sectionsLabel}>
@@ -175,7 +175,6 @@ export default function HomeNavbar({ onHome = true }) {
             ))}
           </ul>
           </nav>
-          <LanguageSwitcher className={`${pageShellClass} pb-3`} color={theme.textMuted} activeColor={theme.text} />
         </div>
       )}
     </header>

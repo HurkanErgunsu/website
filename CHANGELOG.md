@@ -1,9 +1,17 @@
 # Changelog
 
+## CV on request, equal project cards (2026-12-22)
+- The CV PDF is no longer published. "Request CV" opens a prefilled email; the file is kept in the git-ignored `private/` folder.
+- All project cards have the same height.
+- The job at Dunkin' Donuts ended in 10/2026.
+
+## Legal URLs and language menu (2026-12-22)
+- App legal pages live at the URLs the stores link to: `/apps/{glp1-tracker|water-tracker|planner|pdf-converter|bubble-level}/{privacy|terms}/` (English), `/de/apps/…` and `/tr/apps/…`. The short-lived `/{lang}/projects/{id}/{privacy|terms}/` URLs redirect there.
+- The language links are now one button that opens a menu, on every page and also in the mobile header.
+
 ## Pandi: GLP-1 Tracker App (2026-12-22)
 - Landing page, project card, screenshots and legal pages for Pandi in EN/DE/TR, from its App Store text. German and Turkish legal translations are REVIEW REQUIRED.
 - Privacy policy describes what the app really does: health data stays on the device, Mixpanel only after opt-in, RevenueCat for purchases.
-- `/apps/glp1-tracker/{privacy|terms}/` (linked from the store listings and the app) redirects to the Pandi legal pages.
 - An app with an empty `links.appStore` shows a "Coming soon" App Store badge.
 - Imprint and site privacy policy: address filled in, placeholders removed; house number still missing.
 

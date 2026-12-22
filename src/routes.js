@@ -4,7 +4,11 @@ import { DEFAULT_LANG, LANGS } from './i18n'
 export const releasedApps = Object.keys(APPS_DATA).filter((id) => APPS_DATA[id].status !== 'coming-soon')
 export const LEGAL_TYPES = ['privacy', 'terms']
 
-/** Language-neutral page keys; a page's URL is /{lang}{key}. */
+/** Name an app's legal URLs use where it differs from the app id: the store listings link to these, so never change them. */
+const LEGAL_SLUGS = { pandi: 'glp1-tracker', 'water-sync': 'water-tracker' }
+export const legalKey = (appId, type) => `/apps/${LEGAL_SLUGS[appId] ?? appId}/${type}/`
+
+/** Language-neutral page keys; pathInLang turns one into a URL. */
 export const PAGE_KEYS = ['/', '/projects/', ...releasedApps.map((id) => `/projects/${id}/`)]
 
 function viewFor(key) {
@@ -25,8 +29,9 @@ export function resolveRoute(pathname) {
   return ROUTES[path] ?? NOT_FOUND
 }
 
-/** URL of the same page in another language (falls back to that language's home). */
+/** URL of a page in a language (no key: that language's home). English app legal pages have no /en prefix. */
 export function pathInLang(key, lang) {
+  if (lang === DEFAULT_LANG && key?.startsWith('/apps/')) return key
   return `/${lang}${key ?? '/'}`
 }
 

@@ -12,7 +12,9 @@
     },
     "hero": {
       "tags": "Leidenschaftlich · Ergebnisorientiert · Innovativ",
-      "downloadCv": "Lebenslauf herunterladen",
+      "requestCv": "Lebenslauf anfragen",
+      "cvSubject": "Anfrage: Lebenslauf",
+      "cvBody": "Hallo Turan Hürkan,\n\nich möchte gern Ihren Lebenslauf erhalten.\n\nName:\nUnternehmen:\nPosition / Anlass:\n\nMit freundlichen Grüßen",
       "viewProjects": "Projekte ansehen"
     },
     "sections": {
@@ -117,7 +119,7 @@
         "id": "dunkin",
         "role": "Teammitglied – Barista / Verkauf",
         "company": "Dunkin' Donuts",
-        "period": "01/2025 — Heute",
+        "period": "01/2025 — 10/2026",
         "city": "Oberhausen",
         "country": "Deutschland",
         "employmentType": "Teilzeit",

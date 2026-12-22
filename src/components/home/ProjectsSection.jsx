@@ -46,7 +46,7 @@ export default function ProjectsSection({ asPage = false }) {
           </p>
         </m.div>
 
-        <div className="grid items-start gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+        <div className="grid auto-rows-fr gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {apps.map(([key, app]) => {
             const comingSoon = app.status === 'coming-soon'
             const Card = comingSoon ? m.article : m.a

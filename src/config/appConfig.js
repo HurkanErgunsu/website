@@ -5,7 +5,6 @@ export const PORTFOLIO = {
   name: "Turan Hürkan Ergünsu",
   shortName: "THE",
   portrait: "/img/portrait",
-  cvUrl: "/cv/turan-hurkan-ergunsu-cv.pdf",
   email: "hurkan.ergunsu@gmail.com",
   phone: "+49 176 21822471",
   links: {

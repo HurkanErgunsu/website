@@ -134,7 +134,7 @@ export default function HomeFooter() {
             ))}
           </div>
 
-          <LanguageSwitcher color={theme.footerText} activeColor={theme.text} />
+          <LanguageSwitcher color={theme.footerText} activeColor={theme.text} menuBg={theme.footerBg} up />
 
           <p className={contentDescriptionClass} style={{ color: theme.footerText }}>
             &copy; {year} {portfolio.name}. {ui.contact.rights}

@@ -197,28 +197,65 @@ a:hover {
 }
 
 .legal-langs {
-  display: flex;
-  gap: 0.25rem;
+  position: relative;
 }
 
-.legal-lang {
-  padding: 0.25rem 0.5rem;
-  border-radius: 0.375rem;
+.legal-langs summary {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  height: 2.5rem;
+  padding: 0 0.75rem;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 9999px;
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.06em;
-  color: #52525b; /* zinc-600, 7.7:1 — the old 70% opacity fell just under 4.5:1 */
+  color: #18181b;
+  cursor: pointer;
+  list-style: none;
+}
+
+.legal-langs summary::-webkit-details-marker {
+  display: none;
+}
+
+.legal-langs[open] svg {
+  transform: rotate(180deg);
+}
+
+.legal-langs ul {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 9rem;
+  margin: 0.5rem 0 0;
+  padding: 0.25rem;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 0.75rem;
+  background: #ffffff;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  list-style: none;
+}
+
+.legal-langs a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
   text-decoration: none;
 }
 
-.legal-lang:hover,
-.legal-lang[aria-current='page'] {
-  color: #18181b;
-  text-decoration: underline;
-  text-underline-offset: 4px;
+.legal-langs a:hover {
+  background: rgba(0, 0, 0, 0.05);
 }
 
-.legal-lang:focus-visible,
+.legal-langs a[aria-current='page'] {
+  font-weight: 700;
+}
+
+.legal-langs summary:focus-visible,
+.legal-langs a:focus-visible,
 .legal-back:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 2px;

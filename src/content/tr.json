@@ -12,7 +12,9 @@
     },
     "hero": {
       "tags": "Tutkulu · Sonuç odaklı · Yenilikçi",
-      "downloadCv": "CV'yi indir",
+      "requestCv": "CV talep et",
+      "cvSubject": "CV talebi",
+      "cvBody": "Merhaba Turan Hürkan,\n\nCV'nizi rica ediyorum.\n\nAd soyad:\nŞirket:\nPozisyon / talep nedeni:\n\nSaygılarımla",
       "viewProjects": "Projeleri gör"
     },
     "sections": {
@@ -117,7 +119,7 @@
         "id": "dunkin",
         "role": "Ekip Üyesi — Barista / Satış",
         "company": "Dunkin' Donuts",
-        "period": "01/2025 — Günümüz",
+        "period": "01/2025 — 10/2026",
         "city": "Oberhausen",
         "country": "Almanya",
         "employmentType": "Yarı zamanlı",

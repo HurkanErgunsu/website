@@ -2,6 +2,7 @@ import { m } from 'framer-motion'
 import { fadeInUp, staggerContainer, viewportOnce } from '../utils/motion'
 import { APP_SECTION_IDS, scrollToSection } from '../utils/scroll'
 import { fmt, formatDate, useContent } from '../i18n'
+import { legalKey, pathInLang } from '../routes'
 import LanguageSwitcher from './LanguageSwitcher'
 import { footerClass, footerContainerClass, footerDividerClass } from '../utils/layout'
 import { contentDescriptionClass } from '../utils/typography'
@@ -86,8 +87,8 @@ function FooterLink({ children, onClick, href }) {
 export default function Footer({ currentApp }) {
   const { links } = currentApp
   const { lang, ui, updated } = useContent()
-  const privacyUrl = `/${lang}/projects/${currentApp.id}/privacy/`
-  const termsUrl = `/${lang}/projects/${currentApp.id}/terms/`
+  const privacyUrl = pathInLang(legalKey(currentApp.id, 'privacy'), lang)
+  const termsUrl = pathInLang(legalKey(currentApp.id, 'terms'), lang)
   const year = new Date().getFullYear()
 
   return (
@@ -162,7 +163,7 @@ export default function Footer({ currentApp }) {
             </SocialIcon>
           </div>
 
-          <LanguageSwitcher color="#a1a1aa" activeColor="#ffffff" />
+          <LanguageSwitcher color="#a1a1aa" activeColor="#ffffff" menuBg={currentApp.theme.footerBg} up />
 
           <p className={`${contentDescriptionClass} text-zinc-400`}>
             &copy; {year} {currentApp.name}. {ui.contact.rights}
