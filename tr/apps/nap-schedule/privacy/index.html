@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Runs before first paint: colour mode, plus the two controls every page shares (theme button, menus).
+      // Plain script so the static legal pages work without the app bundle.
+      ;(function () {
+        var html = document.documentElement
+        var store = function (key, value) {
+          try {
+            if (value === undefined) return localStorage.getItem(key)
+            localStorage.setItem(key, value)
+          } catch (e) {}
+        }
+        var saved = store('theme')
+        var dark = matchMedia('(prefers-color-scheme: dark)').matches
+        html.dataset.theme = saved === 'light' || saved === 'dark' ? saved : dark ? 'dark' : 'light'
+        document.addEventListener('click', function (event) {
+          if (event.target.closest('[data-theme-toggle]')) {
+            html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark'
+            store('theme', html.dataset.theme)
+          }
+          var language = event.target.closest('[data-set-lang]')
+          if (language) store('lang', language.hreflang)
+          document.querySelectorAll('details[data-menu][open]').forEach(function (menu) {
+            if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false
+          })
+        })
+        document.addEventListener('keydown', function (event) {
+          if (event.key !== 'Escape') return
+          var menu = document.querySelector('details[data-menu][open]')
+          if (menu) {
+            menu.open = false
+            menu.firstElementChild.focus()
+          }
+        })
+      })()
+    </script>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <title>Gizlilik Politikası | KoalaNap: Şekerleme Alarmı</title>
+    <meta name="description" content="Turan Hürkan Ergünsu tarafından geliştirilen KoalaNap: Şekerleme Alarmı mobil uygulamasının gizlilik politikası.">
+    <link rel="canonical" href="https://ergunsu.com/tr/apps/nap-schedule/privacy/">
+    <link rel="alternate" hreflang="en" href="https://ergunsu.com/apps/nap-schedule/privacy/">
+    <link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/apps/nap-schedule/privacy/">
+    <link rel="alternate" hreflang="de" href="https://ergunsu.com/de/apps/nap-schedule/privacy/">
+    <link rel="alternate" hreflang="x-default" href="https://ergunsu.com/apps/nap-schedule/privacy/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Turan Hürkan Ergünsu">
+    <meta property="og:title" content="Gizlilik Politikası | KoalaNap: Şekerleme Alarmı">
+    <meta property="og:description" content="Turan Hürkan Ergünsu tarafından geliştirilen KoalaNap: Şekerleme Alarmı mobil uygulamasının gizlilik politikası.">
+    <meta property="og:url" content="https://ergunsu.com/tr/apps/nap-schedule/privacy/">
+    <meta property="og:image" content="https://ergunsu.com/og/nap-schedule.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Gizlilik Politikası | KoalaNap: Şekerleme Alarmı">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gizlilik Politikası | KoalaNap: Şekerleme Alarmı">
+    <meta name="twitter:description" content="Turan Hürkan Ergünsu tarafından geliştirilen KoalaNap: Şekerleme Alarmı mobil uygulamasının gizlilik politikası.">
+    <meta name="twitter:image" content="https://ergunsu.com/og/nap-schedule.png">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ergunsu.com/tr/apps/nap-schedule/privacy/#webpage","url":"https://ergunsu.com/tr/apps/nap-schedule/privacy/","name":"Gizlilik Politikası | KoalaNap: Şekerleme Alarmı","description":"Turan Hürkan Ergünsu tarafından geliştirilen KoalaNap: Şekerleme Alarmı mobil uygulamasının gizlilik politikası.","inLanguage":"tr","isPartOf":{"@id":"https://ergunsu.com/#website"},"dateModified":"2026-12-23","breadcrumb":{"@id":"https://ergunsu.com/tr/apps/nap-schedule/privacy/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://ergunsu.com/tr/apps/nap-schedule/privacy/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://ergunsu.com/tr/"},{"@type":"ListItem","position":2,"name":"KoalaNap","item":"https://ergunsu.com/tr/apps/nap-schedule/"},{"@type":"ListItem","position":3,"name":"Gizlilik Politikası | KoalaNap: Şekerleme Alarmı","item":"https://ergunsu.com/tr/apps/nap-schedule/privacy/"}]},{"@type":"WebSite","@id":"https://ergunsu.com/#website","url":"https://ergunsu.com/","name":"Turan Hürkan Ergünsu","inLanguage":["en","tr","de"],"publisher":{"@id":"https://ergunsu.com/#person"}}]}</script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DNRhZhh3.css">
+  </head>
+  <body>
+    <div id="root"><div class="app-scope" style="--ground:#2b3467;--ink-on-ground:#eeeaff;--accent-light:#4450a0;--accent-dark:#aab4ff"><header class="shell relative z-10 flex h-20 items-center justify-between gap-2"><a href="#main" class="sr-only z-30 rounded-full bg-ink px-5 py-3 font-semibold text-page focus:not-sr-only focus:absolute focus:top-3">İçeriğe geç</a><a href="/tr/" class="-ml-1 rounded-lg px-1 py-2 font-bold tracking-tight"><span class="hidden sm:inline">Turan Hürkan Ergünsu</span><span class="sm:hidden">Hürkan Ergünsu</span></a><div class="flex items-center"><nav aria-label="Ana menü" class="hidden md:block"><ul class="flex"><li><a href="/tr/#apps" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Uygulamalar</a></li><li><a href="/tr/#about" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Hakkımda</a></li><li><a href="/tr/#contact" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">İletişim</a></li></ul></nav><details data-menu="true" class="group relative"><summary class="flex h-11 items-center gap-1 rounded-full px-3 text-small font-semibold hover:bg-current/10"><span class="sr-only">Dil: </span>TR<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 transition-transform group-open:rotate-180"><path d="m6 9 6 6 6-6"></path></svg></summary><ul class="absolute top-full right-0 z-20 mt-2 min-w-40 rounded-field border border-line bg-page p-1.5 text-ink shadow-float"><li><a href="/apps/nap-schedule/privacy/" hrefLang="en" lang="en" data-set-lang="true" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">English</a></li><li><a href="/tr/apps/nap-schedule/privacy/" hrefLang="tr" lang="tr" data-set-lang="true" aria-current="page" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">Türkçe</a></li><li><a href="/de/apps/nap-schedule/privacy/" hrefLang="de" lang="de" data-set-lang="true" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">Deutsch</a></li></ul></details><button type="button" data-theme-toggle="true" aria-label="Açık ve koyu tema arasında geçiş yap" class="grid size-11 place-items-center rounded-full hover:bg-current/10 md:-mr-2.5"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 icon-moon"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 icon-sun"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg></button><details data-menu="true" class="relative -mr-2.5 md:hidden"><summary aria-label="Ana menü" class="grid size-11 place-items-center rounded-full"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><path d="M4 8h16M4 16h16"></path></svg></summary><ul class="absolute top-full right-0 z-20 mt-2 min-w-40 rounded-field border border-line bg-page p-1.5 text-ink shadow-float"><li><a href="/tr/#apps" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Uygulamalar</a></li><li><a href="/tr/#about" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Hakkımda</a></li><li><a href="/tr/#contact" class="block rounded-xl px-3 py-2.5 hover:bg-surface">İletişim</a></li></ul></details></div></header><main id="main" class="shell pt-8 pb-section"><nav aria-label="Sayfa konumu" class="text-small text-muted"><ol class="flex flex-wrap gap-2"><li><a href="/tr/" class="link">Ana sayfa</a> /</li><li><a href="/tr/apps/nap-schedule/" class="link">KoalaNap</a> /</li><li aria-current="page">Gizlilik Politikası</li></ol></nav><p class="mt-10 mb-5 text-small text-muted"><time dateTime="2026-12-23">Son güncelleme: 23 Aralık 2026</time></p><p class="mb-8 max-w-[46rem] rounded-field bg-surface p-5 text-small">Bu metin kolaylık sağlamak amacıyla sunulan bir çeviridir; herhangi bir farklılık durumunda İngilizce sürüm esas alınır.</p><article class="legal"><h1>Gizlilik Politikası</h1>
+    <p>Bu Gizlilik Politikası, mobil cihazlara yönelik KoalaNap: Power Nap Timer uygulaması ile Turan Hürkan Ergünsu tarafından işletilen ilgili tüm hizmetler (hep birlikte "Uygulama") için geçerlidir. Turan Hürkan Ergünsu bundan sonra "Hizmet Sağlayıcı" olarak anılacaktır.</p>
+
+<h2>Veri Sorumlusu Bilgileri</h2>
+    <p>Kişisel verilerinizin işlenmesinden Veri Sorumlusu sıfatıyla Turan Hürkan Ergünsu sorumludur.</p>
+    <ul>
+      <li>Ad: Turan Hürkan Ergünsu</li>
+      <li>Adres: Am Kläperberg, 30167 Hannover, Almanya</li>
+      <li>E-posta: ergunsu.apps@gmail.com</li>
+    </ul>
+    <p>Veri korumaya ilişkin sorularınız ve GDPR kapsamındaki haklarınızı kullanmak için lütfen yukarıdaki iletişim bilgileri üzerinden Veri Sorumlusu ile iletişime geçiniz.</p>
+
+<h2>Uygulama hangi bilgileri edinir ve bu bilgiler nasıl kullanılır?</h2>
+    <p>Hesap açmanız veya kaydolmanız gerekmez. Kaydettiğiniz her şey (uyku, şekerleme, kafein, enerji ve uyanma puanları) yalnızca Uygulamanın cihazınızdaki özel depolama alanında tutulur. Hizmet Sağlayıcının bu verileri alan bir sunucusu yoktur ve Hizmet Sağlayıcı bu verileri göremez. Bu veriler asla satılmaz ve reklam için kullanılmaz.</p>
+    <p>Hizmet Sağlayıcıya e-posta ile ulaşmanız halinde, iletinizdeki bilgiler size yanıt vermek için kullanılır.</p>
+
+<h2>Takvim erişimi</h2>
+    <p>Takvim çakışması kontrolünü açmanız halinde Uygulama, boş bir şekerleme aralığı bulmak için takvim etkinliklerinizin saatlerini cihazınızda okur. Takvim verileri Hizmet Sağlayıcıya veya üçüncü taraflara aktarılmaz.</p>
+
+<h2>Satın alımlar</h2>
+    <p>Satın alımlar ve abonelikler Apple veya Google tarafından yürütülür ve RevenueCat aracılığıyla yönetilir. RevenueCat, rastgele bir uygulama kullanıcı kimliği ile satın alma makbuzlarınızı alır; kaydettiğiniz verileri almaz.</p>
+
+<h2>Dışa aktarma ve yedekler</h2>
+    <p>Bir raporu veya dosyayı dışa aktardığınızda nereye gideceğini siz seçersiniz. Cihaz yedekleri (iCloud veya Google), cihaz ayarlarınıza bağlı olarak Uygulamanın verilerini içerebilir.</p>
+
+<h2>Kişisel verilerinizin işlenmesinin hukuki dayanağı</h2>
+    <p>GDPR'nin geçerli olduğu hallerde Hizmet Sağlayıcı, kişisel verilerinizi işlemek için aşağıdakiler dahil bir veya daha fazla hukuki dayanağa başvurur:</p>
+    <ul>
+      <li>Sözleşmenin ifası: Uygulamanın sunulması veya sizinle yapılan bir sözleşmenin yerine getirilmesi için gerekli olan işleme.</li>
+      <li>Açık rıza: pazarlama, analiz veya isteğe bağlı özellikler dahil olmak üzere işlemeye açıkça rıza gösterdiğiniz haller. Rızanızı istediğiniz zaman geri çekebilirsiniz; bu, geri çekme öncesinde yapılan işlemeyi etkilemez.</li>
+      <li>Meşru menfaatler: veri koruma haklarınızın veya temel özgürlüklerinizin ağır basmaması kaydıyla, ağ ve bilgi güvenliğinin sağlanması ya da dolandırıcılığın ve kötüye kullanımın önlenmesi gibi Hizmet Sağlayıcının belirli meşru menfaatleri için işlemenin gerekli olduğu haller.</li>
+      <li>Yasal yükümlülük: yasalara veya resmi makam taleplerine uyulması.</li>
+    </ul>
+
+<h2>Çerezler ve benzer teknolojiler</h2>
+    <p>Uygulama veya Uygulamanın üçüncü taraf SDK'ları; işlevselliği, analizi ve hizmet sunumunu desteklemek için çerezler, SDK'lar, pikseller ve benzer teknolojiler kullanabilir. Yasaların gerektirdiği hallerde Hizmet Sağlayıcı, zorunlu olmayan izleme teknolojilerini kullanmadan önce rızanızı alacaktır.</p>
+
+<h2>Otomatik karar verme ve profil oluşturma</h2>
+    <p>Uygulamanın, sizinle ilgili hukuki sonuçlar doğuran veya sizi benzer şekilde önemli ölçüde etkileyen, profil oluşturma dahil otomatik karar verme yöntemleri kullanması halinde, kararın bir insan tarafından incelenmesini talep etme, görüşünüzü ifade etme ve karara itiraz etme hakkına sahipsiniz. Yasaların gerektirdiği hallerde, kullanılan mantığa ve bu işlemenin olası sonuçlarına ilişkin bilgi verilecektir.</p>
+
+<h2>Uygulama hangi bilgileri otomatik olarak toplar?</h2>
+    <p>Kullanım istatistikleri, siz açmadıkça kapalıdır. Uygulama, yalnızca onay vermeniz halinde Mixpanel ile "şekerleme başladı" veya "mod açıldı" gibi az sayıda olay kaydeder. Olaylar bu kuruluma ait rastgele bir kimlikle ilişkilendirilir; bu nedenle anonim değil, takma adlıdır (psödonim). Uyunan dakika, kafein miktarı veya enerji puanı gibi kaydettiğiniz değerleri hiçbir zaman içermez. Reklam kimliği kullanılmaz ve uygulamalar arası izleme yapılmaz.</p>
+    <p>Onayınızı istediğiniz zaman Uygulamanın ayarlarından geri çekebilirsiniz.</p>
+    <p>Uygulama Mixpanel veya RevenueCat ile bağlantı kurduğunda, her internet bağlantısında olduğu gibi IP adresiniz gibi teknik veriler iletilir.</p>
+
+<h2>Uygulama, cihazın gerçek zamanlı ve kesin konum bilgisini topluyor mu?</h2>
+    <p>Bu Uygulama, mobil cihazınızın konumuna ilişkin kesin bilgi toplamaz.</p>
+
+<h2>Uygulama Yapay Zekâ (YZ) teknolojileri kullanıyor mu?</h2>
+    <p>Uygulama, verilerinizi işlemek veya özellik sunmak için Yapay Zekâ (YZ) teknolojileri kullanmaz.</p>
+
+<h2>Uygulama tarafından edinilen bilgileri üçüncü taraflar görebilir ve/veya bunlara erişebilir mi?</h2>
+    <p>Kaydettiğiniz veriler üçüncü taraflara aktarılmaz. RevenueCat yukarıda açıklanan satın alma verilerini, Mixpanel ise yalnızca onay vermeniz halinde kullanım istatistiklerini alır. Hizmet Sağlayıcı bu bilgileri yalnızca bu gizlilik beyanında açıklanan şekillerde paylaşabilir.</p>
+
+<h2>Uluslararası Veri Aktarımları</h2>
+    <p>Hizmet Sağlayıcı veya üçüncü taraf hizmet sağlayıcıları, kişisel verileri Avrupa Ekonomik Alanı (AEA) dışına aktarabilir. Bu tür aktarımlarda Hizmet Sağlayıcı, GDPR'nin V. Bölümünün gerektirdiği uygun bir aktarım mekanizması kullanacaktır.</p>
+    <ul>
+      <li>Avrupa Komisyonunun yeterlilik kararları</li>
+      <li>Avrupa Komisyonu tarafından onaylanan Standart Sözleşme Maddeleri (SCC'ler)</li>
+      <li>Yasaların izin verdiği hallerde rıza dahil olmak üzere, GDPR'nin V. Bölümü kapsamında tanınan diğer güvenceler veya istisnalar</li>
+    </ul>
+    <p>AEA dışındaki ülkeler, AEA ile aynı düzeyde veri koruması sağlamayabilir. Yasaların gerektirdiği hallerde Hizmet Sağlayıcı uygun güvenceleri uygulayacak ve aktarım için gereken rızayı alacaktır.</p>
+    <p>Uygulamanın, verilerin işlenmesine ilişkin kendi Gizlilik Politikaları bulunan üçüncü taraf hizmetlerden yararlandığını lütfen unutmayınız. Uygulama tarafından kullanılan üçüncü taraf hizmet sağlayıcıların Gizlilik Politikalarına ait bağlantılar aşağıda yer almaktadır:</p>
+    <ul>
+      <li><a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Mixpanel</a></li>
+      <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat</a></li>
+    </ul>
+    <p>Hizmet Sağlayıcı, Kullanıcı Tarafından Sağlanan ve Otomatik Olarak Toplanan Bilgileri aşağıdaki durumlarda açıklayabilir:</p>
+    <ul>
+      <li>mahkeme celbine veya benzeri bir hukuki sürece uyulması gibi, kanunen gerekli olduğu hallerde;</li>
+      <li>açıklamanın kendi haklarını korumak, sizin veya başkalarının güvenliğini korumak, dolandırıcılığı soruşturmak ya da bir resmi makam talebine yanıt vermek için gerekli olduğuna iyi niyetle inandığında;</li>
+      <li>kendi adına çalışan, kendilerine açıklanan bilgileri bağımsız olarak kullanmayan ve bu gizlilik beyanında belirtilen kurallara uymayı kabul etmiş güvenilir hizmet sağlayıcılarıyla.</li>
+    </ul>
+    <p>GDPR'nin geçerli olduğu hallerde Hizmet Sağlayıcı, kendi adına kişisel veri işleyen üçüncü taraf hizmet sağlayıcılarla GDPR'nin 28. maddesinin gerektirdiği şekilde Veri İşleme Sözleşmeleri (DPA) yapar. Bu sözleşmeler, söz konusu hizmet sağlayıcılara bu Gizlilik Politikasında açıklananlarla aynı veri koruma yükümlülüklerini getirir.</p>
+
+<h2>Veri toplanmasını durdurma haklarım nelerdir?</h2>
+    <p>Kullanım istatistiklerini istediğiniz zaman Uygulamanın ayarlarından kapatabilir veya Uygulamayı kaldırarak tüm veri toplamayı durdurabilirsiniz. Bu, Hizmet Sağlayıcıya veya üçüncü taraflara daha önce aktarılmış bilgileri otomatik olarak silmez.</p>
+    <p>Kişisel verilerinizin silinmesini talep etmek, rızanızı geri çekmek veya haklarınızdan herhangi birini kullanmak için ergunsu.apps@gmail.com adresinden Hizmet Sağlayıcı ile iletişime geçiniz.</p>
+
+<h2>Veri saklama politikası nedir ve bilgilerinizi nasıl yönetebilirsiniz?</h2>
+    <p>Hizmet Sağlayıcı, kişisel verileri belirtilen amaçlar için gerekli olduğu sürece saklar:</p>
+    <ul>
+      <li>Uygulamaya kaydettiğiniz veriler: siz silene veya Uygulamayı kaldırana kadar cihazınızda kalır</li>
+      <li>Otomatik Olarak Toplanan Veriler: yasal uyum veya güvenlik amaçlarıyla daha uzun süre saklanması gerekmedikçe, toplandığı tarihten itibaren 24 aya kadar saklanır</li>
+      <li>Toplulaştırılmış ve Anonimleştirilmiş Veriler: artık kimliğinizi belirlemediği için süresiz olarak saklanır</li>
+      <li>Yasal uyum için gereken veriler: yürürlükteki mevzuatın gerektirdiği süre boyunca saklanır</li>
+    </ul>
+    <p>Yasaların saklanmasını gerektirdiği haller dışında, kişisel verilerinizin silinmesini istediğiniz zaman talep etme hakkına sahipsiniz. Bunun için lütfen ergunsu.apps@gmail.com adresinden Hizmet Sağlayıcı ile iletişime geçiniz; talebinize yürürlükteki mevzuatın gerektirdiği süre içinde yanıt verilecektir.</p>
+
+<h2>Verilerin Silinmesi</h2>
+    <p>Uygulamanın ayarlarındaki silme işlevi, Uygulamanın cihazınızda sakladığı her şeyi kalıcı olarak siler; Uygulamayı kaldırmak da bu verileri siler. Kullanım istatistikleri veya e-postalar gibi diğer kişisel verilerin silinmesini ergunsu.apps@gmail.com adresinden Hizmet Sağlayıcı ile iletişime geçerek talep edebilirsiniz. Hizmet Sağlayıcı, talebinizi yürürlükteki mevzuatın gerektirdiği süreler içinde işleme alacaktır.</p>
+    <p>Kimliğiniz doğrulandıktan sonra Hizmet Sağlayıcı, yasal uyum veya meşru ticari amaçlar için saklanması gereken haller dışında, kişisel verilerinizi sistemlerinden silecektir.</p>
+
+<h2>Uygulama çocukların gizliliğini nasıl ele alır?</h2>
+    <p>Uygulama, 16 yaşın altındaki veya yürürlükteki mevzuatta daha yüksek bir dijital rıza yaşı belirlenmişse bu yaşın altındaki çocuklara yönelik değildir. Hizmet Sağlayıcı, çocuklardan bilerek veri talep etmez ve Uygulamayı onlara pazarlamaz.</p>
+    <p>Yürürlükteki mevzuat uyarınca ebeveyn veya vasi onayının gerekli olduğu hallerde Uygulama, bu onay olmadan kullanılmak üzere tasarlanmamıştır. Hizmet Sağlayıcı, 16 yaşın altındaki veya yürürlükteki mevzuatta daha yüksek bir dijital rıza yaşı belirlenmişse bu yaşın altındaki çocuklardan, yürürlükteki mevzuata aykırı olarak bilerek kişisel olarak tanımlanabilir bilgi toplamaz. Hizmet Sağlayıcının bir çocuğun kişisel bilgi sağladığını tespit etmesi halinde, bu bilgiler derhal sunuculardan silinecektir. Ebeveyn veya vasi iseniz ve çocuğunuzun Hizmet Sağlayıcıya kişisel bilgi sağladığından haberdarsanız, gerekli işlemlerin yapılabilmesi için lütfen Hizmet Sağlayıcı ile (ergunsu.apps@gmail.com) iletişime geçiniz.</p>
+
+<h2>Bilgileriniz nasıl güvende tutulur?</h2>
+    <p>Hizmet Sağlayıcı, bilgilerinizin gizliliğini korumayı taahhüt eder. Hizmet Sağlayıcı, işlediği ve muhafaza ettiği bilgileri korumak için fiziksel, elektronik ve usule ilişkin güvenlik önlemleri uygular. Örneğin erişim, Uygulamayı işletmek, geliştirmek veya iyileştirmek için bu bilgileri bilmesi gereken yetkili çalışanlar ve yüklenicilerle sınırlıdır. Bununla birlikte hiçbir güvenlik sistemi olası tüm güvenlik ihlallerini önleyemez.</p>
+
+<h2>Veri İhlali Bildirimi</h2>
+    <p>Haklarınız ve özgürlükleriniz açısından risk oluşturan bir kişisel veri ihlali halinde Hizmet Sağlayıcı, yürürlükteki mevzuatın gerektirdiği şekilde, ihlalden haberdar olduktan sonra 72 saat içinde ilgili denetim makamına bildirimde bulunacaktır. İhlalin haklarınız ve özgürlükleriniz açısından yüksek risk doğurmasının muhtemel olduğu hallerde Hizmet Sağlayıcı; ihlalin niteliği, etkilenen veri kategorileri ve ihlali gidermek için alınan veya önerilen önlemler hakkında bilgi vererek size de gecikmeksizin bildirimde bulunacaktır.</p>
+
+<h2>Bu Gizlilik Politikasındaki değişikliklerden nasıl haberdar olacaksınız?</h2>
+    <p>Hizmet Sağlayıcı bu Gizlilik Politikasını zaman zaman güncelleyebilir. Hizmet Sağlayıcı, önemli değişiklikleri güncellenmiş Gizlilik Politikasını yürürlük tarihiyle birlikte yayımlayarak size bildirecektir. Yasaların gerektirdiği hallerde Hizmet Sağlayıcı, önemli değişiklikler yürürlüğe girmeden önce rızanızı isteyecektir.</p>
+    <p>Bu Gizlilik Politikasının önceki sürümleri saklanacak ve ergunsu.apps@gmail.com adresinden Hizmet Sağlayıcı ile iletişime geçilerek talep edilmesi halinde erişime sunulacaktır.</p>
+    <p>Bu Gizlilik Politikası 23.12.2026 tarihinden itibaren geçerlidir.</p>
+
+<h2>GDPR kapsamındaki veri koruma haklarınız nelerdir?</h2>
+    <p>GDPR kapsamında aşağıdaki haklara sahipsiniz:</p>
+    <ul>
+      <li>Erişim Hakkı: Kişisel verilerinize erişim talep edebilirsiniz.</li>
+      <li>Düzeltme Hakkı: Yanlış verilerin düzeltilmesini talep edebilirsiniz.</li>
+      <li>Silme Hakkı: Kişisel verilerinizin silinmesini talep edebilirsiniz ("unutulma hakkı").</li>
+      <li>İşlemeyi Kısıtlama Hakkı: Veri Sorumlusunun verilerinizi kullanımını sınırlamasını talep edebilirsiniz.</li>
+      <li>Veri Taşınabilirliği Hakkı: Verilerinizin yapılandırılmış, yaygın olarak kullanılan ve makine tarafından okunabilir bir biçimde kopyasını talep edebilirsiniz.</li>
+      <li>İtiraz Hakkı: Meşru menfaatlere dayalı işlemeye itiraz edebilirsiniz. Doğrudan pazarlama amaçlı işlemeye her zaman itiraz etme konusunda mutlak bir hakka sahipsiniz.</li>
+      <li>Rızayı Geri Çekme Hakkı: İşlemenin rızanıza dayandığı hallerde rızanızı istediğiniz zaman geri çekebilirsiniz. Bunun için Uygulamanın ayarlarındaki tercihleri değiştirmeniz veya Veri Sorumlusu ile iletişime geçmeniz yeterlidir.</li>
+      <li>Otomatik Karar Vermeye İlişkin Haklar: Sizi etkileyen otomatik kararlarla ilgili haklara sahipsiniz.</li>
+    </ul>
+    <p>Veri koruma haklarınızın ihlal edildiğini düşünüyorsanız, yerel Veri Koruma Makamınıza şikâyette bulunma hakkına sahipsiniz. Her ülkenin Veri Koruma Makamının iletişim bilgilerine şu adresten ulaşabilirsiniz: <a href="https://edpb.ec.europa.eu/about-edpb/members_en" target="_blank" rel="noopener noreferrer">https://edpb.ec.europa.eu/about-edpb/members_en</a></p>
+    <p>Birleşik Krallık'ta bulunuyorsanız Information Commissioner's Office ile iletişime geçebilirsiniz: <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer">https://ico.org.uk</a></p>
+
+<h2>Kaliforniya gizlilik haklarınız nelerdir (CCPA/CPRA)?</h2>
+    <p>Kaliforniya'da ikamet ediyorsanız, Kaliforniya Tüketici Gizliliği Yasası (CCPA) ve Kaliforniya Gizlilik Hakları Yasası (CPRA) kişisel bilgilerinizle ilgili olarak size ek haklar tanır:</p>
+    <ul>
+      <li>Bilme Hakkı: Hizmet Sağlayıcının hakkınızda topladığı kişisel bilgilerin kategorilerinin ve belirli parçalarının açıklanmasını talep edebilirsiniz.</li>
+      <li>Silme Hakkı: Belirli istisnalar saklı kalmak kaydıyla, Hizmet Sağlayıcının sizden topladığı kişisel bilgilerin silinmesini talep edebilirsiniz.</li>
+      <li>Düzeltme Hakkı: Yanlış kişisel bilgilerin düzeltilmesini talep edebilirsiniz.</li>
+      <li>Kapsam Dışında Kalma Hakkı: Kişisel bilgilerinizin satılmasını veya bağlamlar arası davranışsal reklamcılık amacıyla paylaşılmasını reddedebilirsiniz.</li>
+      <li>Hassas Kişisel Bilgilerin Kullanımını Sınırlama Hakkı: Hassas kişisel bilgilerinizin kullanımını temel amaçlarla sınırlayabilirsiniz.</li>
+      <li>Ayrımcılığa Uğramama Hakkı: Hizmet Sağlayıcı, CCPA/CPRA haklarınızı kullanmanız nedeniyle size karşı ayrımcılık yapmaz.</li>
+    </ul>
+    <p>Bu haklardan herhangi birini kullanmak için lütfen ergunsu.apps@gmail.com adresinden Hizmet Sağlayıcı ile iletişime geçiniz. Hizmet Sağlayıcı, talebinizi sağladığınız bilgileri kullanarak doğrulayacak ve yasaların gerektirdiği süreler içinde yanıt verecektir. Sizin adınıza talepte bulunması için yetkili bir temsilci atayabilirsiniz.</p>
+
+<h2>Rızanızı nasıl verirsiniz?</h2>
+    <p>İşlemenin rızaya dayandığı hallerde rızanızı, ilgili özelliği veya işlemi açıkça onaylayarak verirsiniz. Rızanızı istediğiniz zaman geri çekebilirsiniz; bu, geri çekme öncesinde yapılan işlemeyi etkilemez. Sözleşmenin ifası, meşru menfaatler veya yasal yükümlülükler dahil diğer hukuki dayanaklara dayalı işleme, yukarıda açıklandığı şekilde yürütülür.</p>
+
+<h2>Veri Sorumlusu ile nasıl iletişime geçebilirsiniz?</h2>
+    <p>Uygulamayı kullanırken gizlilikle ilgili herhangi bir sorunuz veya izlenen uygulamalar hakkında sorularınız varsa, lütfen ergunsu.apps@gmail.com adresi üzerinden e-posta yoluyla Hizmet Sağlayıcı ile iletişime geçiniz.</p>
+    <p>Kişisel verilerinizin silinmesini talep etmek veya haklarınızdan herhangi birini kullanmak için yukarıda verilen bilgiler üzerinden Hizmet Sağlayıcı ile iletişime geçiniz. Hizmet Sağlayıcı, talebinizi aldıktan sonra bir ay içinde yanıt verecektir; bu süre, taleplerin karmaşıklığı veya sayısı nedeniyle gerekli olması halinde, yürürlükteki mevzuatın izin verdiği şekilde iki aya kadar uzatılabilir.</p></article><ul class="mt-14 flex flex-wrap gap-x-8 gap-y-3 font-semibold text-accent"><li><a href="/tr/apps/nap-schedule/terms/" class="link">Kullanım Koşulları</a></li><li><a href="/tr/apps/nap-schedule/support/" class="link">Destek</a></li></ul></main><footer class="border-t border-line text-small"><div class="shell grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-4"><div><h2 class="font-semibold">KoalaNap</h2><ul class="mt-3 text-muted"><li><a href="/tr/apps/nap-schedule/support/" class="inline-block py-1.5 hover:text-ink hover:underline">Destek</a></li><li><a href="/tr/apps/nap-schedule/privacy/" class="inline-block py-1.5 hover:text-ink hover:underline">Gizlilik</a></li><li><a href="/tr/apps/nap-schedule/terms/" class="inline-block py-1.5 hover:text-ink hover:underline">Koşullar</a></li></ul></div><div><h2 class="font-semibold">Uygulamalar</h2><ul class="mt-3 text-muted"><li><a href="/tr/apps/planner/" class="inline-block py-1.5 hover:text-ink hover:underline">Planly</a></li><li><a href="/tr/apps/pdf-converter/" class="inline-block py-1.5 hover:text-ink hover:underline">File2PDF</a></li><li><a href="/tr/apps/bubble-level/" class="inline-block py-1.5 hover:text-ink hover:underline">Bubble Level</a></li><li><a href="/tr/apps/glp1-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">Pandi</a></li><li><a href="/tr/apps/nap-schedule/" class="inline-block py-1.5 hover:text-ink hover:underline">KoalaNap</a></li><li><a href="/tr/apps/strength-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">Strength Tracker</a></li><li><a href="/tr/apps/water-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">WaterSync</a></li></ul></div><div><h2 class="font-semibold">Diğer yerler</h2><ul class="mt-3 text-muted"><li><a href="https://x.com/hurkanergunsu" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">X</a></li><li><a href="https://github.com/HurkanErgunsu" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">GitHub</a></li><li><a href="https://de.linkedin.com/in/turan-h%C3%BCrkan-erg%C3%BCnsu-8b293a252" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">LinkedIn</a></li><li><a href="https://www.instagram.com/hurkanergunsu/" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">Instagram</a></li><li><a href="https://apps.apple.com/us/developer/turan-hurkan-ergunsu/id1842106410" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">App Store</a></li></ul></div><div><h2 class="font-semibold">Yasal</h2><ul class="mt-3 text-muted"><li><a href="/tr/imprint/" class="inline-block py-1.5 hover:text-ink hover:underline">Yasal Bildirim</a></li><li><a href="/tr/privacy/" class="inline-block py-1.5 hover:text-ink hover:underline">Gizlilik</a></li></ul></div></div><p class="shell pb-10 text-muted">© Turan Hürkan Ergünsu. Tüm hakları saklıdır.</p></footer></div></div>
+  </body>
+</html>

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <title>Redirecting…</title>
 <link rel="canonical" href="https://ergunsu.com/en/">
-<script>var a=new URLSearchParams(location.search).get('app');var al={"water-tracker":"water-sync"};var pages=["/en/projects/bubble-level/","/en/projects/pdf-converter/","/en/projects/planner/","/en/projects/pandi/"];var langs=["en","de","tr"];
-if(a){a=al[a]||a;var p='/en/projects/'+a+'/';location.replace(pages.indexOf(p)>-1?p:'/en/projects/')}else{var l=null;try{l=localStorage.getItem('lang')}catch(e){}location.replace('/'+(langs.indexOf(l)>-1?l:'en')+'/'+location.hash)}</script>
+<script>var a=new URLSearchParams(location.search).get('app');a={"pandi":"glp1-tracker","water-sync":"water-tracker"}[a]||a;
+if(a){location.replace(["planner","pdf-converter","bubble-level","glp1-tracker","nap-schedule","strength-tracker","water-tracker"].indexOf(a)>-1?'/apps/'+a+'/':'/en/#apps')}else{var l=null;try{l=localStorage.getItem('lang')}catch(e){}location.replace('/'+(["en","tr","de"].indexOf(l)>-1?l:'en')+'/'+location.hash)}</script>
 <meta http-equiv="refresh" content="0; url=/en/">
 </head>
 <body>

@@ -2,47 +2,64 @@
 
 > Turan Hürkan Ergünsu is a Technical Computer Science student at Leibniz University Hannover, based in Hannover, Germany, who builds and publishes iOS and Android apps.
 
-The site is available in English, German and Turkish; every page exists under /en/, /de/ and /tr/ (English app legal pages: /apps/). Contact: hurkan.ergunsu@gmail.com.
+The site is available in English, German and Turkish. App pages are at /apps/{app}/ in English and under /de/apps/ and /tr/apps/ otherwise. Contact: hurkan.ergunsu@gmail.com.
 
 ## English
 
-- [Home / CV](https://ergunsu.com/en/): Turan Hürkan Ergünsu — Technical Computer Science student at Leibniz University Hannover and indie developer of iOS and Android apps.
-- [Projects](https://ergunsu.com/en/projects/): Indie iOS and Android apps by Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF and Planly, with Pandi and WaterSync coming soon.
-- [Precise Bubble Level](https://ergunsu.com/en/projects/bubble-level/): 4 leveling modes, real-time precision & haptic feedback — 100% offline.
-- [File2PDF: PDF Converter](https://ergunsu.com/en/projects/pdf-converter/): Turn photos and documents into PDFs — camera, gallery, Word, Excel & more. Processed on your device.
-- [Planly: Cute Daily Planner](https://ergunsu.com/en/projects/planner/): A cute daily planner for your routines, habits and to-do list — with Hazel, a little squirrel who cheers you on.
-- [Pandi: GLP-1 Tracker App](https://ergunsu.com/en/projects/pandi/): Log a dose in two taps, see your estimated medication level and bring a clear summary to your next appointment. Your health data stays on your device.
-
-## Deutsch (German)
-
-- [Startseite / CV](https://ergunsu.com/de/): Turan Hürkan Ergünsu – Student der Technischen Informatik an der Leibniz Universität Hannover und Entwickler eigener iOS- und Android-Apps.
-- [Projekte](https://ergunsu.com/de/projects/): Indie-Apps für iOS und Android von Turan Hürkan Ergünsu: Precise Bubble Level, File2PDF und Planly – Pandi und WaterSync folgen bald.
-- [Precise Bubble Level](https://ergunsu.com/de/projects/bubble-level/): 4 Messmodi, Präzision in Echtzeit & haptisches Feedback – 100 % offline.
-- [File2PDF: PDF Converter](https://ergunsu.com/de/projects/pdf-converter/): Mach aus Fotos und Dokumenten PDFs – per Kamera, aus der Galerie, aus Word, Excel & mehr. Verarbeitet direkt auf deinem Gerät.
-- [Planly: Cute Daily Planner](https://ergunsu.com/de/projects/planner/): Ein süßer Tagesplaner für Routinen, Gewohnheiten und To-dos – mit Hazel, dem kleinen Eichhörnchen, das dich anfeuert.
-- [Pandi: GLP-1 Tracker App](https://ergunsu.com/de/projects/pandi/): Dosis mit zwei Tipps eintragen, geschätzten Medikamentenspiegel sehen, klare Übersicht zum Termin mitbringen. Gesundheitsdaten bleiben auf dem Gerät.
+- [Home](https://ergunsu.com/en/): Turan Hürkan Ergünsu, independent mobile app developer in Hannover: Planly, File2PDF, Precise Bubble Level and more apps for iOS and Android.
+- [Planly: Cute Daily Planner](https://ergunsu.com/apps/planner/): A cute daily planner for your routines, habits and to-do list, with Hazel the squirrel cheering you on.
+- [File2PDF: PDF Converter](https://ergunsu.com/apps/pdf-converter/): Convert photos, scans, Word and Excel to PDF in seconds, 100% offline. Your files never leave your phone.
+- [Precise Bubble Level](https://ergunsu.com/apps/bubble-level/): A precise spirit level in your pocket: four modes, real-time readings and a gentle buzz when it is level. Works offline.
+- [Pandi: GLP-1 Tracker App](https://ergunsu.com/apps/glp1-tracker/): Log a dose in two taps, see your estimated medication level and bring a clear summary to your next appointment. Your health data stays on your device. (Coming soon)
+- [KoalaNap: Power Nap Timer](https://ergunsu.com/apps/nap-schedule/): KoalaNap finds your best nap window, wakes you gently and keeps an eye on your caffeine. Your entries stay on your phone. (Coming soon)
+- [Strength Tracker](https://ergunsu.com/apps/strength-tracker/): A strength log that suggests your next set, shows which muscles have recovered and does the plate math for you. (Coming soon)
+- [WaterSync: Water Tracker](https://ergunsu.com/apps/water-tracker/): A smart water tracker that follows your day: drinking windows set around when you wake up and go to sleep. (Coming soon)
 
 ## Türkçe (Turkish)
 
-- [Ana Sayfa / CV](https://ergunsu.com/tr/): Turan Hürkan Ergünsu – Leibniz Universität Hannover'da Teknik Bilgisayar Bilimleri öğrencisi, iOS ve Android uygulamaları geliştiren bağımsız geliştirici.
-- [Projeler](https://ergunsu.com/tr/projects/): Turan Hürkan Ergünsu'nun iOS ve Android uygulamaları: Precise Bubble Level, File2PDF ve Planly – Pandi ve WaterSync yakında geliyor.
-- [Precise Bubble Level](https://ergunsu.com/tr/projects/bubble-level/): 4 ölçüm modu, gerçek zamanlı hassasiyet ve dokunsal geri bildirim — %100 çevrimdışı.
-- [File2PDF: PDF Converter](https://ergunsu.com/tr/projects/pdf-converter/): Fotoğrafları ve belgeleri PDF'e dönüştür — kamera, galeri, Word, Excel ve daha fazlası. Tümü cihazında işlenir.
-- [Planly: Cute Daily Planner](https://ergunsu.com/tr/projects/planner/): Rutinlerin, alışkanlıkların ve yapılacakların için sevimli bir günlük planlayıcı — sana destek olan minik sincap Hazel ile.
-- [Pandi: GLP-1 Tracker App](https://ergunsu.com/tr/projects/pandi/): Dozunu iki dokunuşla kaydet, tahmini ilaç seviyeni gör ve bir sonraki randevuna net bir özetle git. Sağlık verilerin cihazında kalır.
+- [Ana sayfa](https://ergunsu.com/tr/): Turan Hürkan Ergünsu, Hannover'da bağımsız mobil uygulama geliştiricisi: iOS ve Android için Planly, File2PDF, Precise Bubble Level ve daha fazlası.
+- [Planly: Cute Daily Planner](https://ergunsu.com/tr/apps/planner/): Rutinlerin, alışkanlıkların ve yapılacakların için sevimli bir planlayıcı. Sincap Hazel hep yanında.
+- [File2PDF: PDF Converter](https://ergunsu.com/tr/apps/pdf-converter/): Fotoğrafları, taramaları, Word ve Excel dosyalarını saniyeler içinde PDF yap. %100 çevrimdışı, dosyaların telefonundan çıkmaz.
+- [Precise Bubble Level](https://ergunsu.com/tr/apps/bubble-level/): Cebinde hassas bir su terazisi: dört mod, anlık ölçüm ve tam düzlükte hafif bir titreşim. Çevrimdışı çalışır.
+- [Pandi: GLP-1 Tracker App](https://ergunsu.com/tr/apps/glp1-tracker/): Dozunu iki dokunuşla kaydet, tahmini ilaç seviyeni gör ve bir sonraki randevuna net bir özetle git. Sağlık verilerin cihazında kalır. (Çok yakında)
+- [KoalaNap: Şekerleme Alarmı](https://ergunsu.com/tr/apps/nap-schedule/): KoalaNap en iyi şekerleme aralığını bulur, seni nazikçe uyandırır ve kafeinini takip eder. Kayıtların telefonunda kalır. (Çok yakında)
+- [Strength Tracker](https://ergunsu.com/tr/apps/strength-tracker/): Sıradaki setini öneren, hangi kaslarının toparlandığını gösteren ve plaka hesabını senin yerine yapan antrenman günlüğü. (Çok yakında)
+- [WaterSync: Water Tracker](https://ergunsu.com/tr/apps/water-tracker/): Gününü takip eden akıllı su takibi: uyandığın ve uyuduğun saate göre belirlenen içme aralıkları. (Çok yakında)
+
+## Deutsch (German)
+
+- [Startseite](https://ergunsu.com/de/): Turan Hürkan Ergünsu, unabhängiger App-Entwickler in Hannover: Planly, File2PDF, Precise Bubble Level und weitere Apps für iOS und Android.
+- [Planly: Cute Daily Planner](https://ergunsu.com/de/apps/planner/): Ein süßer Tagesplaner für Routinen, Gewohnheiten und To-dos. Eichhörnchen Hazel feuert dich an.
+- [File2PDF: PDF Converter](https://ergunsu.com/de/apps/pdf-converter/): Mach Fotos, Scans, Word und Excel in Sekunden zu PDFs. 100 % offline, deine Dateien verlassen nie dein Handy.
+- [Precise Bubble Level](https://ergunsu.com/de/apps/bubble-level/): Eine präzise Wasserwaage für die Hosentasche: vier Modi, Echtzeitwerte und ein sanftes Vibrieren im Lot. Offline.
+- [Pandi: GLP-1 Tracker App](https://ergunsu.com/de/apps/glp1-tracker/): Dosis mit zwei Tipps eintragen, geschätzten Medikamentenspiegel sehen, klare Übersicht zum Termin mitbringen. Gesundheitsdaten bleiben auf dem Gerät. (Demnächst)
+- [KoalaNap: Powernap-Timer](https://ergunsu.com/de/apps/nap-schedule/): KoalaNap findet dein bestes Nap-Zeitfenster, weckt dich sanft und behält dein Koffein im Blick. Einträge bleiben auf dem Handy. (Demnächst)
+- [Strength Tracker](https://ergunsu.com/de/apps/strength-tracker/): Ein Trainingstagebuch, das deinen nächsten Satz vorschlägt, erholte Muskeln zeigt und die Scheiben für dich ausrechnet. (Demnächst)
+- [WaterSync: Water Tracker](https://ergunsu.com/de/apps/water-tracker/): Ein smarter Wasser-Tracker, der deinem Tag folgt: Trinkfenster passend zu Aufstehen und Schlafengehen. (Demnächst)
 
 ## Optional
 
 - [Full text of the English site](https://ergunsu.com/llms-full.txt): CV, every app page and FAQ as plain text
 - [Legal Notice](https://ergunsu.com/de/imprint/): provider and contact details (German original)
 - [Privacy Policy (website)](https://ergunsu.com/de/privacy/): how this website handles personal data (German original)
-- [Precise Bubble Level — Privacy Policy](https://ergunsu.com/apps/bubble-level/privacy/)
-- [Precise Bubble Level — Terms & Conditions](https://ergunsu.com/apps/bubble-level/terms/)
-- [File2PDF: PDF Converter — Privacy Policy](https://ergunsu.com/apps/pdf-converter/privacy/)
-- [File2PDF: PDF Converter — Terms & Conditions](https://ergunsu.com/apps/pdf-converter/terms/)
-- [Planly: Cute Daily Planner — Privacy Policy](https://ergunsu.com/apps/planner/privacy/)
-- [Planly: Cute Daily Planner — Terms & Conditions](https://ergunsu.com/apps/planner/terms/)
-- [Pandi: GLP-1 Tracker App — Privacy Policy](https://ergunsu.com/apps/glp1-tracker/privacy/)
-- [Pandi: GLP-1 Tracker App — Terms & Conditions](https://ergunsu.com/apps/glp1-tracker/terms/)
-- [WaterSync: Water Tracker — Privacy Policy](https://ergunsu.com/apps/water-tracker/privacy/)
-- [WaterSync: Water Tracker — Terms & Conditions](https://ergunsu.com/apps/water-tracker/terms/)
+- [Planly: Cute Daily Planner: Support](https://ergunsu.com/apps/planner/support/)
+- [Planly: Cute Daily Planner: Privacy Policy](https://ergunsu.com/apps/planner/privacy/)
+- [Planly: Cute Daily Planner: Terms & Conditions](https://ergunsu.com/apps/planner/terms/)
+- [File2PDF: PDF Converter: Support](https://ergunsu.com/apps/pdf-converter/support/)
+- [File2PDF: PDF Converter: Privacy Policy](https://ergunsu.com/apps/pdf-converter/privacy/)
+- [File2PDF: PDF Converter: Terms & Conditions](https://ergunsu.com/apps/pdf-converter/terms/)
+- [Precise Bubble Level: Support](https://ergunsu.com/apps/bubble-level/support/)
+- [Precise Bubble Level: Privacy Policy](https://ergunsu.com/apps/bubble-level/privacy/)
+- [Precise Bubble Level: Terms & Conditions](https://ergunsu.com/apps/bubble-level/terms/)
+- [Pandi: GLP-1 Tracker App: Support](https://ergunsu.com/apps/glp1-tracker/support/)
+- [Pandi: GLP-1 Tracker App: Privacy Policy](https://ergunsu.com/apps/glp1-tracker/privacy/)
+- [Pandi: GLP-1 Tracker App: Terms & Conditions](https://ergunsu.com/apps/glp1-tracker/terms/)
+- [KoalaNap: Power Nap Timer: Support](https://ergunsu.com/apps/nap-schedule/support/)
+- [KoalaNap: Power Nap Timer: Privacy Policy](https://ergunsu.com/apps/nap-schedule/privacy/)
+- [KoalaNap: Power Nap Timer: Terms & Conditions](https://ergunsu.com/apps/nap-schedule/terms/)
+- [Strength Tracker: Support](https://ergunsu.com/apps/strength-tracker/support/)
+- [Strength Tracker: Privacy Policy](https://ergunsu.com/apps/strength-tracker/privacy/)
+- [Strength Tracker: Terms & Conditions](https://ergunsu.com/apps/strength-tracker/terms/)
+- [WaterSync: Water Tracker: Support](https://ergunsu.com/apps/water-tracker/support/)
+- [WaterSync: Water Tracker: Privacy Policy](https://ergunsu.com/apps/water-tracker/privacy/)
+- [WaterSync: Water Tracker: Terms & Conditions](https://ergunsu.com/apps/water-tracker/terms/)

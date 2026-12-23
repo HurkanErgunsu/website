@@ -2,21 +2,18 @@
 
 Turan Hürkan Ergünsu is a Technical Computer Science student at Leibniz University Hannover, based in Hannover, Germany, who builds and publishes iOS and Android apps.
 
-I focus on mobile and cross-platform development with clean architecture. I’m driven by user-centered, performant, and scalable products.
-
-Location: Hannover, Germany. Email: hurkan.ergunsu@gmail.com. GitHub: https://github.com/HurkanErgunsu. LinkedIn: https://de.linkedin.com/in/turan-h%C3%BCrkan-erg%C3%BCnsu-8b293a252.
-Page: https://ergunsu.com/en/
+Location: Hannover, Germany. Email: hurkan.ergunsu@gmail.com. GitHub: https://github.com/HurkanErgunsu. LinkedIn: https://de.linkedin.com/in/turan-h%C3%BCrkan-erg%C3%BCnsu-8b293a252. X: https://x.com/hurkanergunsu.
 
 ## Experience
 
-### Team Member — Barista / Sales — Dunkin' Donuts (01/2025 — 10/2026, Oberhausen, Germany, Part-time)
+### Team Member — Barista / Sales, Dunkin' Donuts (01/2025 – 10/2026, Oberhausen, Germany, Part-time)
 
 Side job focused on drinks, customer service, sales, and store operations.
 - Prepared coffee and other drinks, and supported guests at the counter.
 - Helped with sales and kept the warehouse and stock areas organized.
 - Worked in a fast-paced team environment with a focus on reliable service.
 
-### Student Trainee — Software Development — DRDFleet & Toloka AI (10/2023 — 07/2024, Istanbul, Turkey, Part-time)
+### Student Trainee — Software Development, DRDFleet & Toloka AI (10/2023 – 07/2024, Istanbul, Turkey, Part-time)
 
 Werkstudent role focused on software development, data quality, and reporting solutions.
 - Worked on in-depth data analysis with a strong focus on data quality.
@@ -26,19 +23,19 @@ Werkstudent role focused on software development, data quality, and reporting so
 
 ## Education
 
-### B.Sc. Technical Computer Science — Leibniz University Hannover (Present)
+### B.Sc. Technical Computer Science, Leibniz University Hannover (Present)
 
 Currently studying Technische Informatik at LUH. Focusing on the foundations of computer science alongside practical software development.
 
-### Anadolu High School Diploma — Ataşehir Anadolu Lisesi (08/2017 — 07/2021)
+### Anadolu High School Diploma, Ataşehir Anadolu Lisesi (08/2017 – 07/2021)
 
 Completed Anadolu high school with a general university entrance qualification. Graduated with a diploma grade of 80.65 / 100.
 
-### telc Deutsch C1 Hochschule — Official language certificate (01/2026)
+### telc Deutsch C1 Hochschule, Official language certificate (01/2026)
 
 Earned the telc Deutsch C1 Hochschule certificate for academic German. Passed with the grade Sufficient (Ausreichend).
 
-### English courses (B1 — C1) — American Culture Language School (2017 — 2018)
+### English courses (B1 – C1), American Culture Language School (2017 – 2018)
 
 Completed structured English courses from B1 to C1. Built a strong base for later academic and technical communication.
 
@@ -50,95 +47,26 @@ Completed structured English courses from B1 to C1. Built a strong base for late
 - Tools: Docker, Git, MS Office
 - Languages: Turkish (Native), English (B1/B2), German (C1)
 
-## Precise Bubble Level
-
-Precise Bubble Level is a spirit-level app for iOS and Android. It offers four leveling modes — XY square, horizontal tube, vertical tube and an all-in-one cockpit — and combines accelerometer and gyroscope data with calibration, axis lock and haptic feedback when level. It works fully offline without an account; a one-time upgrade removes ads.
-
-Page: https://ergunsu.com/en/projects/bubble-level/
-App Store: https://apps.apple.com/de/app/bubble-level-angle-finder/id6762563537
-Google Play: https://play.google.com/store/apps/details?id=com.ergunsu.bubblelevel
-Privacy policy: https://ergunsu.com/apps/bubble-level/privacy/
-
-### Features
-
-- 4 Leveling Modes: XY square, horizontal tube, vertical tube, and all-in-one cockpit — built for every angle and surface.
-- Real-Time Precision: Accelerometer + gyroscope fusion with calibration, axis lock, and ±0.35° haptic feedback when level.
-- 100% Offline: No account required. All sensor processing happens on your device — works anywhere, anytime.
-- Ads-Free Option: Core leveling is free. Upgrade once to remove ads and support indie development.
-
-### FAQ
-
-Q: How do I calibrate the level?
-A: Place your phone on a trusted flat surface, then press and hold the Calibrate button until the ring completes. The app stores that baseline for all future readings.
-
-Q: Which leveling modes are available?
-A: Precise Bubble Level includes XY square, horizontal tube, vertical tube, and an all-in-one cockpit view. Switch modes from the toolbar to match your project.
-
-Q: Does the app need internet access?
-A: No. Level measurement works fully offline. Internet is only used for optional ads and in-app purchases.
-
-Q: How do I remove ads?
-A: Tap the upgrade option in Settings to purchase the ads-free entitlement via the App Store or Google Play. Restore purchases anytime from the same screen.
-
-Q: How can I contact support?
-A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. We typically respond within 48 hours.
-
-## File2PDF: PDF Converter
-
-File2PDF: PDF Converter is a mobile app that turns photos, scans and documents into PDFs. It imports camera captures, gallery images and Word, Excel, PowerPoint, text and image files, lets you merge and reorder pages, and exports with your chosen page size, margins and quality. All conversion happens on the device; Plus removes the free version's limits.
-
-Page: https://ergunsu.com/en/projects/pdf-converter/
-App Store: https://apps.apple.com/de/app/pdf-converter-docs-images/id6761284464
-Privacy policy: https://ergunsu.com/apps/pdf-converter/privacy/
-
-### Features
-
-- Camera, Gallery & Documents: Capture receipts and notes, pick photos from your library, or import Word, Excel, PowerPoint, text, and image files.
-- Merge & Reorder Pages: Combine multiple sources into one PDF. Long-press to drag and reorder pages before you export.
-- Format Your PDF: Choose page size (Original, A4, US Letter), orientation, margins, and export quality up to 300 DPI.
-- 100% On-Device: All conversion happens on your phone. Your documents are never uploaded to any server.
-
-### FAQ
-
-Q: Are my files uploaded to a server?
-A: No. PDF Converter processes everything locally on your device. Your photos and documents never leave your phone.
-
-Q: What file types can I convert?
-A: Images (JPEG, PNG, GIF, WebP, AVIF, HEIC, Live Photos) plus .txt, .html, .csv, .docx, .xlsx, and .pptx files.
-
-Q: What is the difference between free and Plus?
-A: Free users can include up to 3 pages per PDF, export at low quality (~150 DPI), and may see a small watermark. Plus unlocks unlimited pages, medium and high quality (up to ~300 DPI), and an ad-free experience.
-
-Q: Can I reorder or remove pages?
-A: Yes. In the editor, long-press any page to drag and reorder. Tap the × on a thumbnail to remove a page before exporting.
-
-Q: How do I restore my Plus purchase?
-A: Open Settings and tap Restore Purchases. Your subscription is managed through the App Store or Google Play.
-
-Q: How can I contact support?
-A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. You can also use Get help in Settings.
-
 ## Planly: Cute Daily Planner
 
 Planly: Cute Daily Planner is an app for your routines, habits and to-do list, with Hazel, a little squirrel who cheers you on. Plan tasks with time, color and emoji, start from cozy routine templates and grow an oak day by day. Your plans stay on your device and you don't need an account.
 
-Page: https://ergunsu.com/en/projects/planner/
+Page: https://ergunsu.com/apps/planner/
 App Store: https://apps.apple.com/app/planly-planner-shared-lists/id6761867070
 Google Play: https://play.google.com/store/apps/details?id=com.ergunsu.planner
-Privacy policy: https://ergunsu.com/apps/planner/privacy/
 
 ### Features
 
+- Brain Dump: Write down everything on your mind and get a tidy plan back.
+- Grow an Oak: Every day you show up, your acorn grows into an oak. Collect stickers and celebrate perfect days.
 - Plan Your Day: Add tasks with time, duration, color and emoji, and see your whole week at a glance.
 - Mood & Water: Log your mood and your water in one tap.
 - Routines That Feel Like Self-Care: Start from cozy templates for morning, evening, self-care and study. Check off steps and build gentle habits.
-- Grow an Oak: Every day you show up, your acorn grows into an oak. Collect stickers and celebrate perfect days.
-- Brain Dump: Write down everything on your mind and get a tidy plan back.
 - Share Your Week: Turn your week into a pretty recap card for your Stories.
 - Make It Yours: Add Home Screen widgets in cute styles and choose a Hazel app icon.
 - Private by Design: Your plans stay on your device, with no account needed. On iPhone, back them up to iCloud Drive anytime.
 
-### FAQ
+### Questions and answers
 
 Q: What is Planly?
 A: Planly is a cute daily planner for your routines, habits and to-do list. Hazel, a little squirrel, cheers you on while your acorn grows into an oak.
@@ -164,21 +92,97 @@ A: Yes. Planly has Home Screen widgets in several cute styles, and you can choos
 Q: How can I contact support?
 A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue.
 
-## Pandi: GLP-1 Tracker App
+## File2PDF: PDF Converter
 
-Pandi is a calm, private companion for life on a GLP-1 medication. Log a dose in two taps, see when the next one is due, and keep weight, side effects, water and protein in one place. Your health data stays on your device. Pandi is a tracking tool and does not give medical advice.
+File2PDF: PDF Converter turns photos, scans and office documents into PDFs, 100% offline. It works entirely on your phone, so your contracts, IDs and personal photos never leave your device. Scan with the camera, combine files, sign, compress and lock PDFs. No account, no uploads.
 
-Page: https://ergunsu.com/en/projects/pandi/
-Privacy policy: https://ergunsu.com/apps/glp1-tracker/privacy/
+Page: https://ergunsu.com/apps/pdf-converter/
+App Store: https://apps.apple.com/de/app/pdf-converter-docs-images/id6761284464
+Google Play: https://play.google.com/store/apps/details?id=com.ergunsu.pdfconverter
 
 ### Features
 
-- Doses in Two Taps: Log weekly or daily doses — injection pens, vials and tablets — with the site you used. Gentle reminders and a countdown show when the next one is due.
-- Weight & Side Effects: A weight chart that shows when your dose changed, side effects with severity, and water, protein, fiber and calories against your own goals.
-- Pandi Plus Insights: A clean PDF report for your doctor, the estimated medication level curve, an injection-site heat map, and food noise and side-effect insights.
-- Private by Design: No account needed. Your health data stays on your device and is never sold or used for ads. App lock with Face ID and discreet notifications.
+- Scan with your camera: Receipts, contracts, notes and IDs. Auto edge detection crops each page instantly.
+- Zero uploads: Files are processed on your device. It works in airplane mode, with no account and no sign-up.
+- Photos to PDF: JPG, PNG, HEIC, WebP, GIF and AVIF.
+- Office to PDF: Word (DOCX, DOC), Excel (XLSX) and PowerPoint (PPTX).
+- Text and web: TXT, CSV and HTML files.
+- Merge, split, reorder: Combine several files into one PDF and put the pages in order.
+- Sign and fill: Sign contracts and fill in forms on screen.
+- Compress: Make PDFs small enough for email and messaging.
+- OCR: Copy text from scanned documents.
+- Password lock: Protect a PDF with a password.
 
-### FAQ
+### Questions and answers
+
+Q: Are my files uploaded to a server?
+A: No. File2PDF processes everything locally on your device. Your photos and documents never leave your phone.
+
+Q: What file types can I convert?
+A: Photos (JPG, PNG, HEIC, WebP, GIF, AVIF), Word (DOCX, DOC), Excel (XLSX), PowerPoint (PPTX) and TXT, CSV and HTML files.
+
+Q: What is the difference between free and Plus?
+A: Free users can include up to 3 pages per PDF, export at low quality (~150 DPI), and may see a small watermark. Plus unlocks unlimited pages, medium and high quality (up to ~300 DPI), and an ad-free experience.
+
+Q: Can I reorder or remove pages?
+A: Yes. In the editor, long-press any page to drag and reorder. Tap the × on a thumbnail to remove a page before exporting.
+
+Q: How do I restore my Plus purchase?
+A: Open Settings and tap Restore Purchases. Your subscription is managed through the App Store or Google Play.
+
+Q: How can I contact support?
+A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. You can also use Get help in Settings.
+
+## Precise Bubble Level
+
+Precise Bubble Level is a spirit-level app for iOS and Android. It offers four leveling modes: XY square, horizontal tube, vertical tube and an all-in-one cockpit, and combines accelerometer and gyroscope data with calibration, axis lock and haptic feedback when level. It works fully offline without an account; a one-time upgrade removes ads.
+
+Page: https://ergunsu.com/apps/bubble-level/
+App Store: https://apps.apple.com/de/app/bubble-level-angle-finder/id6762563537
+Google Play: https://play.google.com/store/apps/details?id=com.ergunsu.bubblelevel
+
+### Features
+
+- 4 Leveling Modes: XY square, horizontal tube, vertical tube, and all-in-one cockpit: built for every angle and surface.
+- Real-Time Precision: Accelerometer + gyroscope fusion with calibration, axis lock, and ±0.35° haptic feedback when level.
+- 100% Offline: No account required. All sensor processing happens on your device: works anywhere, anytime.
+- Ads-Free Option: Core leveling is free. Upgrade once to remove ads and support indie development.
+
+### Questions and answers
+
+Q: How do I calibrate the level?
+A: Place your phone on a trusted flat surface, then press and hold the Calibrate button until the ring completes. The app stores that baseline for all future readings.
+
+Q: Which leveling modes are available?
+A: Precise Bubble Level includes XY square, horizontal tube, vertical tube, and an all-in-one cockpit view. Switch modes from the toolbar to match your project.
+
+Q: Does the app need internet access?
+A: No. Level measurement works fully offline. Internet is only used for optional ads and in-app purchases.
+
+Q: How do I remove ads?
+A: Tap the upgrade option in Settings to purchase the ads-free entitlement via the App Store or Google Play. Restore purchases anytime from the same screen.
+
+Q: How can I contact support?
+A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue. We typically respond within 48 hours.
+
+## Pandi: GLP-1 Tracker App (Coming soon)
+
+Pandi is a calm, private companion for life on a GLP-1 medication. Log a dose in two taps, see when the next one is due, and keep weight, side effects, water and protein in one place. Your health data stays on your device. Pandi is a tracking tool and does not give medical advice.
+
+Page: https://ergunsu.com/apps/glp1-tracker/
+
+### Features
+
+- Injection site heat map: See which sites you used recently, get a rotation score and a suggestion for a site you have not used in a while.
+- Food noise journal: Rate how loud food noise is and compare it with your estimated medication level.
+- Doses in two taps: Pens, vials and tablets, weekly or daily, with a countdown to the next one.
+- Doctor report: A clean PDF summary for your next appointment.
+- Time zone guard: Travelling? A time zone check keeps your dose schedule on track.
+- Weight and side effects: A chart that shows when your dose changed, plus side effects with severity.
+- Daily goals: Water, protein, fiber and calories against your own goals.
+- Private by design: No account. Health data stays on your device, with app lock and discreet notifications.
+
+### Questions and answers
 
 Q: What is Pandi?
 A: Pandi is a private tracker for people taking a GLP-1 medication. It keeps doses, injection sites, weight, side effects, water and protein in one place, with a friendly red panda cheering you on.
@@ -204,23 +208,96 @@ A: Yes. You can export your data as CSV or JSON at any time.
 Q: How can I contact support?
 A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue.
 
+## KoalaNap: Power Nap Timer (Coming soon)
+
+KoalaNap helps you take the right nap at the right time. Tell it when you usually wake up and go to bed, and each day it suggests a nap window, the stretch of the afternoon when a short nap fits best, and keeps you clear of naps too close to bedtime. No account is needed and your entries stay on your device.
+
+Page: https://ergunsu.com/apps/nap-schedule/
+
+### Features
+
+- Caffeine half-life engine: Log coffee, tea or energy drinks and see how much caffeine is still active and when to stop for the day.
+- Sleep debt and gentle wake: A soft, rising wake sound with backup alerts. Rate how you feel and KoalaNap learns your best nap length.
+- Power nap or full cycle: One tap starts 20 minutes or a full 90-minute cycle.
+- Your nap window: A daily suggestion based on when you wake up and go to bed.
+- Shift mode: Protective naps before night shifts.
+- Exam mode: Short focus breaks between study blocks.
+- Jet lag and new parents: Shift your schedule by up to an hour a day, or rest whenever the baby sleeps.
+- Coffee nap: A quick coffee right before a short nap, timed for you.
+
+### Questions and answers
+
+Q: When is KoalaNap coming out?
+A: KoalaNap is in development for iPhone and Android. The store buttons on this page will work as soon as it is live.
+
+Q: How does KoalaNap pick my nap window?
+A: It uses your usual wake-up time and bedtime to find the stretch of the afternoon when a short nap fits best, and avoids naps that are too close to bedtime.
+
+Q: Where are my entries stored?
+A: On your device. There is no account, and you can delete your entries at any time. Usage statistics are only sent if you allow it.
+
+Q: What does KoalaNap Pro include?
+A: Pro adds nap windows that account for active caffeine, nap lengths that adapt to you, calendar conflict checks, shift, exam and jet lag modes, 30- and 90-day insights, your full history, PDF reports and data export.
+
+Q: Is KoalaNap medical advice?
+A: No. KoalaNap is a wellness tool. If you have ongoing tiredness, heavy snoring, pauses in breathing during sleep, or fall asleep without meaning to, talk to a healthcare professional.
+
+## Strength Tracker (Coming soon)
+
+Strength Tracker is a workout log for iOS and Android, currently in development. It suggests weight and reps based on what you logged last time, estimates how recovered each muscle is, works out which plates to load and tracks personal records and your estimated one-rep max. Your training data stays on your device.
+
+Page: https://ergunsu.com/apps/strength-tracker/
+
+### Features
+
+- Progressive overload suggestions: After each session you get a target for the next one: add weight, add a rep, repeat or back off.
+- Muscle fatigue heat map: A body map that estimates how recovered each of 16 muscles is, based on your recent sets.
+- Plate calculator: Type a weight and see which plates go on each side, using the plates you own.
+- PRs and 1RM: Heaviest weight, rep records and your estimated one-rep max for every exercise.
+- Ready-made programs: Full body, upper/lower, push pull legs, dumbbell and bodyweight plans.
+- Rest timer: A notification tells you when your rest is over.
+- Plateau help: When progress stalls, the app suggests a lighter week or a new rep range.
+- Your data, exportable: Everything stays on your device and exports as CSV or JSON.
+
+### Questions and answers
+
+Q: When is Strength Tracker coming out?
+A: It is in development for iPhone and Android. The store buttons on this page will work as soon as it is live.
+
+Q: How are the suggestions calculated?
+A: From your own log: the weight, reps and effort of your last session decide whether you add weight, add a rep, repeat or back off. They are estimates, not coaching.
+
+Q: Do I need a gym?
+A: No. There are programs for a full gym, for home training with dumbbells and for bodyweight only.
+
+Q: Can I use pounds?
+A: Yes. You can switch between kilograms and pounds, and your logs keep their full precision.
+
+Q: Where is my training data stored?
+A: On your device. You can export it as CSV or JSON, or delete all of it, at any time.
+
+Q: Does the app give medical advice?
+A: No. If you have a health condition or an injury, or if you are pregnant, talk to a qualified professional first. If an exercise hurts, stop doing it.
+
 ## WaterSync: Water Tracker (Coming soon)
 
 WaterSync: Water Tracker is an upcoming hydration app that links drinking reminders to the time of day. It splits the day into morning, afternoon and evening windows based on your sleep-wake cycle, counts water, tea and coffee toward a net fluid balance, and shows daily to yearly reports. It is not a medical device and gives no medical advice.
 
-Privacy policy: https://ergunsu.com/apps/water-tracker/privacy/
+Page: https://ergunsu.com/apps/water-tracker/
 
 ### Features
 
-- Smart Drinking Windows: Personalized Morning, Afternoon, and Evening windows that adapt to your sleep-wake cycle instead of treating every hour the same.
-- Circadian Optimization: Hydration insights that account for circadian rhythm and melatonin rise — measured evening sipping to protect sleep architecture.
-- Deep Analytics: Daily, weekly, monthly, and yearly reports across water, tea, and coffee — with true net fluid balance using beverage coefficients.
-- Custom Goals & Themes: Configure daily goals, notifications, and Light/Dark themes to match your lifestyle.
+- Windows, not alarms: Your day is split into morning, afternoon and evening windows that move with your sleep and wake times.
+- Net fluid balance: Water, tea and coffee do not count the same. WaterSync applies a hydration factor to each drink.
+- Measured evenings: Smaller sips toward bedtime, so the evening window winds down with you.
+- A goal that fits you: Your daily goal starts from your body data and activity level, and you can change it.
+- Reports: Daily, weekly, monthly and yearly views of what you drank and when.
+- Light and dark: Themes, units and notifications you can set your way.
 
-### FAQ
+### Questions and answers
 
 Q: What makes WaterSync different from generic water trackers?
-A: Generic reminders treat every hour the same. WaterSync divides your day into biological phases and adjusts guidance as melatonin rises, helping prevent afternoon crashes and late-night sleep disruption.
+A: Generic reminders treat every hour the same. WaterSync splits your day into morning, afternoon and evening windows that follow your own sleep and wake times.
 
 Q: Does WaterSync only count plain water?
 A: No. It factors hydration coefficients for beverages like tea and coffee so your net fluid balance reflects more than water alone.

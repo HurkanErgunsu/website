@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Runs before first paint: colour mode, plus the two controls every page shares (theme button, menus).
+      // Plain script so the static legal pages work without the app bundle.
+      ;(function () {
+        var html = document.documentElement
+        var store = function (key, value) {
+          try {
+            if (value === undefined) return localStorage.getItem(key)
+            localStorage.setItem(key, value)
+          } catch (e) {}
+        }
+        var saved = store('theme')
+        var dark = matchMedia('(prefers-color-scheme: dark)').matches
+        html.dataset.theme = saved === 'light' || saved === 'dark' ? saved : dark ? 'dark' : 'light'
+        document.addEventListener('click', function (event) {
+          if (event.target.closest('[data-theme-toggle]')) {
+            html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark'
+            store('theme', html.dataset.theme)
+          }
+          var language = event.target.closest('[data-set-lang]')
+          if (language) store('lang', language.hreflang)
+          document.querySelectorAll('details[data-menu][open]').forEach(function (menu) {
+            if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false
+          })
+        })
+        document.addEventListener('keydown', function (event) {
+          if (event.key !== 'Escape') return
+          var menu = document.querySelector('details[data-menu][open]')
+          if (menu) {
+            menu.open = false
+            menu.firstElementChild.focus()
+          }
+        })
+      })()
+    </script>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <title>Pandi: Support</title>
+    <meta name="description" content="Hilfe und Kontakt für Pandi: Support per E-Mail, häufige Fragen, Abos, Datenschutz und Nutzungsbedingungen.">
+    <link rel="canonical" href="https://ergunsu.com/de/apps/glp1-tracker/support/">
+    <link rel="alternate" hreflang="en" href="https://ergunsu.com/apps/glp1-tracker/support/">
+    <link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/apps/glp1-tracker/support/">
+    <link rel="alternate" hreflang="de" href="https://ergunsu.com/de/apps/glp1-tracker/support/">
+    <link rel="alternate" hreflang="x-default" href="https://ergunsu.com/apps/glp1-tracker/support/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Turan Hürkan Ergünsu">
+    <meta property="og:title" content="Pandi: Support">
+    <meta property="og:description" content="Hilfe und Kontakt für Pandi: Support per E-Mail, häufige Fragen, Abos, Datenschutz und Nutzungsbedingungen.">
+    <meta property="og:url" content="https://ergunsu.com/de/apps/glp1-tracker/support/">
+    <meta property="og:image" content="https://ergunsu.com/og/glp1-tracker.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Pandi: Support">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Pandi: Support">
+    <meta name="twitter:description" content="Hilfe und Kontakt für Pandi: Support per E-Mail, häufige Fragen, Abos, Datenschutz und Nutzungsbedingungen.">
+    <meta name="twitter:image" content="https://ergunsu.com/og/glp1-tracker.png">
+    <meta name="theme-color" content="#b83c24">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ergunsu.com/de/apps/glp1-tracker/support/#webpage","url":"https://ergunsu.com/de/apps/glp1-tracker/support/","name":"Pandi: Support","description":"Hilfe und Kontakt für Pandi: Support per E-Mail, häufige Fragen, Abos, Datenschutz und Nutzungsbedingungen.","inLanguage":"de","isPartOf":{"@id":"https://ergunsu.com/#website"},"dateModified":"2026-12-23","breadcrumb":{"@id":"https://ergunsu.com/de/apps/glp1-tracker/support/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://ergunsu.com/de/apps/glp1-tracker/support/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://ergunsu.com/de/"},{"@type":"ListItem","position":2,"name":"Pandi","item":"https://ergunsu.com/de/apps/glp1-tracker/"},{"@type":"ListItem","position":3,"name":"Pandi: Support","item":"https://ergunsu.com/de/apps/glp1-tracker/support/"}]},{"@type":"WebSite","@id":"https://ergunsu.com/#website","url":"https://ergunsu.com/","name":"Turan Hürkan Ergünsu","inLanguage":["en","tr","de"],"publisher":{"@id":"https://ergunsu.com/#person"}}]}</script>
+    <script type="module" crossorigin src="/assets/index-Bj9lJ3_N.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DNRhZhh3.css">
+    <link rel="modulepreload" crossorigin href="/assets/de-BLM-Zaz_.js">
+  </head>
+  <body>
+    <div id="root"><div class="app-scope" style="--ground:#b83c24;--ink-on-ground:#fff6ec;--accent-light:#b0381f;--accent-dark:#ff9a7d"><div class="on-ground"><header class="shell relative z-10 flex h-20 items-center justify-between gap-2"><a href="#main" class="sr-only z-30 rounded-full bg-ink px-5 py-3 font-semibold text-page focus:not-sr-only focus:absolute focus:top-3">Zum Inhalt springen</a><a href="/de/" class="-ml-1 rounded-lg px-1 py-2 font-bold tracking-tight"><span class="hidden sm:inline">Turan Hürkan Ergünsu</span><span class="sm:hidden">Hürkan Ergünsu</span></a><div class="flex items-center"><nav aria-label="Hauptmenü" class="hidden md:block"><ul class="flex"><li><a href="/de/#apps" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Apps</a></li><li><a href="/de/#about" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Über mich</a></li><li><a href="/de/#contact" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Kontakt</a></li></ul></nav><details data-menu="true" class="group relative"><summary class="flex h-11 items-center gap-1 rounded-full px-3 text-small font-semibold hover:bg-current/10"><span class="sr-only">Sprache<!-- -->: </span>DE<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 transition-transform group-open:rotate-180"><path d="m6 9 6 6 6-6"></path></svg></summary><ul class="absolute top-full right-0 z-20 mt-2 min-w-40 rounded-field border border-line bg-page p-1.5 text-ink shadow-float"><li><a href="/apps/glp1-tracker/support/" hrefLang="en" lang="en" data-set-lang="true" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">English</a></li><li><a href="/tr/apps/glp1-tracker/support/" hrefLang="tr" lang="tr" data-set-lang="true" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">Türkçe</a></li><li><a href="/de/apps/glp1-tracker/support/" hrefLang="de" lang="de" data-set-lang="true" aria-current="page" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">Deutsch</a></li></ul></details><button type="button" data-theme-toggle="true" aria-label="Zwischen hellem und dunklem Modus wechseln" class="grid size-11 place-items-center rounded-full hover:bg-current/10 md:-mr-2.5"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 icon-moon"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 icon-sun"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg></button><details data-menu="true" class="relative -mr-2.5 md:hidden"><summary aria-label="Hauptmenü" class="grid size-11 place-items-center rounded-full"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><path d="M4 8h16M4 16h16"></path></svg></summary><ul class="absolute top-full right-0 z-20 mt-2 min-w-40 rounded-field border border-line bg-page p-1.5 text-ink shadow-float"><li><a href="/de/#apps" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Apps</a></li><li><a href="/de/#about" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Über mich</a></li><li><a href="/de/#contact" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Kontakt</a></li></ul></details></div></header><div class="shell flex flex-wrap-reverse items-end justify-between gap-8 pt-8 pb-14 lg:pb-20"><div><h1 class="text-display">Pandi: Support</h1><p class="mt-6 max-w-[46ch] text-lead">Etwas funktioniert nicht oder du hast eine Idee? Schreib mir, ich melde mich bei dir.</p><a href="mailto:ergunsu.apps@gmail.com?subject=Pandi" class="button mt-8 bg-on-ground text-ground">Support schreiben</a><p class="mt-4"><a href="mailto:ergunsu.apps@gmail.com" class="link break-all">ergunsu.apps@gmail.com</a></p></div><picture class="contents"><source class="hidden" type="image/avif" srcSet="/img/mascots/glp1-tracker-320.avif 320w, /img/mascots/glp1-tracker-640.avif 640w, /img/mascots/glp1-tracker-960.avif 960w" sizes="14rem"/><img src="/img/mascots/glp1-tracker-960.webp" srcSet="/img/mascots/glp1-tracker-320.webp 320w, /img/mascots/glp1-tracker-640.webp 640w, /img/mascots/glp1-tracker-960.webp 960w" sizes="14rem" width="960" height="960" alt="" loading="eager" fetchPriority="high" draggable="false" class="aspect-square object-contain w-36 lg:w-56"/></picture></div></div><main id="main" class="shell grid gap-14 py-section md:grid-cols-2"><section><h2 class="text-heading">So kann ich dir schneller helfen</h2><ul class="mt-4 list-disc space-y-2 pl-5"><li>Dein Handymodell und die iOS- oder Android-Version</li><li>Was du gemacht hast und was stattdessen passiert ist</li><li>Ein Screenshot, falls vorhanden</li></ul></section><section><h2 class="text-heading">Abos und Erstattungen</h2><p class="mt-4 max-w-[52ch]">Käufe werden von Apple und Google abgewickelt. In deinem Store-Konto kannst du ein Abo kündigen oder eine Erstattung beantragen.</p></section><ul class="flex flex-wrap gap-x-8 gap-y-3 border-t border-line pt-8 font-semibold text-accent md:col-span-2"><li><a href="/de/apps/glp1-tracker/" class="link">Pandi</a></li><li><a href="/de/apps/glp1-tracker/#faq" class="link">Fragen und Antworten lesen</a></li><li><a href="/de/apps/glp1-tracker/privacy/" class="link">Datenschutzerklärung</a></li><li><a href="/de/apps/glp1-tracker/terms/" class="link">Nutzungsbedingungen</a></li></ul><div class="md:col-span-2 md:max-w-3xl"></div></main><footer class="border-t border-line text-small"><div class="shell grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-4"><div><h2 class="font-semibold">Pandi</h2><ul class="mt-3 text-muted"><li><a href="/de/apps/glp1-tracker/support/" class="inline-block py-1.5 hover:text-ink hover:underline">Support</a></li><li><a href="/de/apps/glp1-tracker/privacy/" class="inline-block py-1.5 hover:text-ink hover:underline">Datenschutz</a></li><li><a href="/de/apps/glp1-tracker/terms/" class="inline-block py-1.5 hover:text-ink hover:underline">Bedingungen</a></li></ul></div><div><h2 class="font-semibold">Apps</h2><ul class="mt-3 text-muted"><li><a href="/de/apps/planner/" class="inline-block py-1.5 hover:text-ink hover:underline">Planly</a></li><li><a href="/de/apps/pdf-converter/" class="inline-block py-1.5 hover:text-ink hover:underline">File2PDF</a></li><li><a href="/de/apps/bubble-level/" class="inline-block py-1.5 hover:text-ink hover:underline">Bubble Level</a></li><li><a href="/de/apps/glp1-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">Pandi</a></li><li><a href="/de/apps/nap-schedule/" class="inline-block py-1.5 hover:text-ink hover:underline">KoalaNap</a></li><li><a href="/de/apps/strength-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">Strength Tracker</a></li><li><a href="/de/apps/water-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">WaterSync</a></li></ul></div><div><h2 class="font-semibold">Anderswo</h2><ul class="mt-3 text-muted"><li><a href="https://x.com/hurkanergunsu" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">X</a></li><li><a href="https://github.com/HurkanErgunsu" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">GitHub</a></li><li><a href="https://de.linkedin.com/in/turan-h%C3%BCrkan-erg%C3%BCnsu-8b293a252" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">LinkedIn</a></li><li><a href="https://www.instagram.com/hurkanergunsu/" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">Instagram</a></li><li><a href="https://apps.apple.com/us/developer/turan-hurkan-ergunsu/id1842106410" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">App Store</a></li></ul></div><div><h2 class="font-semibold">Rechtliches</h2><ul class="mt-3 text-muted"><li><a href="/de/imprint/" class="inline-block py-1.5 hover:text-ink hover:underline">Impressum</a></li><li><a href="/de/privacy/" class="inline-block py-1.5 hover:text-ink hover:underline">Datenschutz</a></li></ul></div></div><p class="shell pb-10 text-muted">© <!-- -->Turan Hürkan Ergünsu<!-- -->. <!-- -->Alle Rechte vorbehalten.</p></footer></div></div>
+  </body>
+</html>

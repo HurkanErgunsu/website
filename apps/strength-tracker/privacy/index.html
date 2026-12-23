@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Runs before first paint: colour mode, plus the two controls every page shares (theme button, menus).
+      // Plain script so the static legal pages work without the app bundle.
+      ;(function () {
+        var html = document.documentElement
+        var store = function (key, value) {
+          try {
+            if (value === undefined) return localStorage.getItem(key)
+            localStorage.setItem(key, value)
+          } catch (e) {}
+        }
+        var saved = store('theme')
+        var dark = matchMedia('(prefers-color-scheme: dark)').matches
+        html.dataset.theme = saved === 'light' || saved === 'dark' ? saved : dark ? 'dark' : 'light'
+        document.addEventListener('click', function (event) {
+          if (event.target.closest('[data-theme-toggle]')) {
+            html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark'
+            store('theme', html.dataset.theme)
+          }
+          var language = event.target.closest('[data-set-lang]')
+          if (language) store('lang', language.hreflang)
+          document.querySelectorAll('details[data-menu][open]').forEach(function (menu) {
+            if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false
+          })
+        })
+        document.addEventListener('keydown', function (event) {
+          if (event.key !== 'Escape') return
+          var menu = document.querySelector('details[data-menu][open]')
+          if (menu) {
+            menu.open = false
+            menu.firstElementChild.focus()
+          }
+        })
+      })()
+    </script>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <title>Privacy Policy | Strength Tracker</title>
+    <meta name="description" content="Privacy policy for the Strength Tracker mobile app by Turan Hürkan Ergünsu.">
+    <link rel="canonical" href="https://ergunsu.com/apps/strength-tracker/privacy/">
+    <link rel="alternate" hreflang="en" href="https://ergunsu.com/apps/strength-tracker/privacy/">
+    <link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/apps/strength-tracker/privacy/">
+    <link rel="alternate" hreflang="de" href="https://ergunsu.com/de/apps/strength-tracker/privacy/">
+    <link rel="alternate" hreflang="x-default" href="https://ergunsu.com/apps/strength-tracker/privacy/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Turan Hürkan Ergünsu">
+    <meta property="og:title" content="Privacy Policy | Strength Tracker">
+    <meta property="og:description" content="Privacy policy for the Strength Tracker mobile app by Turan Hürkan Ergünsu.">
+    <meta property="og:url" content="https://ergunsu.com/apps/strength-tracker/privacy/">
+    <meta property="og:image" content="https://ergunsu.com/og/strength-tracker.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Privacy Policy | Strength Tracker">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Privacy Policy | Strength Tracker">
+    <meta name="twitter:description" content="Privacy policy for the Strength Tracker mobile app by Turan Hürkan Ergünsu.">
+    <meta name="twitter:image" content="https://ergunsu.com/og/strength-tracker.png">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ergunsu.com/apps/strength-tracker/privacy/#webpage","url":"https://ergunsu.com/apps/strength-tracker/privacy/","name":"Privacy Policy | Strength Tracker","description":"Privacy policy for the Strength Tracker mobile app by Turan Hürkan Ergünsu.","inLanguage":"en","isPartOf":{"@id":"https://ergunsu.com/#website"},"dateModified":"2026-12-23","breadcrumb":{"@id":"https://ergunsu.com/apps/strength-tracker/privacy/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://ergunsu.com/apps/strength-tracker/privacy/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ergunsu.com/en/"},{"@type":"ListItem","position":2,"name":"Strength Tracker","item":"https://ergunsu.com/apps/strength-tracker/"},{"@type":"ListItem","position":3,"name":"Privacy Policy | Strength Tracker","item":"https://ergunsu.com/apps/strength-tracker/privacy/"}]},{"@type":"WebSite","@id":"https://ergunsu.com/#website","url":"https://ergunsu.com/","name":"Turan Hürkan Ergünsu","inLanguage":["en","tr","de"],"publisher":{"@id":"https://ergunsu.com/#person"}}]}</script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DNRhZhh3.css">
+  </head>
+  <body>
+    <div id="root"><div class="app-scope" style="--ground:#f4b04a;--ink-on-ground:#2b1a0f;--accent-light:#8d4f0a;--accent-dark:#f4b04a"><header class="shell relative z-10 flex h-20 items-center justify-between gap-2"><a href="#main" class="sr-only z-30 rounded-full bg-ink px-5 py-3 font-semibold text-page focus:not-sr-only focus:absolute focus:top-3">Skip to content</a><a href="/en/" class="-ml-1 rounded-lg px-1 py-2 font-bold tracking-tight"><span class="hidden sm:inline">Turan Hürkan Ergünsu</span><span class="sm:hidden">Hürkan Ergünsu</span></a><div class="flex items-center"><nav aria-label="Main" class="hidden md:block"><ul class="flex"><li><a href="/en/#apps" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Apps</a></li><li><a href="/en/#about" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">About</a></li><li><a href="/en/#contact" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Contact</a></li></ul></nav><details data-menu="true" class="group relative"><summary class="flex h-11 items-center gap-1 rounded-full px-3 text-small font-semibold hover:bg-current/10"><span class="sr-only">Language: </span>EN<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 transition-transform group-open:rotate-180"><path d="m6 9 6 6 6-6"></path></svg></summary><ul class="absolute top-full right-0 z-20 mt-2 min-w-40 rounded-field border border-line bg-page p-1.5 text-ink shadow-float"><li><a href="/apps/strength-tracker/privacy/" hrefLang="en" lang="en" data-set-lang="true" aria-current="page" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">English</a></li><li><a href="/tr/apps/strength-tracker/privacy/" hrefLang="tr" lang="tr" data-set-lang="true" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">Türkçe</a></li><li><a href="/de/apps/strength-tracker/privacy/" hrefLang="de" lang="de" data-set-lang="true" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">Deutsch</a></li></ul></details><button type="button" data-theme-toggle="true" aria-label="Switch between light and dark mode" class="grid size-11 place-items-center rounded-full hover:bg-current/10 md:-mr-2.5"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 icon-moon"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 icon-sun"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg></button><details data-menu="true" class="relative -mr-2.5 md:hidden"><summary aria-label="Main" class="grid size-11 place-items-center rounded-full"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><path d="M4 8h16M4 16h16"></path></svg></summary><ul class="absolute top-full right-0 z-20 mt-2 min-w-40 rounded-field border border-line bg-page p-1.5 text-ink shadow-float"><li><a href="/en/#apps" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Apps</a></li><li><a href="/en/#about" class="block rounded-xl px-3 py-2.5 hover:bg-surface">About</a></li><li><a href="/en/#contact" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Contact</a></li></ul></details></div></header><main id="main" class="shell pt-8 pb-section"><nav aria-label="Breadcrumb" class="text-small text-muted"><ol class="flex flex-wrap gap-2"><li><a href="/en/" class="link">Home</a> /</li><li><a href="/apps/strength-tracker/" class="link">Strength Tracker</a> /</li><li aria-current="page">Privacy Policy</li></ol></nav><p class="mt-10 mb-5 text-small text-muted"><time dateTime="2026-12-23">Last updated: December 23, 2026</time></p><article class="legal"><h1>Privacy Policy</h1>
+    <p>This privacy policy is applicable to the Strength Tracker for mobile devices, together with any related services operated by Turan Hürkan Ergünsu (collectively, the "Application"). Turan Hürkan Ergünsu is hereinafter referred to as the "Service Provider".</p>
+
+<h2>Data Controller Information</h2>
+    <p>Turan Hürkan Ergünsu acts as the Data Controller responsible for the processing of your personal data.</p>
+    <ul>
+      <li>Name: Turan Hürkan Ergünsu</li>
+      <li>Address: Am Kläperberg, 30167 Hannover, Germany</li>
+      <li>Email: ergunsu.apps@gmail.com</li>
+    </ul>
+    <p>For data protection inquiries and to exercise your GDPR rights, please contact the Data Controller using the contact information above.</p>
+
+<h2>What information does the Application obtain and how is it used?</h2>
+    <p>No account or registration is needed. Everything you log (workouts, sets, programs, body measurements, pain flags and notes) is stored only in the private storage of the Application on your device. The Service Provider operates no server that receives this data and cannot see it. It is never sold and never used for advertising.</p>
+    <p>If you contact the Service Provider by email, the information in your message is used to answer you.</p>
+
+<h2>Purchases</h2>
+    <p>Purchases and subscriptions are handled by Apple or Google and managed through RevenueCat, which receives a random app user ID and your purchase receipts, but none of the data you log.</p>
+
+<h2>Exports and backups</h2>
+    <p>When you export a report or a file, you choose where it goes. Device backups (iCloud or Google) may include the Application's data, depending on your device settings.</p>
+
+<h2>Legal basis for processing your personal data</h2>
+    <p>Where the GDPR applies, the Service Provider relies on one or more lawful bases to process your personal data, including:</p>
+    <ul>
+      <li>Contract performance: processing necessary to provide the Application or fulfil a contract with you.</li>
+      <li>Consent: where you have given explicit consent to processing, including for marketing, analytics, or optional features. You may withdraw consent at any time without affecting processing that occurred before withdrawal.</li>
+      <li>Legitimate interests: where processing is necessary for the Service Provider's specific legitimate interests, such as maintaining network and information security or preventing fraud and abuse, provided those interests are not overridden by your data protection rights or fundamental freedoms.</li>
+      <li>Legal obligation: to comply with laws or government requests.</li>
+    </ul>
+
+<h2>Cookies and similar technologies</h2>
+    <p>The Application or its third-party SDKs may use cookies, SDKs, pixels, and similar technologies to support functionality, analytics, and service delivery. Where required by law, the Service Provider will obtain your consent before using non-essential tracking technologies.</p>
+
+<h2>Automated decision-making and profiling</h2>
+    <p>If the Application uses automated decision-making, including profiling, that produces legal effects concerning you or similarly significantly affects you, you have the right to request human review, express your point of view, and contest the decision. Information about the logic involved and the likely consequences of that processing will be provided where required by law.</p>
+
+<h2>What information does the Application collect automatically?</h2>
+    <p>Usage statistics are off unless you turn them on. Only if you agree, the Application records a small set of events, such as "workout started" or "workout finished" with its duration and number of sets, and your training goal and experience level, using Mixpanel. The events are linked to a random ID for this installation, so they are pseudonymous, not anonymous. They never contain weights, body measurements, pain flags or notes. No advertising identifier is used and there is no tracking across apps.</p>
+    <p>You can withdraw your consent at any time in the settings of the Application.</p>
+    <p>When the Application connects to Mixpanel or RevenueCat, technical data such as your IP address is transmitted, as with any internet connection.</p>
+
+<h2>Does the Application collect precise real time location information of the device?</h2>
+    <p>This Application does not gather precise information about the location of your mobile device.</p>
+
+<h2>Does the Application use Artificial Intelligence (AI) technologies?</h2>
+    <p>The Application does not use Artificial Intelligence (AI) technologies to process your data or provide features.</p>
+
+<h2>Do third parties see and/or have access to information obtained by the Application?</h2>
+    <p>The data you log is not transmitted to third parties. RevenueCat receives the purchase data described above, and Mixpanel receives usage statistics only if you have agreed to them. The Service Provider may share this information only in the ways that are described in this privacy statement.</p>
+
+<h2>International Data Transfers</h2>
+    <p>The Service Provider or its third-party service providers may transfer personal data outside the European Economic Area (EEA). Where such transfers occur, the Service Provider will use an appropriate transfer mechanism required by GDPR Chapter V.</p>
+    <ul>
+      <li>Adequacy decisions by the European Commission</li>
+      <li>Standard Contractual Clauses (SCCs) approved by the European Commission</li>
+      <li>Other safeguards or derogations recognized under GDPR Chapter V, including consent where legally permitted</li>
+    </ul>
+    <p>Countries outside the EEA may not provide the same level of data protection as the EEA. Where required by law, the Service Provider will apply appropriate safeguards and obtain any consent required for the transfer.</p>
+    <p>Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:</p>
+    <ul>
+      <li><a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Mixpanel</a></li>
+      <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat</a></li>
+    </ul>
+    <p>The Service Provider may disclose User Provided and Automatically Collected Information:</p>
+    <ul>
+      <li>as required by law, such as to comply with a subpoena, or similar legal process;</li>
+      <li>when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;</li>
+      <li>with their trusted services providers who work on their behalf, do not have an independent use of the information the Service Provider discloses to them, and have agreed to adhere to the rules set forth in this privacy statement.</li>
+    </ul>
+    <p>Where the GDPR applies, the Service Provider enters into Data Processing Agreements (DPAs) with third-party service providers that process personal data on its behalf, as required by Article 28 of the GDPR. These DPAs impose the same data protection obligations on those service providers as described in this Privacy Policy.</p>
+
+<h2>What are my opt-out rights?</h2>
+    <p>You can turn usage statistics off at any time in the settings of the Application, or stop all collection by uninstalling the Application. This does not automatically delete information that has already been transmitted to the Service Provider or to third parties.</p>
+    <p>To request deletion of your personal data, withdraw consent, or exercise any of your rights, contact the Service Provider at ergunsu.apps@gmail.com.</p>
+
+<h2>What is the data retention policy and how can you manage your information?</h2>
+    <p>The Service Provider retains personal data based on its necessity for the stated purposes:</p>
+    <ul>
+      <li>Data you log in the Application: stays on your device until you delete it or uninstall the Application</li>
+      <li>Automatically Collected Data: Retained for up to 24 months from collection, unless longer retention is required for legal compliance or security purposes</li>
+      <li>Aggregated and Anonymized Data: Retained indefinitely as it no longer identifies you</li>
+      <li>Data required for legal compliance: Retained as long as required by applicable law</li>
+    </ul>
+    <p>You have the right to request deletion of your personal data at any time, except where retention is required by law. Please contact the Service Provider at ergunsu.apps@gmail.com and they will respond within the time required by applicable law.</p>
+
+<h2>Data Deletion</h2>
+    <p>The delete function in the settings of the Application permanently erases everything the Application has stored on your device; uninstalling the Application also removes it. You can request deletion of any other personal data, such as usage statistics or emails, by contacting the Service Provider at ergunsu.apps@gmail.com. The Service Provider will process your request within the timeframes required by applicable law.</p>
+    <p>Upon verification of your identity, the Service Provider will delete your personal data from its systems, except where retention is required for legal compliance or legitimate business purposes.</p>
+
+<h2>How does the Application address children's privacy?</h2>
+    <p>The Application is not intended for children under 16 years of age, or where a higher age of digital consent is established under applicable law. The Service Provider does not knowingly solicit data from children or market the Application to them.</p>
+    <p>Where parental or guardian consent is required under applicable law, the Application is not intended for use without that consent. The Service Provider does not knowingly collect personally identifiable information from children under 16 years of age, or where a higher age of digital consent is established by applicable law, in violation of applicable law. In the event the Service Provider discovers that a child has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided the Service Provider with personal information, please contact the Service Provider (ergunsu.apps@gmail.com) so that they will be able to take the necessary actions.</p>
+
+<h2>How is your information kept secure?</h2>
+    <p>The Service Provider is committed to safeguarding the confidentiality of your information. The Service Provider implements physical, electronic, and procedural safeguards to protect information it processes and maintains. For example, access is limited to authorized employees and contractors who need to know that information to operate, develop, or improve the Application. However, no security system can prevent all potential security breaches.</p>
+
+<h2>Data Breach Notification</h2>
+    <p>In the event of a personal data breach that poses a risk to your rights and freedoms, the Service Provider will notify the relevant supervisory authority within 72 hours of becoming aware of the breach, as required by applicable law. Where the breach is likely to result in a high risk to your rights and freedoms, the Service Provider will also notify you without undue delay, providing information about the nature of the breach, the categories of data affected, and the measures taken or proposed to address the breach.</p>
+
+<h2>How will you be informed of changes to this Privacy Policy?</h2>
+    <p>The Service Provider may update this Privacy Policy from time to time. The Service Provider will notify you of material changes by posting the updated Privacy Policy with an effective date. Where required by law, the Service Provider will seek your consent to material changes before they take effect.</p>
+    <p>Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at ergunsu.apps@gmail.com.</p>
+    <p>This privacy policy is effective as of 2026-12-23</p>
+
+<h2>What are your GDPR data protection rights?</h2>
+    <p>Under the GDPR, you have the following rights:</p>
+    <ul>
+      <li>Right of Access: You can request access to your personal data.</li>
+      <li>Right to Rectification: You can request correction of inaccurate data.</li>
+      <li>Right to Erasure: You can request deletion of your personal data (the "right to be forgotten").</li>
+      <li>Right to Restrict Processing: You can request that the Data Controller limits how they use your data.</li>
+      <li>Right to Data Portability: You can request a copy of your data in a structured, commonly used, machine-readable format.</li>
+      <li>Right to Object: You can object to processing based on legitimate interests. You have an absolute right to object to processing for direct marketing purposes at any time.</li>
+      <li>Right to Withdraw Consent: Where processing is based on your consent, you can withdraw it at any time. Withdrawal is as simple as toggling preferences in the Application's settings or contacting the Data Controller.</li>
+      <li>Rights Regarding Automated Decision-Making: You have rights related to automated decisions that affect you.</li>
+    </ul>
+    <p>If you believe your data protection rights have been violated, you have the right to lodge a complaint with your local Data Protection Authority. Contact details for each country's Data Protection Authority can be found at: <a href="https://edpb.ec.europa.eu/about-edpb/members_en" target="_blank" rel="noopener noreferrer">https://edpb.ec.europa.eu/about-edpb/members_en</a></p>
+    <p>If you are located in the United Kingdom, you may contact the Information Commissioner's Office at <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer">https://ico.org.uk</a></p>
+
+<h2>What are your California privacy rights (CCPA/CPRA)?</h2>
+    <p>If you are a resident of California, the California Consumer Privacy Act (CCPA) and the California Privacy Rights Act (CPRA) provide you with additional rights regarding your personal information:</p>
+    <ul>
+      <li>Right to Know: You can request disclosure of the categories and specific pieces of personal information the Service Provider has collected about you.</li>
+      <li>Right to Delete: You can request deletion of personal information the Service Provider has collected from you, subject to certain exceptions.</li>
+      <li>Right to Correct: You can request correction of inaccurate personal information.</li>
+      <li>Right to Opt-Out: You can opt out of the sale or sharing of your personal information for cross-context behavioral advertising.</li>
+      <li>Right to Limit Use of Sensitive Personal Information: You can limit the use of your sensitive personal information to essential purposes.</li>
+      <li>Right to Non-Discrimination: The Service Provider will not discriminate against you for exercising any of your CCPA/CPRA rights.</li>
+    </ul>
+    <p>To exercise any of these rights, please contact the Service Provider at ergunsu.apps@gmail.com. The Service Provider will verify your request using the information you provide and respond within the timeframes required by law. You may designate an authorized agent to make a request on your behalf.</p>
+
+<h2>How do you give your consent?</h2>
+    <p>Where processing is based on consent, you provide that consent by affirmatively opting in to the relevant feature or action. You may withdraw consent at any time without affecting processing carried out before withdrawal. Processing based on other lawful bases, including contract performance, legitimate interests, or legal obligations, is carried out as described above.</p>
+
+<h2>How can you contact the Data Controller?</h2>
+    <p>If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at ergunsu.apps@gmail.com.</p>
+    <p>To request deletion of your personal data or to exercise any of your rights, contact the Service Provider using the details provided above. The Service Provider will respond within one month of receiving your request, extendable by up to two months where necessary due to the complexity or volume of requests, as permitted by applicable law.</p></article><ul class="mt-14 flex flex-wrap gap-x-8 gap-y-3 font-semibold text-accent"><li><a href="/apps/strength-tracker/terms/" class="link">Terms &amp; Conditions</a></li><li><a href="/apps/strength-tracker/support/" class="link">Support</a></li></ul></main><footer class="border-t border-line text-small"><div class="shell grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-4"><div><h2 class="font-semibold">Strength Tracker</h2><ul class="mt-3 text-muted"><li><a href="/apps/strength-tracker/support/" class="inline-block py-1.5 hover:text-ink hover:underline">Support</a></li><li><a href="/apps/strength-tracker/privacy/" class="inline-block py-1.5 hover:text-ink hover:underline">Privacy</a></li><li><a href="/apps/strength-tracker/terms/" class="inline-block py-1.5 hover:text-ink hover:underline">Terms</a></li></ul></div><div><h2 class="font-semibold">Apps</h2><ul class="mt-3 text-muted"><li><a href="/apps/planner/" class="inline-block py-1.5 hover:text-ink hover:underline">Planly</a></li><li><a href="/apps/pdf-converter/" class="inline-block py-1.5 hover:text-ink hover:underline">File2PDF</a></li><li><a href="/apps/bubble-level/" class="inline-block py-1.5 hover:text-ink hover:underline">Bubble Level</a></li><li><a href="/apps/glp1-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">Pandi</a></li><li><a href="/apps/nap-schedule/" class="inline-block py-1.5 hover:text-ink hover:underline">KoalaNap</a></li><li><a href="/apps/strength-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">Strength Tracker</a></li><li><a href="/apps/water-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">WaterSync</a></li></ul></div><div><h2 class="font-semibold">Elsewhere</h2><ul class="mt-3 text-muted"><li><a href="https://x.com/hurkanergunsu" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">X</a></li><li><a href="https://github.com/HurkanErgunsu" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">GitHub</a></li><li><a href="https://de.linkedin.com/in/turan-h%C3%BCrkan-erg%C3%BCnsu-8b293a252" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">LinkedIn</a></li><li><a href="https://www.instagram.com/hurkanergunsu/" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">Instagram</a></li><li><a href="https://apps.apple.com/us/developer/turan-hurkan-ergunsu/id1842106410" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">App Store</a></li></ul></div><div><h2 class="font-semibold">Legal</h2><ul class="mt-3 text-muted"><li><a href="/en/imprint/" class="inline-block py-1.5 hover:text-ink hover:underline">Legal Notice</a></li><li><a href="/en/privacy/" class="inline-block py-1.5 hover:text-ink hover:underline">Privacy</a></li></ul></div></div><p class="shell pb-10 text-muted">© Turan Hürkan Ergünsu. All rights reserved.</p></footer></div></div>
+  </body>
+</html>

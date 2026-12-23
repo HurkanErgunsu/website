@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Runs before first paint: colour mode, plus the two controls every page shares (theme button, menus).
+      // Plain script so the static legal pages work without the app bundle.
+      ;(function () {
+        var html = document.documentElement
+        var store = function (key, value) {
+          try {
+            if (value === undefined) return localStorage.getItem(key)
+            localStorage.setItem(key, value)
+          } catch (e) {}
+        }
+        var saved = store('theme')
+        var dark = matchMedia('(prefers-color-scheme: dark)').matches
+        html.dataset.theme = saved === 'light' || saved === 'dark' ? saved : dark ? 'dark' : 'light'
+        document.addEventListener('click', function (event) {
+          if (event.target.closest('[data-theme-toggle]')) {
+            html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark'
+            store('theme', html.dataset.theme)
+          }
+          var language = event.target.closest('[data-set-lang]')
+          if (language) store('lang', language.hreflang)
+          document.querySelectorAll('details[data-menu][open]').forEach(function (menu) {
+            if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false
+          })
+        })
+        document.addEventListener('keydown', function (event) {
+          if (event.key !== 'Escape') return
+          var menu = document.querySelector('details[data-menu][open]')
+          if (menu) {
+            menu.open = false
+            menu.firstElementChild.focus()
+          }
+        })
+      })()
+    </script>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <title>Nutzungsbedingungen | KoalaNap: Powernap-Timer</title>
+    <meta name="description" content="Nutzungsbedingungen für die App KoalaNap: Powernap-Timer von Turan Hürkan Ergünsu.">
+    <link rel="canonical" href="https://ergunsu.com/de/apps/nap-schedule/terms/">
+    <link rel="alternate" hreflang="en" href="https://ergunsu.com/apps/nap-schedule/terms/">
+    <link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/apps/nap-schedule/terms/">
+    <link rel="alternate" hreflang="de" href="https://ergunsu.com/de/apps/nap-schedule/terms/">
+    <link rel="alternate" hreflang="x-default" href="https://ergunsu.com/apps/nap-schedule/terms/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Turan Hürkan Ergünsu">
+    <meta property="og:title" content="Nutzungsbedingungen | KoalaNap: Powernap-Timer">
+    <meta property="og:description" content="Nutzungsbedingungen für die App KoalaNap: Powernap-Timer von Turan Hürkan Ergünsu.">
+    <meta property="og:url" content="https://ergunsu.com/de/apps/nap-schedule/terms/">
+    <meta property="og:image" content="https://ergunsu.com/og/nap-schedule.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Nutzungsbedingungen | KoalaNap: Powernap-Timer">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nutzungsbedingungen | KoalaNap: Powernap-Timer">
+    <meta name="twitter:description" content="Nutzungsbedingungen für die App KoalaNap: Powernap-Timer von Turan Hürkan Ergünsu.">
+    <meta name="twitter:image" content="https://ergunsu.com/og/nap-schedule.png">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ergunsu.com/de/apps/nap-schedule/terms/#webpage","url":"https://ergunsu.com/de/apps/nap-schedule/terms/","name":"Nutzungsbedingungen | KoalaNap: Powernap-Timer","description":"Nutzungsbedingungen für die App KoalaNap: Powernap-Timer von Turan Hürkan Ergünsu.","inLanguage":"de","isPartOf":{"@id":"https://ergunsu.com/#website"},"dateModified":"2026-12-23","breadcrumb":{"@id":"https://ergunsu.com/de/apps/nap-schedule/terms/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://ergunsu.com/de/apps/nap-schedule/terms/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://ergunsu.com/de/"},{"@type":"ListItem","position":2,"name":"KoalaNap","item":"https://ergunsu.com/de/apps/nap-schedule/"},{"@type":"ListItem","position":3,"name":"Nutzungsbedingungen | KoalaNap: Powernap-Timer","item":"https://ergunsu.com/de/apps/nap-schedule/terms/"}]},{"@type":"WebSite","@id":"https://ergunsu.com/#website","url":"https://ergunsu.com/","name":"Turan Hürkan Ergünsu","inLanguage":["en","tr","de"],"publisher":{"@id":"https://ergunsu.com/#person"}}]}</script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DNRhZhh3.css">
+  </head>
+  <body>
+    <div id="root"><div class="app-scope" style="--ground:#2b3467;--ink-on-ground:#eeeaff;--accent-light:#4450a0;--accent-dark:#aab4ff"><header class="shell relative z-10 flex h-20 items-center justify-between gap-2"><a href="#main" class="sr-only z-30 rounded-full bg-ink px-5 py-3 font-semibold text-page focus:not-sr-only focus:absolute focus:top-3">Zum Inhalt springen</a><a href="/de/" class="-ml-1 rounded-lg px-1 py-2 font-bold tracking-tight"><span class="hidden sm:inline">Turan Hürkan Ergünsu</span><span class="sm:hidden">Hürkan Ergünsu</span></a><div class="flex items-center"><nav aria-label="Hauptmenü" class="hidden md:block"><ul class="flex"><li><a href="/de/#apps" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Apps</a></li><li><a href="/de/#about" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Über mich</a></li><li><a href="/de/#contact" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Kontakt</a></li></ul></nav><details data-menu="true" class="group relative"><summary class="flex h-11 items-center gap-1 rounded-full px-3 text-small font-semibold hover:bg-current/10"><span class="sr-only">Sprache: </span>DE<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 transition-transform group-open:rotate-180"><path d="m6 9 6 6 6-6"></path></svg></summary><ul class="absolute top-full right-0 z-20 mt-2 min-w-40 rounded-field border border-line bg-page p-1.5 text-ink shadow-float"><li><a href="/apps/nap-schedule/terms/" hrefLang="en" lang="en" data-set-lang="true" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">English</a></li><li><a href="/tr/apps/nap-schedule/terms/" hrefLang="tr" lang="tr" data-set-lang="true" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">Türkçe</a></li><li><a href="/de/apps/nap-schedule/terms/" hrefLang="de" lang="de" data-set-lang="true" aria-current="page" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">Deutsch</a></li></ul></details><button type="button" data-theme-toggle="true" aria-label="Zwischen hellem und dunklem Modus wechseln" class="grid size-11 place-items-center rounded-full hover:bg-current/10 md:-mr-2.5"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 icon-moon"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 icon-sun"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg></button><details data-menu="true" class="relative -mr-2.5 md:hidden"><summary aria-label="Hauptmenü" class="grid size-11 place-items-center rounded-full"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><path d="M4 8h16M4 16h16"></path></svg></summary><ul class="absolute top-full right-0 z-20 mt-2 min-w-40 rounded-field border border-line bg-page p-1.5 text-ink shadow-float"><li><a href="/de/#apps" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Apps</a></li><li><a href="/de/#about" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Über mich</a></li><li><a href="/de/#contact" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Kontakt</a></li></ul></details></div></header><main id="main" class="shell pt-8 pb-section"><nav aria-label="Brotkrumen-Navigation" class="text-small text-muted"><ol class="flex flex-wrap gap-2"><li><a href="/de/" class="link">Startseite</a> /</li><li><a href="/de/apps/nap-schedule/" class="link">KoalaNap</a> /</li><li aria-current="page">Nutzungsbedingungen</li></ol></nav><p class="mt-10 mb-5 text-small text-muted"><time dateTime="2026-12-23">Zuletzt aktualisiert: 23. Dezember 2026</time></p><p class="mb-8 max-w-[46rem] rounded-field bg-surface p-5 text-small">Diese Übersetzung wird Ihnen nur zur besseren Verständlichkeit bereitgestellt; rechtlich maßgeblich ist ausschließlich die englische Fassung.</p><article class="legal"><h1>Nutzungsbedingungen</h1>
+    <p>Diese Nutzungsbedingungen gelten für die App KoalaNap: Power Nap Timer für mobile Endgeräte sowie für alle damit verbundenen Dienste, die von Turan Hürkan Ergünsu betrieben werden (zusammen die „Anwendung“). Turan Hürkan Ergünsu wird im Folgenden als „Dienstanbieter“ bezeichnet.</p>
+    <p>Mit dem Herunterladen oder der Nutzung der Anwendung stimmen Sie diesen Nutzungsbedingungen zu. Bitte lesen Sie sie vor der Nutzung der Anwendung sorgfältig durch.</p>
+
+<h2>Keine medizinische Beratung</h2>
+    <p>Die Anwendung ist ein Wellness-Tool, kein Medizinprodukt, und bietet keine medizinische Beratung. Nap-Zeitfenster, Koffeinwerte und Werte zum Schlafdefizit sind Schätzungen. Wenn Sie ständig müde sind, stark schnarchen, im Schlaf Atemaussetzer haben oder ungewollt einschlafen, sprechen Sie mit einer medizinischen Fachkraft. Führen Sie niemals Fahrzeuge oder Maschinen, wenn Sie schläfrig sind.</p>
+
+<h2>KoalaNap Pro: Abonnements</h2>
+    <p>KoalaNap Pro ist als monatliches oder jährliches Abonnement erhältlich; das Jahresabo beginnt mit einer 7-tägigen kostenlosen Testphase. Die Preise werden vor dem Kauf angezeigt. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt werden. Sie können sie jederzeit in den Einstellungen Ihres Store-Kontos verwalten oder kündigen.</p>
+    <p>Für Käufe und Downloads aus dem Apple App Store gilt zusätzlich der <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard End User License Agreement (EULA)</a>.</p>
+
+<h2>Lizenz zur Nutzung der Anwendung</h2>
+    <p>Vorbehaltlich der Einhaltung dieser Bedingungen räumt Ihnen der Dienstanbieter eine beschränkte, nicht ausschließliche, nicht übertragbare und widerrufliche Lizenz ein, die Anwendung auf einem mobilen Endgerät für private oder interne geschäftliche Zwecke zu installieren und zu nutzen. Sie dürfen die Anwendung weder vervielfältigen, verbreiten, verändern, abgeleitete Werke davon erstellen, zurückentwickeln (Reverse Engineering), dekompilieren noch disassemblieren, es sei denn, dies ist nach geltendem Recht ausdrücklich und nur in diesem Umfang gestattet.</p>
+
+<h2>Geistiges Eigentum</h2>
+    <p>Der Dienstanbieter behält sämtliche Rechte des geistigen Eigentums an der Anwendung, einschließlich Code, Design, Marken, Dienstleistungsmarken, Handelsnamen, Logos und Markenauftritt (das „geistige Eigentum“). Diese Bedingungen räumen Ihnen keinerlei Lizenz oder Recht ein, die Marken, Logos oder den Markenauftritt des Dienstanbieters für irgendeinen Zweck zu nutzen. Sie verpflichten sich, Urheberrechts-, Marken- oder sonstige Schutzrechtshinweise, die in oder auf der Anwendung angezeigt werden, weder zu entfernen noch zu verändern oder unkenntlich zu machen.</p>
+
+<h2>Kündigung</h2>
+    <p>Der Dienstanbieter kann Ihren Zugang zur Anwendung oder zu den Diensten sperren, wenn Sie in wesentlicher Weise gegen diese Bedingungen verstoßen. Der Dienstanbieter teilt Ihnen den Verstoß schriftlich mit; ist der Verstoß behebbar, haben Sie ab Zugang der Mitteilung 14 Tage Zeit, ihn zu beheben. Beheben Sie den Verstoß nicht innerhalb dieser Frist, kann der Dienstanbieter Ihren Zugang beenden.</p>
+    <p>Der Dienstanbieter kann Ihren Zugang ohne vorherige Mitteilung sofort sperren oder beenden, wenn Sie gegen geltendes Recht verstoßen, Rechte des geistigen Eigentums verletzen oder Handlungen vornehmen, die anderen Nutzern oder dem Dienstanbieter schaden könnten.</p>
+    <p>Mit der Beendigung erlischt Ihr Recht zur Nutzung der Anwendung, und Sie müssen alle Kopien von Ihren Geräten löschen.</p>
+    <p>Durch den Zugriff auf und die Nutzung dieser Anwendung versichern Sie, dass Sie diese in Ihrem Rechtsraum rechtmäßig nutzen dürfen. Für die Nutzung der Anwendung müssen Sie mindestens 16 Jahre alt sein (Alter der digitalen Einwilligung in Ihrem Rechtsraum). Wenn Sie jünger als 16 Jahre sind, muss ein Elternteil oder ein gesetzlicher Vertreter diese Bedingungen in Ihrem Namen prüfen und akzeptieren.</p>
+    <p>Das unbefugte Kopieren oder Verändern der Anwendung, einzelner Teile der Anwendung oder der Marken des Dienstanbieters ist strengstens untersagt. Versuche, den Quellcode der Anwendung zu extrahieren, die Anwendung in andere Sprachen zu übersetzen oder abgeleitete Versionen zu erstellen, sind nicht gestattet. Sämtliche Marken, Urheberrechte, Datenbankrechte und sonstigen Rechte des geistigen Eigentums an der Anwendung verbleiben beim Dienstanbieter.</p>
+
+<h2>Nutzergenerierte Inhalte und zulässige Nutzung</h2>
+    <p>Sofern die Anwendung es Nutzern ermöglicht, Inhalte zu veröffentlichen, zu teilen oder hochzuladen, verpflichten Sie sich, keine Inhalte zu veröffentlichen, die:</p>
+    <ul>
+      <li>rechtswidrig sind oder Rechte Dritter am geistigen Eigentum verletzen (Urheberrecht, Marken, Patente)</li>
+      <li>beleidigend, bedrohend, belästigend oder verleumderisch sind oder Hassrede darstellen</li>
+      <li>Diskriminierung oder Aufrufe zu Gewalt oder rechtswidrigen Handlungen enthalten</li>
+      <li>Spam oder Phishing darstellen oder Schadsoftware enthalten</li>
+      <li>die Privatsphäre oder Datenschutzrechte anderer verletzen</li>
+      <li>irreführend, falsch oder täuschend sind</li>
+      <li>explizite Gewalt oder sexuelle Inhalte enthalten (sofern keine angemessene Altersbeschränkung besteht)</li>
+    </ul>
+    <p>Der Dienstanbieter behält sich das Recht vor,</p>
+    <ul>
+      <li>Inhalte, die gegen diese Richtlinien verstoßen, zu entfernen oder den Zugang dazu zu sperren</li>
+      <li>Konten von Nutzern, die wiederholt gegen diese Richtlinien verstoßen, zu sperren oder zu kündigen</li>
+      <li>mit Strafverfolgungsbehörden zusammenzuarbeiten, wenn rechtswidrige Inhalte gemeldet werden</li>
+      <li>Inhalte, die gegen diese Bedingungen, geltendes Recht oder die oben genannten Richtlinien verstoßen, zu moderieren, zu filtern oder auszublenden</li>
+    </ul>
+    <p>Über die Anwendung übermittelte Inhalte können je nach Funktionsweise der Anwendung für andere Nutzer oder die Öffentlichkeit sichtbar sein.</p>
+    <p>Wenn Sie der Ansicht sind, dass Inhalte gegen diese Bedingungen verstoßen, Ihre Rechte verletzen oder rechtswidrig sind, können Sie diese dem Dienstanbieter unter ergunsu.apps@gmail.com melden. Die Meldung sollte genügend Informationen enthalten, damit der Dienstanbieter den Inhalt identifizieren, die Beschwerde prüfen und Sie bei Bedarf für Rückfragen kontaktieren kann.</p>
+    <p>Sofern die Anwendung entsprechende Funktionen bietet, können Sie Inhalte auch direkt über die Benutzeroberfläche der Anwendung melden, andere Nutzer blockieren oder Benachrichtigungen stummschalten. Der Dienstanbieter prüft In-App-Meldungen nach denselben in diesen Bedingungen beschriebenen Maßstäben.</p>
+    <p>Der Dienstanbieter kann gemeldete Inhalte prüfen, bei Bedarf zusätzliche Informationen anfordern, Inhalte entfernen oder den Zugang dazu beschränken und gegebenenfalls Maßnahmen gegen das verantwortliche Konto ergreifen. Nutzer, die von Moderationsentscheidungen betroffen sind, können sich an den Dienstanbieter unter ergunsu.apps@gmail.com wenden, um eine erneute Prüfung zu beantragen. Der Dienstanbieter beantwortet Einsprüche innerhalb einer angemessenen Frist und nennt, vorbehaltlich des geltenden Rechts, die Gründe für jede aufrechterhaltene Moderationsentscheidung.</p>
+    <p>Mit dem Übermitteln nutzergenerierter Inhalte räumen Sie dem Dienstanbieter eine nicht ausschließliche, weltweite und lizenzgebührenfreie Lizenz ein, die Inhalte im Zusammenhang mit der Anwendung und dem Geschäftsbetrieb des Dienstanbieters zu nutzen, zu vervielfältigen, zu verbreiten, zu bearbeiten, anzuzeigen und vorzuführen. Diese Lizenz berechtigt den Dienstanbieter nicht, Ihre Inhalte unabhängig von der Anwendung an Dritte zu verkaufen oder unterzulizenzieren. Sie versichern und gewährleisten, dass Sie alle Rechte an den von Ihnen veröffentlichten Inhalten besitzen oder darüber verfügen und dass die Nutzung der Inhalte weder gegen diese Bedingungen noch gegen geltendes Recht verstößt.</p>
+    <p>Ihre Inhalte können personenbezogene Daten enthalten. Die Verarbeitung personenbezogener Daten im Zusammenhang mit nutzergenerierten Inhalten richtet sich nach der Datenschutzerklärung. Veröffentlichen Sie keine personenbezogenen Daten anderer ohne deren Einwilligung.</p>
+    <p>Der Dienstanbieter ist bestrebt, die Anwendung so nützlich und effizient wie möglich zu gestalten. Er behält sich daher das Recht vor, die Anwendung jederzeit und aus beliebigem Grund zu ändern oder Gebühren für seine Dienste zu erheben. Der Dienstanbieter sichert Ihnen zu, dass Ihnen etwaige Gebühren für die Anwendung oder ihre Dienste klar mitgeteilt werden.</p>
+    <p>Die Anwendung speichert die von Ihnen eingetragenen Daten auf Ihrem Gerät. Sie sind dafür verantwortlich, die Sicherheit Ihres mobilen Endgeräts und den Zugang zur Anwendung zu gewährleisten sowie richtige Angaben einzutragen.</p>
+    <p>Der Dienstanbieter rät dringend davon ab, Ihr mobiles Endgerät zu jailbreaken oder zu rooten, also die vom offiziellen Betriebssystem Ihres Geräts auferlegten Softwarebeschränkungen zu entfernen. Solche Eingriffe können Ihr Gerät Malware, Viren und Schadprogrammen aussetzen, die Sicherheitsfunktionen Ihres Geräts beeinträchtigen und dazu führen, dass die Anwendung nicht richtig oder gar nicht funktioniert.</p>
+
+<h2>Dienste Dritter</h2>
+    <ul>
+      <li><a href="https://mixpanel.com/legal/terms-of-use/" target="_blank" rel="noopener noreferrer">Mixpanel</a></li>
+      <li><a href="https://www.revenuecat.com/terms" target="_blank" rel="noopener noreferrer">RevenueCat</a></li>
+    </ul>
+    <p>Bitte beachten Sie, dass der Dienstanbieter für bestimmte Aspekte keine Verantwortung übernimmt. Einige Funktionen der Anwendung erfordern eine aktive Internetverbindung, entweder über WLAN oder über Ihren Mobilfunkanbieter. Der Dienstanbieter haftet nicht, wenn die Anwendung mangels WLAN-Zugang oder wegen eines aufgebrauchten Datenvolumens nicht in vollem Umfang funktioniert.</p>
+    <p>Wenn Sie die Anwendung außerhalb eines WLAN-Bereichs nutzen, gelten weiterhin die Vertragsbedingungen Ihres Mobilfunkanbieters. Infolgedessen können Ihnen von Ihrem Mobilfunkanbieter Kosten für die Datennutzung während der Verbindung mit der Anwendung oder sonstige Kosten Dritter entstehen. Mit der Nutzung der Anwendung übernehmen Sie die Verantwortung für alle derartigen Kosten, einschließlich Roaming-Gebühren, wenn Sie die Anwendung außerhalb Ihres Heimatgebiets (d. h. Ihrer Region oder Ihres Landes) nutzen, ohne Daten-Roaming zu deaktivieren. Wenn Sie nicht der Rechnungszahler für das Gerät sind, auf dem Sie die Anwendung nutzen, wird davon ausgegangen, dass Sie die Erlaubnis des Rechnungszahlers eingeholt haben.</p>
+    <p>Ebenso kann der Dienstanbieter nicht immer die Verantwortung für Ihre Nutzung der Anwendung übernehmen. So liegt es beispielsweise in Ihrer Verantwortung, dafür zu sorgen, dass Ihr Gerät geladen bleibt. Wenn der Akku Ihres Geräts leer ist und Sie nicht auf den Dienst zugreifen können, haftet der Dienstanbieter nicht.</p>
+    <p>Diese Bedingungen schränken keine Rechte ein, die Ihnen nach geltendem Verbraucherschutzrecht zustehen und rechtlich nicht ausgeschlossen werden können.</p>
+
+<h2>Haftungsbeschränkung</h2>
+    <p>Soweit gesetzlich zulässig, haftet der Dienstanbieter nicht für indirekte, beiläufige, besondere, Folge- oder Strafschäden, einschließlich, aber nicht beschränkt auf entgangenen Gewinn, Datenverlust oder Betriebsunterbrechungen, selbst wenn auf die Möglichkeit solcher Schäden hingewiesen wurde.</p>
+    <p>Der Dienstanbieter haftet jedoch uneingeschränkt für:</p>
+    <ul>
+      <li>fahrlässig verursachte Todesfälle oder Körperverletzungen</li>
+      <li>Betrug oder arglistige Täuschung</li>
+      <li>jede sonstige Haftung, die nach geltendem Recht nicht ausgeschlossen oder beschränkt werden kann</li>
+    </ul>
+    <p>Soweit gesetzlich zulässig, ist die Gesamthaftung des Dienstanbieters für jeden Anspruch auf den Betrag begrenzt, den Sie in den 12 Monaten vor dem Anspruch an den Dienstanbieter für die Anwendung gezahlt haben, oder auf den nach geltendem Recht zu zahlenden Mindestbetrag, je nachdem, welcher Betrag höher ist. Wird die Anwendung kostenlos bereitgestellt, ist die Haftung des Dienstanbieters somit auf den nach geltendem Recht zulässigen Mindestbetrag beschränkt.</p>
+    <p>Der Dienstanbieter übernimmt keine Haftung für direkte oder indirekte Verluste, die Ihnen dadurch entstehen, dass Sie sich vollständig auf über diese Anwendung bereitgestellte Informationen Dritter verlassen, oder für Ungenauigkeiten in von Dritten bereitgestellten Inhalten.</p>
+
+<h2>Freistellung</h2>
+    <p>Soweit gesetzlich zulässig, verpflichten Sie sich, den Dienstanbieter, seine verbundenen Unternehmen, leitenden Angestellten, Geschäftsführer, Mitarbeiter und Beauftragten von allen Ansprüchen, Verbindlichkeiten, Schäden, Verlusten und Aufwendungen, einschließlich angemessener Rechtsanwaltskosten, freizustellen und schadlos zu halten, die sich aus Ihrem Verstoß gegen diese Bedingungen oder Ihrem vorsätzlichen Missbrauch der Anwendung ergeben oder unmittelbar damit zusammenhängen, einschließlich nutzergenerierter Inhalte, die Sie unter Verstoß gegen diese Bedingungen übermitteln.</p>
+    <p>Diese Freistellung gilt nicht für Ansprüche, die auf Fahrlässigkeit des Dienstanbieters selbst, seinem Verstoß gegen diese Bedingungen oder einer Verletzung geltenden Rechts beruhen. In Rechtsordnungen, in denen eine Freistellung durch Verbraucher gesetzlich beschränkt ist, gilt diese Klausel nur im höchstzulässigen Umfang.</p>
+    <p>Der Dienstanbieter möchte die Anwendung möglicherweise irgendwann aktualisieren. Die Anwendung ist derzeit verfügbar; die Anforderungen an das Betriebssystem (und an weitere Systeme, auf die die Verfügbarkeit der Anwendung ausgeweitet wird) können sich ändern, und Sie müssen die Updates herunterladen, wenn Sie die Anwendung weiter nutzen möchten. Der Dienstanbieter garantiert nicht, dass er die Anwendung stets so aktualisiert, dass sie für Sie relevant und/oder mit der auf Ihrem Gerät installierten Betriebssystemversion kompatibel ist. Sie sollten angebotene Updates annehmen; andernfalls kann der Dienstanbieter die Unterstützung früherer Versionen einstellen, und die Anwendung funktioniert möglicherweise nicht mehr ordnungsgemäß. Der Dienstanbieter kann die Bereitstellung der Anwendung auch einstellen und ihre Nutzung jederzeit ohne Kündigungsmitteilung an Sie beenden. Sofern er Ihnen nichts anderes mitteilt, gilt bei jeder Beendigung: (a) Die Ihnen in diesen Bedingungen eingeräumten Rechte und Lizenzen erlöschen; (b) Sie müssen die Nutzung der Anwendung einstellen und sie (falls erforderlich) von Ihrem Gerät löschen.</p>
+
+<h2>Anwendbares Recht und Gerichtsstand</h2>
+    <p>Diese Nutzungsbedingungen unterliegen dem Recht des Landes, in dem der Dienstanbieter niedergelassen ist, unter Ausschluss der Kollisionsnormen, soweit zwingende Verbraucherschutzvorschriften nichts anderes bestimmen.</p>
+    <p>Streitigkeiten aus oder im Zusammenhang mit diesen Bedingungen werden vor den nach geltendem Recht zuständigen Gerichten ausgetragen. Diese Klausel schränkt Ihr Recht nicht ein, eine Klage vor einem nach zwingendem Recht zuständigen Gericht zu erheben.</p>
+
+<h2>Einhaltung des DSA (Gesetz über digitale Dienste)</h2>
+    <p>Sofern die Anwendung ein Vermittlungsdienst im Sinne des Gesetzes über digitale Dienste (Verordnung (EU) 2022/2065, „DSA“) ist, gelten zusätzlich zu den obigen Bedingungen die folgenden Bestimmungen.</p>
+    <p>Kontaktstelle: Der Dienstanbieter unterhält eine zentrale Kontaktstelle für die direkte Kommunikation mit Behörden der EU und Nutzern des Dienstes, erreichbar unter ergunsu.apps@gmail.com. Sofern der Dienstanbieter außerhalb der Europäischen Union niedergelassen ist, wurde gemäß Artikel 13 DSA ein gesetzlicher Vertreter in der EU benannt.</p>
+    <p>Inhaltsmoderation und Begründung: Wenn der Dienstanbieter den Zugang zu Inhalten beschränkt, ein Konto sperrt oder kündigt oder die Verfügbarkeit von Funktionen der Anwendung anderweitig einschränkt, erhält der betroffene Nutzer eine klare und spezifische Begründung. Diese enthält die Art der Beschränkung, die rechtliche oder vertragliche Grundlage der Entscheidung sowie Informationen über verfügbare Rechtsbehelfe gemäß Artikel 17 DSA.</p>
+    <p>Melde- und Abhilfeverfahren: Nutzer und Dritte können Meldungen über mutmaßlich rechtswidrige Inhalte über die in diesen Bedingungen angegebenen Kontaktdaten einreichen. Der Dienstanbieter bearbeitet Meldungen zügig, sorgfältig und ohne automatisierte Entscheidungsfindung, sofern die Umstände eine menschliche Prüfung erfordern. Der Eingang von Meldungen wird elektronisch bestätigt, und die Entscheidung wird gemäß Artikel 16 DSA unverzüglich mitgeteilt.</p>
+    <p>Außergerichtliche Streitbeilegung: Streitigkeiten über Entscheidungen zur Inhaltsmoderation, einschließlich Entscheidungen zur Beschränkung von Inhalten oder zur Sperrung von Konten, können einer gemäß Artikel 21 DSA zertifizierten außergerichtlichen Streitbeilegungsstelle vorgelegt werden. Der Dienstanbieter wird mit solchen Stellen nach Treu und Glauben zusammenarbeiten. Die Inanspruchnahme der außergerichtlichen Streitbeilegung berührt nicht Ihr Recht, nach geltendem Recht gerichtlichen Rechtsschutz in Anspruch zu nehmen.</p>
+    <p>Transparenzberichte: Der Dienstanbieter veröffentlicht gemäß Artikel 24 DSA regelmäßig Transparenzberichte über seine Moderationstätigkeit, einschließlich der Anzahl eingegangener Meldungen, ergriffener Maßnahmen und eingesetzter automatisierter Mittel. Die Berichte sind auf Anfrage unter ergunsu.apps@gmail.com erhältlich.</p>
+    <p>Diese DSA-Bestimmungen gelten, soweit die Anwendung als Vermittlungsdienst im Sinne des DSA einzustufen ist, und ersetzen oder beschränken keine Rechte oder Pflichten nach geltendem Verbraucherschutz- oder Datenschutzrecht.</p>
+
+<h2>Salvatorische Klausel</h2>
+    <p>Sollte eine Bestimmung dieser Nutzungsbedingungen von einem zuständigen Gericht für unwirksam, rechtswidrig oder nicht durchsetzbar erklärt werden, wird diese Bestimmung im geringstmöglichen Umfang angepasst, um sie wirksam und durchsetzbar zu machen; die übrigen Bestimmungen dieser Bedingungen bleiben in vollem Umfang wirksam.</p>
+
+<h2>Gesamte Vereinbarung</h2>
+    <p>Diese Nutzungsbedingungen bilden zusammen mit der Datenschutzerklärung die gesamte Vereinbarung zwischen Ihnen und dem Dienstanbieter über Ihre Nutzung der Anwendung und ersetzen alle früheren Vereinbarungen oder Absprachen.</p>
+
+<h2>Änderungen dieser Nutzungsbedingungen</h2>
+    <p>Der Dienstanbieter kann seine Nutzungsbedingungen regelmäßig aktualisieren. Wir empfehlen Ihnen daher, diese Seite regelmäßig auf Änderungen zu prüfen. Der Dienstanbieter informiert Sie über Änderungen, indem er die neuen Nutzungsbedingungen auf dieser Seite veröffentlicht.</p>
+    <p>Frühere Fassungen dieser Nutzungsbedingungen werden aufbewahrt und sind auf Anfrage beim Dienstanbieter unter ergunsu.apps@gmail.com erhältlich.</p>
+    <p>Diese Nutzungsbedingungen gelten ab dem 23.12.2026</p>
+
+<h2>Kontakt</h2>
+    <p>Wenn Sie Fragen oder Anregungen zu den Nutzungsbedingungen haben, wenden Sie sich gerne an den Dienstanbieter unter ergunsu.apps@gmail.com.</p></article><ul class="mt-14 flex flex-wrap gap-x-8 gap-y-3 font-semibold text-accent"><li><a href="/de/apps/nap-schedule/privacy/" class="link">Datenschutzerklärung</a></li><li><a href="/de/apps/nap-schedule/support/" class="link">Support</a></li></ul></main><footer class="border-t border-line text-small"><div class="shell grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-4"><div><h2 class="font-semibold">KoalaNap</h2><ul class="mt-3 text-muted"><li><a href="/de/apps/nap-schedule/support/" class="inline-block py-1.5 hover:text-ink hover:underline">Support</a></li><li><a href="/de/apps/nap-schedule/privacy/" class="inline-block py-1.5 hover:text-ink hover:underline">Datenschutz</a></li><li><a href="/de/apps/nap-schedule/terms/" class="inline-block py-1.5 hover:text-ink hover:underline">Bedingungen</a></li></ul></div><div><h2 class="font-semibold">Apps</h2><ul class="mt-3 text-muted"><li><a href="/de/apps/planner/" class="inline-block py-1.5 hover:text-ink hover:underline">Planly</a></li><li><a href="/de/apps/pdf-converter/" class="inline-block py-1.5 hover:text-ink hover:underline">File2PDF</a></li><li><a href="/de/apps/bubble-level/" class="inline-block py-1.5 hover:text-ink hover:underline">Bubble Level</a></li><li><a href="/de/apps/glp1-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">Pandi</a></li><li><a href="/de/apps/nap-schedule/" class="inline-block py-1.5 hover:text-ink hover:underline">KoalaNap</a></li><li><a href="/de/apps/strength-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">Strength Tracker</a></li><li><a href="/de/apps/water-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">WaterSync</a></li></ul></div><div><h2 class="font-semibold">Anderswo</h2><ul class="mt-3 text-muted"><li><a href="https://x.com/hurkanergunsu" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">X</a></li><li><a href="https://github.com/HurkanErgunsu" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">GitHub</a></li><li><a href="https://de.linkedin.com/in/turan-h%C3%BCrkan-erg%C3%BCnsu-8b293a252" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">LinkedIn</a></li><li><a href="https://www.instagram.com/hurkanergunsu/" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">Instagram</a></li><li><a href="https://apps.apple.com/us/developer/turan-hurkan-ergunsu/id1842106410" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">App Store</a></li></ul></div><div><h2 class="font-semibold">Rechtliches</h2><ul class="mt-3 text-muted"><li><a href="/de/imprint/" class="inline-block py-1.5 hover:text-ink hover:underline">Impressum</a></li><li><a href="/de/privacy/" class="inline-block py-1.5 hover:text-ink hover:underline">Datenschutz</a></li></ul></div></div><p class="shell pb-10 text-muted">© Turan Hürkan Ergünsu. Alle Rechte vorbehalten.</p></footer></div></div>
+  </body>
+</html>

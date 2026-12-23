@@ -1,90 +1,106 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kullanım Koşulları — Pandi: GLP-1 Tracker App</title>
-  <meta name="description" content="Turan Hürkan Ergünsu tarafından geliştirilen Pandi: GLP-1 Tracker App mobil uygulamasının kullanım koşulları.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Runs before first paint: colour mode, plus the two controls every page shares (theme button, menus).
+      // Plain script so the static legal pages work without the app bundle.
+      ;(function () {
+        var html = document.documentElement
+        var store = function (key, value) {
+          try {
+            if (value === undefined) return localStorage.getItem(key)
+            localStorage.setItem(key, value)
+          } catch (e) {}
+        }
+        var saved = store('theme')
+        var dark = matchMedia('(prefers-color-scheme: dark)').matches
+        html.dataset.theme = saved === 'light' || saved === 'dark' ? saved : dark ? 'dark' : 'light'
+        document.addEventListener('click', function (event) {
+          if (event.target.closest('[data-theme-toggle]')) {
+            html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark'
+            store('theme', html.dataset.theme)
+          }
+          var language = event.target.closest('[data-set-lang]')
+          if (language) store('lang', language.hreflang)
+          document.querySelectorAll('details[data-menu][open]').forEach(function (menu) {
+            if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false
+          })
+        })
+        document.addEventListener('keydown', function (event) {
+          if (event.key !== 'Escape') return
+          var menu = document.querySelector('details[data-menu][open]')
+          if (menu) {
+            menu.open = false
+            menu.firstElementChild.focus()
+          }
+        })
+      })()
+    </script>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <title>Kullanım Koşulları | Pandi: GLP-1 Tracker App</title>
+    <meta name="description" content="Turan Hürkan Ergünsu tarafından geliştirilen Pandi: GLP-1 Tracker App mobil uygulamasının kullanım koşulları.">
     <link rel="canonical" href="https://ergunsu.com/tr/apps/glp1-tracker/terms/">
     <link rel="alternate" hreflang="en" href="https://ergunsu.com/apps/glp1-tracker/terms/">
-    <link rel="alternate" hreflang="de" href="https://ergunsu.com/de/apps/glp1-tracker/terms/">
     <link rel="alternate" hreflang="tr" href="https://ergunsu.com/tr/apps/glp1-tracker/terms/">
+    <link rel="alternate" hreflang="de" href="https://ergunsu.com/de/apps/glp1-tracker/terms/">
     <link rel="alternate" hreflang="x-default" href="https://ergunsu.com/apps/glp1-tracker/terms/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Turan Hürkan Ergünsu">
-    <meta property="og:title" content="Kullanım Koşulları — Pandi: GLP-1 Tracker App">
+    <meta property="og:title" content="Kullanım Koşulları | Pandi: GLP-1 Tracker App">
     <meta property="og:description" content="Turan Hürkan Ergünsu tarafından geliştirilen Pandi: GLP-1 Tracker App mobil uygulamasının kullanım koşulları.">
     <meta property="og:url" content="https://ergunsu.com/tr/apps/glp1-tracker/terms/">
-    <meta property="og:image" content="https://ergunsu.com/og/pandi.png">
+    <meta property="og:image" content="https://ergunsu.com/og/glp1-tracker.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Kullanım Koşulları — Pandi: GLP-1 Tracker App">
+    <meta property="og:image:alt" content="Kullanım Koşulları | Pandi: GLP-1 Tracker App">
     <meta property="og:locale" content="tr_TR">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="de_DE">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Kullanım Koşulları — Pandi: GLP-1 Tracker App">
+    <meta name="twitter:title" content="Kullanım Koşulları | Pandi: GLP-1 Tracker App">
     <meta name="twitter:description" content="Turan Hürkan Ergünsu tarafından geliştirilen Pandi: GLP-1 Tracker App mobil uygulamasının kullanım koşulları.">
-    <meta name="twitter:image" content="https://ergunsu.com/og/pandi.png">
-    <meta name="theme-color" content="#ffffff">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ergunsu.com/tr/apps/glp1-tracker/terms/#webpage","url":"https://ergunsu.com/tr/apps/glp1-tracker/terms/","name":"Kullanım Koşulları — Pandi: GLP-1 Tracker App","description":"Turan Hürkan Ergünsu tarafından geliştirilen Pandi: GLP-1 Tracker App mobil uygulamasının kullanım koşulları.","inLanguage":"tr","isPartOf":{"@id":"https://ergunsu.com/#website"},"dateModified":"2026-12-22","breadcrumb":{"@id":"https://ergunsu.com/tr/apps/glp1-tracker/terms/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://ergunsu.com/tr/apps/glp1-tracker/terms/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://ergunsu.com/tr/"},{"@type":"ListItem","position":2,"name":"Projeler","item":"https://ergunsu.com/tr/projects/"},{"@type":"ListItem","position":3,"name":"Pandi","item":"https://ergunsu.com/tr/projects/pandi/"},{"@type":"ListItem","position":4,"name":"Kullanım Koşulları","item":"https://ergunsu.com/tr/apps/glp1-tracker/terms/"}]},{"@type":"WebSite","@id":"https://ergunsu.com/#website","url":"https://ergunsu.com/","name":"Turan Hürkan Ergünsu","inLanguage":["en","de","tr"],"publisher":{"@id":"https://ergunsu.com/#person"}}]}</script>
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/apps/legal.css">
-</head>
-<body>
-  <header class="legal-header">
-    <div class="legal-shell legal-header-inner">
-      <a class="legal-back" href="/tr/projects/pandi/" aria-label="Geri">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="M12 19l-7-7 7-7"></path></svg>
-      </a>
-      <details class="legal-langs">
-        <summary><span class="sr-only">Dil: </span>TR<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
-        <ul><li><a href="/apps/glp1-tracker/terms/" hreflang="en" lang="en">English</a></li><li><a href="/de/apps/glp1-tracker/terms/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/tr/apps/glp1-tracker/terms/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li></ul>
-      </details>
-    </div>
-  </header>
-  <main class="legal-shell legal-main">
-    <nav class="legal-breadcrumbs" aria-label="Sayfa konumu"><ol>
-      <li><a href="/tr/">Ana Sayfa</a></li>
-      <li><a href="/tr/projects/">Projeler</a></li>
-      <li><a href="/tr/projects/pandi/">Pandi</a></li>
-      <li aria-current="page">Kullanım Koşulları</li>
-    </ol></nav>
-    <p class="legal-updated"><time datetime="2026-12-22">Son güncelleme: 22 Aralık 2026</time></p>
-    <article class="legal-content">
-<p class="legal-notice">Bu metin kolaylık sağlamak amacıyla sunulan bir çeviridir; herhangi bir farklılık durumunda İngilizce sürüm esas alınır.</p>
-<strong>Kullanım Koşulları</strong>
+    <meta name="twitter:image" content="https://ergunsu.com/og/glp1-tracker.png">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ergunsu.com/tr/apps/glp1-tracker/terms/#webpage","url":"https://ergunsu.com/tr/apps/glp1-tracker/terms/","name":"Kullanım Koşulları | Pandi: GLP-1 Tracker App","description":"Turan Hürkan Ergünsu tarafından geliştirilen Pandi: GLP-1 Tracker App mobil uygulamasının kullanım koşulları.","inLanguage":"tr","isPartOf":{"@id":"https://ergunsu.com/#website"},"dateModified":"2026-12-23","breadcrumb":{"@id":"https://ergunsu.com/tr/apps/glp1-tracker/terms/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://ergunsu.com/tr/apps/glp1-tracker/terms/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://ergunsu.com/tr/"},{"@type":"ListItem","position":2,"name":"Pandi","item":"https://ergunsu.com/tr/apps/glp1-tracker/"},{"@type":"ListItem","position":3,"name":"Kullanım Koşulları | Pandi: GLP-1 Tracker App","item":"https://ergunsu.com/tr/apps/glp1-tracker/terms/"}]},{"@type":"WebSite","@id":"https://ergunsu.com/#website","url":"https://ergunsu.com/","name":"Turan Hürkan Ergünsu","inLanguage":["en","tr","de"],"publisher":{"@id":"https://ergunsu.com/#person"}}]}</script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DNRhZhh3.css">
+  </head>
+  <body>
+    <div id="root"><div class="app-scope" style="--ground:#b83c24;--ink-on-ground:#fff6ec;--accent-light:#b0381f;--accent-dark:#ff9a7d"><header class="shell relative z-10 flex h-20 items-center justify-between gap-2"><a href="#main" class="sr-only z-30 rounded-full bg-ink px-5 py-3 font-semibold text-page focus:not-sr-only focus:absolute focus:top-3">İçeriğe geç</a><a href="/tr/" class="-ml-1 rounded-lg px-1 py-2 font-bold tracking-tight"><span class="hidden sm:inline">Turan Hürkan Ergünsu</span><span class="sm:hidden">Hürkan Ergünsu</span></a><div class="flex items-center"><nav aria-label="Ana menü" class="hidden md:block"><ul class="flex"><li><a href="/tr/#apps" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Uygulamalar</a></li><li><a href="/tr/#about" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">Hakkımda</a></li><li><a href="/tr/#contact" class="inline-flex h-11 items-center rounded-full px-3.5 text-small font-semibold hover:bg-current/10">İletişim</a></li></ul></nav><details data-menu="true" class="group relative"><summary class="flex h-11 items-center gap-1 rounded-full px-3 text-small font-semibold hover:bg-current/10"><span class="sr-only">Dil: </span>TR<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 transition-transform group-open:rotate-180"><path d="m6 9 6 6 6-6"></path></svg></summary><ul class="absolute top-full right-0 z-20 mt-2 min-w-40 rounded-field border border-line bg-page p-1.5 text-ink shadow-float"><li><a href="/apps/glp1-tracker/terms/" hrefLang="en" lang="en" data-set-lang="true" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">English</a></li><li><a href="/tr/apps/glp1-tracker/terms/" hrefLang="tr" lang="tr" data-set-lang="true" aria-current="page" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">Türkçe</a></li><li><a href="/de/apps/glp1-tracker/terms/" hrefLang="de" lang="de" data-set-lang="true" class="block rounded-xl px-3 py-2.5 text-small hover:bg-surface aria-[current=page]:font-bold">Deutsch</a></li></ul></details><button type="button" data-theme-toggle="true" aria-label="Açık ve koyu tema arasında geçiş yap" class="grid size-11 place-items-center rounded-full hover:bg-current/10 md:-mr-2.5"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 icon-moon"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 icon-sun"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg></button><details data-menu="true" class="relative -mr-2.5 md:hidden"><summary aria-label="Ana menü" class="grid size-11 place-items-center rounded-full"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><path d="M4 8h16M4 16h16"></path></svg></summary><ul class="absolute top-full right-0 z-20 mt-2 min-w-40 rounded-field border border-line bg-page p-1.5 text-ink shadow-float"><li><a href="/tr/#apps" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Uygulamalar</a></li><li><a href="/tr/#about" class="block rounded-xl px-3 py-2.5 hover:bg-surface">Hakkımda</a></li><li><a href="/tr/#contact" class="block rounded-xl px-3 py-2.5 hover:bg-surface">İletişim</a></li></ul></details></div></header><main id="main" class="shell pt-8 pb-section"><nav aria-label="Sayfa konumu" class="text-small text-muted"><ol class="flex flex-wrap gap-2"><li><a href="/tr/" class="link">Ana sayfa</a> /</li><li><a href="/tr/apps/glp1-tracker/" class="link">Pandi</a> /</li><li aria-current="page">Kullanım Koşulları</li></ol></nav><p class="mt-10 mb-5 text-small text-muted"><time dateTime="2026-12-23">Son güncelleme: 23 Aralık 2026</time></p><p class="mb-8 max-w-[46rem] rounded-field bg-surface p-5 text-small">Bu metin kolaylık sağlamak amacıyla sunulan bir çeviridir; herhangi bir farklılık durumunda İngilizce sürüm esas alınır.</p><article class="legal"><h1>Kullanım Koşulları</h1>
     <p>Bu Kullanım Koşulları, mobil cihazlara yönelik Pandi: GLP-1 Tracker App uygulaması ile Turan Hürkan Ergünsu tarafından işletilen ilgili tüm hizmetler (hep birlikte "Uygulama") için geçerlidir. Turan Hürkan Ergünsu bundan sonra "Hizmet Sağlayıcı" olarak anılacaktır.</p>
     <p>Uygulamayı indirerek veya kullanarak bu Kullanım Koşullarını kabul etmiş olursunuz. Uygulamayı kullanmadan önce bu koşulları dikkatlice okumalısınız.</p>
 
-<strong>Tıbbi Tavsiye Değildir</strong>
+<h2>Tıbbi Tavsiye Değildir</h2>
     <p>Uygulama bir takip aracıdır, tıbbi cihaz değildir. Tıbbi tavsiye vermez; hiçbir hastalığı veya tıbbi durumu teşhis etmez, tedavi etmez, iyileştirmez ya da önlemez. Hiçbir zaman bir doza veya ilaca başlamanızı, dozu değiştirmenizi, atlamanızı, almanızı ya da bırakmanızı söylemez. Tahmini ilaç seviyeleri yayımlanmış verilere dayalı genel yaklaşımlardır, ölçüm değildir ve doz kararları için kullanılmamalıdır.</p>
     <p>Her zaman ilacınızı yazan hekimin talimatlarına uyunuz ve aklınıza takılan her konuda hekiminize veya eczacınıza danışınız. Acil durumda yerel acil numarayı arayınız.</p>
 
-<strong>Pandi Plus Abonelikleri ve Satın Alımları</strong>
+<h2>Pandi Plus Abonelikleri ve Satın Alımları</h2>
     <p>Pandi Plus; aylık veya yıllık abonelik (yıllık plan 7 günlük ücretsiz deneme içerir) ya da tek seferlik ömür boyu satın alma olarak sunulur. Fiyatlar satın alma öncesinde gösterilir. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir. Aboneliklerinizi istediğiniz zaman mağaza hesabı ayarlarınızdan yönetebilir veya iptal edebilirsiniz.</p>
     <p>Apple App Store üzerinden yapılan satın alımlar ve indirmeler için <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standart Son Kullanıcı Lisans Sözleşmesi (EULA)</a> de geçerlidir.</p>
 
-<strong>Ticari Markalar</strong>
+<h2>Ticari Markalar</h2>
     <p>İlaç adları sahiplerinin ticari markalarıdır. Uygulama bu şirketlerle bağlantılı değildir ve onlar tarafından onaylanmamıştır.</p>
 
-<strong>Uygulamayı Kullanma Lisansı</strong>
+<h2>Uygulamayı Kullanma Lisansı</h2>
     <p>Bu Koşullara uymanız kaydıyla Hizmet Sağlayıcı, Uygulamayı kişisel veya şirket içi ticari amaçlarla bir mobil cihaza yüklemeniz ve kullanmanız için size sınırlı, münhasır olmayan, devredilemez ve geri alınabilir bir lisans verir. Yürürlükteki mevzuatın açıkça izin verdiği haller ve yalnızca bu izin kapsamı dışında, Uygulamayı çoğaltamaz, dağıtamaz, değiştiremez, Uygulamadan türev çalışmalar oluşturamaz, Uygulamaya tersine mühendislik uygulayamaz, Uygulamayı kaynak koda dönüştüremez veya parçalarına ayıramazsınız.</p>
 
-<strong>Fikri Mülkiyet</strong>
+<h2>Fikri Mülkiyet</h2>
     <p>Hizmet Sağlayıcı; kodu, tasarımı, ticari markaları, hizmet markaları, ticari unvanları, logoları ve marka unsurları (bundan sonra "Fikri Mülkiyet") dahil olmak üzere Uygulamaya ilişkin tüm fikri mülkiyet haklarını elinde tutar. Bu Koşullardaki hiçbir hüküm, Hizmet Sağlayıcının ticari markalarını, logolarını veya marka unsurlarını herhangi bir amaçla kullanmanız için size lisans veya hak tanımaz. Uygulamada veya Uygulama üzerinde gösterilen telif hakkı, ticari marka veya diğer mülkiyet bildirimlerini kaldırmamayı, değiştirmemeyi veya gizlememeyi kabul edersiniz.</p>
 
-<strong>Fesih</strong>
+<h2>Fesih</h2>
     <p>Bu Koşulları esaslı olarak ihlal etmeniz halinde Hizmet Sağlayıcı, Uygulamaya veya hizmetlere erişiminizi askıya alabilir. Hizmet Sağlayıcı ihlali size yazılı olarak bildirecek ve ihlalin giderilebilir nitelikte olması halinde, ihlali gidermek için bildirimin alınmasından itibaren 14 gün süreniz olacaktır. İhlali bu süre içinde gidermemeniz halinde Hizmet Sağlayıcı erişiminizi sonlandırabilir.</p>
     <p>Yürürlükteki mevzuatı ihlal etmeniz, fikri mülkiyet haklarını çiğnemeniz veya diğer kullanıcılara ya da Hizmet Sağlayıcıya zarar verebilecek faaliyetlerde bulunmanız halinde Hizmet Sağlayıcı, erişiminizi bildirimde bulunmaksızın derhal askıya alabilir veya sonlandırabilir.</p>
     <p>Fesih halinde Uygulamayı kullanma hakkınız sona erer ve tüm kopyalarını cihazlarınızdan silmeniz gerekir.</p>
     <p>Bu Uygulamaya erişerek ve Uygulamayı kullanarak, bulunduğunuz yargı bölgesinde Uygulamayı kullanmanıza yasal olarak izin verildiğini beyan edersiniz. Uygulamayı kullanmak için en az 16 yaşında (yargı bölgenizdeki dijital rıza yaşı) olmanız gerekir. 16 yaşın altındaysanız, bu Koşulların sizin adınıza bir ebeveyn veya yasal vasi tarafından incelenmesi ve kabul edilmesi gerekir.</p>
     <p>Uygulamanın, Uygulamanın herhangi bir bölümünün veya Hizmet Sağlayıcının ticari markalarının izinsiz olarak kopyalanması ya da değiştirilmesi kesinlikle yasaktır. Uygulamanın kaynak kodunu elde etmeye, Uygulamayı başka dillere çevirmeye veya türev sürümlerini oluşturmaya yönelik her türlü girişime izin verilmez. Uygulamaya ilişkin tüm ticari markalar, telif hakları, veri tabanı hakları ve diğer fikri mülkiyet hakları Hizmet Sağlayıcının mülkiyetinde kalır.</p>
 
-<strong>Kullanıcı Tarafından Oluşturulan İçerik ve Kabul Edilebilir Kullanım</strong>
+<h2>Kullanıcı Tarafından Oluşturulan İçerik ve Kabul Edilebilir Kullanım</h2>
     <p>Bu Uygulama, kullanıcıların içerik yayımlamasına, paylaşmasına veya yüklemesine izin veriyorsa, aşağıdaki nitelikteki içerikleri yayımlamamayı kabul edersiniz:</p>
     <ul>
       <li>Yasa dışı olan veya üçüncü tarafların fikri mülkiyet haklarını (telif hakkı, ticari marka, patent) ihlal eden</li>
@@ -112,7 +128,7 @@
     <p>Uygulama, kaydettiğiniz verileri cihazınızda saklar. Mobil cihazınızın ve Uygulamaya erişimin güvenliğini sağlamak ve doğru bilgi kaydetmek sizin sorumluluğunuzdadır.</p>
     <p>Hizmet Sağlayıcı, mobil cihazınızın resmi işletim sistemi tarafından getirilen yazılım kısıtlamalarının ve sınırlamalarının kaldırılması anlamına gelen jailbreak veya root işlemlerini mobil cihazınızda yapmamanızı önemle tavsiye eder. Bu tür işlemler mobil cihazınızı kötü amaçlı yazılımlara, virüslere ve zararlı programlara açık hale getirebilir, mobil cihazınızın güvenlik özelliklerini tehlikeye atabilir ve Uygulamanın düzgün çalışmamasına veya hiç çalışmamasına neden olabilir.</p>
 
-<strong>Üçüncü Taraf Hizmetler</strong>
+<h2>Üçüncü Taraf Hizmetler</h2>
     <ul>
       <li><a href="https://mixpanel.com/legal/terms-of-use/" target="_blank" rel="noopener noreferrer">Mixpanel</a></li>
       <li><a href="https://www.revenuecat.com/terms" target="_blank" rel="noopener noreferrer">RevenueCat</a></li>
@@ -122,7 +138,7 @@
     <p>Benzer şekilde, Hizmet Sağlayıcı uygulamayı kullanımınızdan her zaman sorumluluk üstlenemez. Örneğin, cihazınızın şarjlı kalmasını sağlamak sizin sorumluluğunuzdadır. Cihazınızın şarjı biterse ve Hizmete erişemezseniz Hizmet Sağlayıcı sorumlu tutulamaz.</p>
     <p>Bu Koşulların hiçbir hükmü, yürürlükteki tüketicinin korunması mevzuatı kapsamında sahip olduğunuz ve hukuken ortadan kaldırılamayan hiçbir hakkı sınırlamaz.</p>
 
-<strong>Sorumluluğun Sınırlandırılması</strong>
+<h2>Sorumluluğun Sınırlandırılması</h2>
     <p>Yasaların izin verdiği azami ölçüde Hizmet Sağlayıcı, bu tür zararların olasılığı kendisine bildirilmiş olsa dahi, kâr kaybı, veri kaybı veya iş kesintisi dahil ancak bunlarla sınırlı olmamak üzere hiçbir dolaylı, arızi, özel, netice kabilinden veya cezai zarardan sorumlu tutulamaz.</p>
     <p>Bununla birlikte Hizmet Sağlayıcı aşağıdakilerden tam olarak sorumludur:</p>
     <ul>
@@ -133,16 +149,16 @@
     <p>Yasaların izin verdiği azami ölçüde Hizmet Sağlayıcının herhangi bir talebe ilişkin toplam sorumluluğu, talepten önceki 12 ay içinde Uygulama için Hizmet Sağlayıcıya ödediğiniz tutarı veya yürürlükteki mevzuat uyarınca ödenmesi gereken asgari tutarı (hangisi daha yüksekse) aşamaz. Uygulamanın ücretsiz olarak sunulması halinde bu, Hizmet Sağlayıcının sorumluluğunun yürürlükteki mevzuatın izin verdiği asgari tutarla sınırlı olduğu anlamına gelir.</p>
     <p>Hizmet Sağlayıcı, bu Uygulama aracılığıyla sağlanan üçüncü taraf bilgilerine tamamen güvenmeniz sonucunda uğrayacağınız doğrudan veya dolaylı hiçbir kayıptan ya da üçüncü taraflarca sağlanan içeriklerdeki yanlışlıklardan sorumluluk kabul etmez.</p>
 
-<strong>Tazminat</strong>
+<h2>Tazminat</h2>
     <p>Yasaların izin verdiği azami ölçüde; bu Koşulları ihlal etmenizden veya Uygulamayı kasıtlı olarak kötüye kullanmanızdan (bu Koşullara aykırı olarak gönderdiğiniz Kullanıcı Tarafından Oluşturulan İçerik dahil) kaynaklanan veya bunlarla doğrudan ilgili olan makul avukatlık ücretleri dahil her türlü talep, yükümlülük, zarar, kayıp ve masrafa karşı Hizmet Sağlayıcıyı, bağlı kuruluşlarını, yöneticilerini, direktörlerini, çalışanlarını ve temsilcilerini tazmin etmeyi ve zarardan ari tutmayı kabul edersiniz.</p>
     <p>Bu tazminat yükümlülüğü, Hizmet Sağlayıcının kendi ihmalinden, bu Koşulları ihlal etmesinden veya yürürlükteki mevzuata aykırı davranmasından kaynaklanan talepler için geçerli değildir. Tüketicinin tazminat yükümlülüğünün yasalarla kısıtlandığı yargı bölgelerinde bu hüküm, izin verilen azami ölçüyle sınırlı olarak uygulanır.</p>
     <p>Hizmet Sağlayıcı, ileride uygulamayı güncellemek isteyebilir. Uygulama şu anda işletim sistemine ilişkin gereksinimlere göre sunulmaktadır; bu gereksinimler (ve uygulamanın sunulacağı ek sistemlere ilişkin gereksinimler) değişebilir ve uygulamayı kullanmaya devam etmek istiyorsanız güncellemeleri indirmeniz gerekecektir. Hizmet Sağlayıcı, uygulamayı her zaman sizin için uygun ve/veya cihazınızda yüklü olan işletim sistemi sürümüyle uyumlu olacak şekilde güncelleyeceğini garanti etmez. Güncellemeler size sunulduğunda bunları kabul etmeniz gerekir; kabul etmemeyi seçerseniz Hizmet Sağlayıcı önceki sürümleri desteklemeyi bırakabilir ve Uygulama düzgün çalışmayabilir. Hizmet Sağlayıcı ayrıca uygulamayı sunmayı bırakmak isteyebilir ve size fesih bildiriminde bulunmaksızın uygulamanın kullanımını herhangi bir zamanda sonlandırabilir. Size aksi bildirilmedikçe, herhangi bir fesih durumunda (a) bu koşullar kapsamında size tanınan haklar ve lisanslar sona erer; (b) uygulamayı kullanmayı bırakmanız ve (gerekirse) cihazınızdan silmeniz gerekir.</p>
 
-<strong>Uygulanacak Hukuk ve Yetkili Mahkeme</strong>
+<h2>Uygulanacak Hukuk ve Yetkili Mahkeme</h2>
     <p>Bu Kullanım Koşulları, emredici tüketicinin korunması mevzuatının aksini öngördüğü haller dışında, kanunlar ihtilafı kuralları hariç olmak üzere Hizmet Sağlayıcının yerleşik olduğu yargı bölgesinin yasalarına tabidir.</p>
     <p>Bu Koşullardan kaynaklanan veya bunlarla ilgili her türlü uyuşmazlık, yürürlükteki mevzuat uyarınca yetkili olan mahkemeler önüne getirilecektir. Bu hükümdeki hiçbir husus, emredici mevzuat uyarınca yetkili olan bir mahkemede dava açma hakkınızı sınırlamaz.</p>
 
-<strong>DSA Uyumu (Dijital Hizmetler Yasası)</strong>
+<h2>DSA Uyumu (Dijital Hizmetler Yasası)</h2>
     <p>Uygulamanın Dijital Hizmetler Yasası'nda (Tüzük (AB) 2022/2065, "DSA") tanımlandığı şekliyle bir aracı hizmet olması halinde, yukarıdaki koşullara ek olarak aşağıdaki hükümler uygulanır.</p>
     <p>İrtibat Noktası: Hizmet Sağlayıcı, AB makamları ve hizmet alıcılarıyla doğrudan iletişim için ergunsu.apps@gmail.com adresinden ulaşılabilen tek bir irtibat noktası bulundurur. Hizmet Sağlayıcının Avrupa Birliği dışında yerleşik olması halinde, DSA'nın 13. maddesi uyarınca AB'de bir yasal temsilci atanmıştır.</p>
     <p>İçerik Denetimi ve Gerekçe Bildirimi: Hizmet Sağlayıcı bir içeriğe erişimi kısıtladığında, bir hesabı askıya aldığında veya sonlandırdığında ya da Uygulamanın özelliklerinin kullanılabilirliğini başka şekilde sınırladığında, etkilenen kullanıcıya açık ve somut bir gerekçe bildirimi sunulacaktır. Bu bildirim, DSA'nın 17. maddesi uyarınca kısıtlamanın niteliğini, kararın yasal veya sözleşmesel dayanağını ve mevcut başvuru yollarına ilişkin bilgileri içerecektir.</p>
@@ -151,30 +167,18 @@
     <p>Şeffaflık Raporlaması: Hizmet Sağlayıcı, DSA'nın 24. maddesi uyarınca alınan bildirimlerin hacmi, yapılan işlemler ve kullanılan otomatik araçlar dahil olmak üzere içerik denetimi faaliyetlerini kapsayan dönemsel şeffaflık raporları yayımlar. Raporlar, ergunsu.apps@gmail.com adresinden talep edilmesi halinde erişime sunulur.</p>
     <p>Bu DSA hükümleri, Uygulamanın DSA kapsamında aracı hizmet niteliği taşıdığı ölçüde uygulanır ve yürürlükteki tüketicinin korunması veya veri koruma mevzuatı kapsamındaki hiçbir hak veya yükümlülüğün yerine geçmez ya da bunları sınırlamaz.</p>
 
-<strong>Hükümlerin Bölünebilirliği</strong>
+<h2>Hükümlerin Bölünebilirliği</h2>
     <p>Bu Kullanım Koşullarının herhangi bir hükmünün yetkili bir mahkeme tarafından geçersiz, hukuka aykırı veya uygulanamaz bulunması halinde, söz konusu hüküm geçerli ve uygulanabilir hale gelmesi için gereken asgari ölçüde değiştirilir ve bu Koşulların geri kalan hükümleri tam olarak yürürlükte kalmaya devam eder.</p>
 
-<strong>Sözleşmenin Bütünlüğü</strong>
+<h2>Sözleşmenin Bütünlüğü</h2>
     <p>Bu Kullanım Koşulları, Gizlilik Politikası ile birlikte, Uygulamayı kullanımınıza ilişkin olarak sizinle Hizmet Sağlayıcı arasındaki sözleşmenin tamamını oluşturur ve önceki tüm anlaşma veya mutabakatların yerine geçer.</p>
 
-<strong>Bu Kullanım Koşullarındaki Değişiklikler</strong>
+<h2>Bu Kullanım Koşullarındaki Değişiklikler</h2>
     <p>Hizmet Sağlayıcı, Kullanım Koşullarını dönemsel olarak güncelleyebilir. Bu nedenle, değişiklikler için bu sayfayı düzenli olarak incelemeniz tavsiye edilir. Hizmet Sağlayıcı, yeni Kullanım Koşullarını bu sayfada yayımlayarak yapılan değişiklikleri size bildirecektir.</p>
     <p>Bu Kullanım Koşullarının önceki sürümleri saklanacak ve ergunsu.apps@gmail.com adresinden Hizmet Sağlayıcı ile iletişime geçilerek talep edilmesi halinde erişime sunulacaktır.</p>
     <p>Bu Kullanım Koşulları 22.12.2026 tarihinden itibaren geçerlidir.</p>
 
-<strong>Bize Ulaşın</strong>
-    <p>Kullanım Koşulları hakkında herhangi bir sorunuz veya öneriniz varsa, lütfen ergunsu.apps@gmail.com adresi üzerinden Hizmet Sağlayıcı ile iletişime geçmekten çekinmeyiniz.</p>
-    </article>
-    <footer class="legal-footer">
-      <a class="legal-footer-link" href="../privacy/">Gizlilik Politikası</a>
-      <a class="legal-footer-link" href="/tr/imprint/">Yasal Bildirim</a>
-      <p class="legal-footer-copy">© SH Production. Tüm hakları saklıdır.</p>
-    </footer>
-  </main>
-  <script>
-    const langs = document.querySelector('.legal-langs')
-    document.addEventListener('pointerdown', (e) => { if (!langs.contains(e.target)) langs.open = false })
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && langs.open) { langs.open = false; langs.firstElementChild.focus() } })
-  </script>
-</body>
+<h2>Bize Ulaşın</h2>
+    <p>Kullanım Koşulları hakkında herhangi bir sorunuz veya öneriniz varsa, lütfen ergunsu.apps@gmail.com adresi üzerinden Hizmet Sağlayıcı ile iletişime geçmekten çekinmeyiniz.</p></article><ul class="mt-14 flex flex-wrap gap-x-8 gap-y-3 font-semibold text-accent"><li><a href="/tr/apps/glp1-tracker/privacy/" class="link">Gizlilik Politikası</a></li><li><a href="/tr/apps/glp1-tracker/support/" class="link">Destek</a></li></ul></main><footer class="border-t border-line text-small"><div class="shell grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-4"><div><h2 class="font-semibold">Pandi</h2><ul class="mt-3 text-muted"><li><a href="/tr/apps/glp1-tracker/support/" class="inline-block py-1.5 hover:text-ink hover:underline">Destek</a></li><li><a href="/tr/apps/glp1-tracker/privacy/" class="inline-block py-1.5 hover:text-ink hover:underline">Gizlilik</a></li><li><a href="/tr/apps/glp1-tracker/terms/" class="inline-block py-1.5 hover:text-ink hover:underline">Koşullar</a></li></ul></div><div><h2 class="font-semibold">Uygulamalar</h2><ul class="mt-3 text-muted"><li><a href="/tr/apps/planner/" class="inline-block py-1.5 hover:text-ink hover:underline">Planly</a></li><li><a href="/tr/apps/pdf-converter/" class="inline-block py-1.5 hover:text-ink hover:underline">File2PDF</a></li><li><a href="/tr/apps/bubble-level/" class="inline-block py-1.5 hover:text-ink hover:underline">Bubble Level</a></li><li><a href="/tr/apps/glp1-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">Pandi</a></li><li><a href="/tr/apps/nap-schedule/" class="inline-block py-1.5 hover:text-ink hover:underline">KoalaNap</a></li><li><a href="/tr/apps/strength-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">Strength Tracker</a></li><li><a href="/tr/apps/water-tracker/" class="inline-block py-1.5 hover:text-ink hover:underline">WaterSync</a></li></ul></div><div><h2 class="font-semibold">Diğer yerler</h2><ul class="mt-3 text-muted"><li><a href="https://x.com/hurkanergunsu" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">X</a></li><li><a href="https://github.com/HurkanErgunsu" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">GitHub</a></li><li><a href="https://de.linkedin.com/in/turan-h%C3%BCrkan-erg%C3%BCnsu-8b293a252" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">LinkedIn</a></li><li><a href="https://www.instagram.com/hurkanergunsu/" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">Instagram</a></li><li><a href="https://apps.apple.com/us/developer/turan-hurkan-ergunsu/id1842106410" target="_blank" rel="noopener noreferrer" class="inline-block py-1.5 hover:text-ink hover:underline">App Store</a></li></ul></div><div><h2 class="font-semibold">Yasal</h2><ul class="mt-3 text-muted"><li><a href="/tr/imprint/" class="inline-block py-1.5 hover:text-ink hover:underline">Yasal Bildirim</a></li><li><a href="/tr/privacy/" class="inline-block py-1.5 hover:text-ink hover:underline">Gizlilik</a></li></ul></div></div><p class="shell pb-10 text-muted">© Turan Hürkan Ergünsu. Tüm hakları saklıdır.</p></footer></div></div>
+  </body>
 </html>
