@@ -273,7 +273,7 @@ for (const { lang, key } of [...pages, { lang: 'en', key: null }]) {
   const html = fs.readFileSync(fileFor(urlPath), 'utf8')
   const urls = [...html.matchAll(/(?:href|src)="(\/[^"]*)"/g)].map((m) => m[1]).concat([...html.matchAll(/srcSet="([^"]*)"/gi)].flatMap((m) => m[1].split(',').map((s) => s.trim().split(' ')[0])))
   for (const url of urls) {
-    const [target, hash] = decode(url).split('#')
+    const [target, hash] = decode(url).replace(/\?v=\w+$/, '').split('#')
     const file = /\.\w+$/.test(target) ? path.join(DIST, target) : fileFor(target)
     checked++
     if (!fs.existsSync(file)) broken.add(`${urlPath} → ${url}`)

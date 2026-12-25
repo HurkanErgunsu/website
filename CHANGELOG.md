@@ -2,6 +2,7 @@
 
 ## Planly 2.1.0 (2026-12-25)
 - New Hazel app icon and mascot, the eight new store screenshots in EN/TR/DE, texts and FAQ from the 2.1.0 store listing, localized names in TR and DE.
+- Image addresses carry a version (`?v=`), so a replaced picture shows at once instead of the browser's cached old one.
 - Oak demo follows the app's six stages, up to the treehouse at 100 days.
 - Privacy policy and terms: the "Share usage data" switch, and five sentences that contradicted how the app handles data corrected.
 

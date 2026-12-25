@@ -1,6 +1,7 @@
 // Builds AVIF + WebP variants of every file in src/images/ into public/img/ (gitignored) and writes
 // src/images.gen.json, the list of images that exist. A page shows a placeholder for anything not listed,
 // so adding a picture means dropping the file in place. Outputs newer than their source are skipped.
+import { createHash } from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import sharp from 'sharp'
@@ -15,8 +16,9 @@ for (const file of fs.readdirSync(SRC, { recursive: true }).sort()) {
   if (!/\.(png|jpe?g|webp|avif)$/i.test(file)) continue
   const base = file.replace(/\.\w+$/, '').split(path.sep).join('/') // e.g. icons/planner
   if (sources[base]) throw new Error(`Two files for ${base}: keep one of ${file} and ${sources[base]}`)
-  const { width, height } = await sharp(path.join(SRC, file)).metadata()
-  manifest[base] = { w: width, h: height }
+  const source = fs.readFileSync(path.join(SRC, file))
+  const { width, height } = await sharp(source).metadata()
+  manifest[base] = { w: width, h: height, v: createHash('sha256').update(source).digest('hex').slice(0, 8) }
   sources[base] = file
 }
 fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + '\n')
@@ -27,7 +29,7 @@ for (const [base, file] of Object.entries(sources)) {
   const src = path.join(SRC, file)
   for (const w of widthsFor(base)) {
     for (const format of ['avif', 'webp']) {
-      const out = path.join(ROOT, 'public', imageUrl(base, w, format))
+      const out = path.join(ROOT, 'public', imageUrl(base, w, format).split('?')[0])
       if (fs.existsSync(out) && fs.statSync(out).mtimeMs > fs.statSync(src).mtimeMs) continue
       jobs.push(async () => {
         fs.mkdirSync(path.dirname(out), { recursive: true })
