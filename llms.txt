@@ -11,7 +11,7 @@ The site is available in English, German and Turkish. App pages are at /apps/{ap
 - [File2PDF: PDF Converter](https://ergunsu.com/apps/pdf-converter/): Convert photos, scans, Word and Excel to PDF in seconds, 100% offline. Your files never leave your phone.
 - [Precise Bubble Level](https://ergunsu.com/apps/bubble-level/): A precise spirit level in your pocket: four modes, real-time readings and a gentle buzz when it is level. Works offline.
 - [Pandi: GLP-1 Tracker App](https://ergunsu.com/apps/glp1-tracker/): Log a dose in two taps, see your estimated medication level and bring a clear summary to your next appointment. Your health data stays on your device. (Coming soon)
-- [KoalaNap: Power Nap Timer](https://ergunsu.com/apps/nap-schedule/): KoalaNap finds your best nap window, wakes you gently and keeps an eye on your caffeine. Your entries stay on your phone. (Coming soon)
+- [Napoala: Power Nap Timer](https://ergunsu.com/apps/nap-schedule/): Napoala suggests a nap window every day, times your nap and wakes you gently. Your entries stay on your device. (Coming soon)
 - [Strength Tracker](https://ergunsu.com/apps/strength-tracker/): A strength log that suggests your next set, shows which muscles have recovered and does the plate math for you. (Coming soon)
 - [WaterSync: Water Tracker](https://ergunsu.com/apps/water-tracker/): A smart water tracker that follows your day: drinking windows set around when you wake up and go to sleep. (Coming soon)
 
@@ -22,7 +22,7 @@ The site is available in English, German and Turkish. App pages are at /apps/{ap
 - [File2PDF: PDF Converter](https://ergunsu.com/tr/apps/pdf-converter/): Fotoğrafları, taramaları, Word ve Excel dosyalarını saniyeler içinde PDF yap. %100 çevrimdışı, dosyaların telefonundan çıkmaz.
 - [Precise Bubble Level](https://ergunsu.com/tr/apps/bubble-level/): Cebinde hassas bir su terazisi: dört mod, anlık ölçüm ve tam düzlükte hafif bir titreşim. Çevrimdışı çalışır.
 - [Pandi: GLP-1 Tracker App](https://ergunsu.com/tr/apps/glp1-tracker/): Dozunu iki dokunuşla kaydet, tahmini ilaç seviyeni gör ve bir sonraki randevuna net bir özetle git. Sağlık verilerin cihazında kalır. (Çok yakında)
-- [KoalaNap: Şekerleme Alarmı](https://ergunsu.com/tr/apps/nap-schedule/): KoalaNap en iyi şekerleme aralığını bulur, seni nazikçe uyandırır ve kafeinini takip eder. Kayıtların telefonunda kalır. (Çok yakında)
+- [Napoala: Power Nap Alarmı](https://ergunsu.com/tr/apps/nap-schedule/): Napoala her gün sana bir şekerleme penceresi önerir, süreyi tutar ve seni nazikçe uyandırır. Kayıtların cihazında kalır. (Çok yakında)
 - [Strength Tracker](https://ergunsu.com/tr/apps/strength-tracker/): Sıradaki setini öneren, hangi kaslarının toparlandığını gösteren ve plaka hesabını senin yerine yapan antrenman günlüğü. (Çok yakında)
 - [WaterSync: Water Tracker](https://ergunsu.com/tr/apps/water-tracker/): Gününü takip eden akıllı su takibi: uyandığın ve uyuduğun saate göre belirlenen içme aralıkları. (Çok yakında)
 
@@ -33,7 +33,7 @@ The site is available in English, German and Turkish. App pages are at /apps/{ap
 - [File2PDF: PDF Converter](https://ergunsu.com/de/apps/pdf-converter/): Mach Fotos, Scans, Word und Excel in Sekunden zu PDFs. 100 % offline, deine Dateien verlassen nie dein Handy.
 - [Precise Bubble Level](https://ergunsu.com/de/apps/bubble-level/): Eine präzise Wasserwaage für die Hosentasche: vier Modi, Echtzeitwerte und ein sanftes Vibrieren im Lot. Offline.
 - [Pandi: GLP-1 Tracker App](https://ergunsu.com/de/apps/glp1-tracker/): Dosis mit zwei Tipps eintragen, geschätzten Medikamentenspiegel sehen, klare Übersicht zum Termin mitbringen. Gesundheitsdaten bleiben auf dem Gerät. (Demnächst)
-- [KoalaNap: Powernap-Timer](https://ergunsu.com/de/apps/nap-schedule/): KoalaNap findet dein bestes Nap-Zeitfenster, weckt dich sanft und behält dein Koffein im Blick. Einträge bleiben auf dem Handy. (Demnächst)
+- [Napoala: Powernap-Timer](https://ergunsu.com/de/apps/nap-schedule/): Napoala schlägt dir jeden Tag ein Nap-Fenster vor, stoppt die Zeit und weckt dich sanft. Deine Einträge bleiben auf deinem Gerät. (Demnächst)
 - [Strength Tracker](https://ergunsu.com/de/apps/strength-tracker/): Ein Trainingstagebuch, das deinen nächsten Satz vorschlägt, erholte Muskeln zeigt und die Scheiben für dich ausrechnet. (Demnächst)
 - [WaterSync: Water Tracker](https://ergunsu.com/de/apps/water-tracker/): Ein smarter Wasser-Tracker, der deinem Tag folgt: Trinkfenster passend zu Aufstehen und Schlafengehen. (Demnächst)
 
@@ -54,9 +54,9 @@ The site is available in English, German and Turkish. App pages are at /apps/{ap
 - [Pandi: GLP-1 Tracker App: Support](https://ergunsu.com/apps/glp1-tracker/support/)
 - [Pandi: GLP-1 Tracker App: Privacy Policy](https://ergunsu.com/apps/glp1-tracker/privacy/)
 - [Pandi: GLP-1 Tracker App: Terms & Conditions](https://ergunsu.com/apps/glp1-tracker/terms/)
-- [KoalaNap: Power Nap Timer: Support](https://ergunsu.com/apps/nap-schedule/support/)
-- [KoalaNap: Power Nap Timer: Privacy Policy](https://ergunsu.com/apps/nap-schedule/privacy/)
-- [KoalaNap: Power Nap Timer: Terms & Conditions](https://ergunsu.com/apps/nap-schedule/terms/)
+- [Napoala: Power Nap Timer: Support](https://ergunsu.com/apps/nap-schedule/support/)
+- [Napoala: Power Nap Timer: Privacy Policy](https://ergunsu.com/apps/nap-schedule/privacy/)
+- [Napoala: Power Nap Timer: Terms & Conditions](https://ergunsu.com/apps/nap-schedule/terms/)
 - [Strength Tracker: Support](https://ergunsu.com/apps/strength-tracker/support/)
 - [Strength Tracker: Privacy Policy](https://ergunsu.com/apps/strength-tracker/privacy/)
 - [Strength Tracker: Terms & Conditions](https://ergunsu.com/apps/strength-tracker/terms/)

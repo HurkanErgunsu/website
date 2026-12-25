@@ -208,39 +208,39 @@ A: Yes. You can export your data as CSV or JSON at any time.
 Q: How can I contact support?
 A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue.
 
-## KoalaNap: Power Nap Timer (Coming soon)
+## Napoala: Power Nap Timer (Coming soon)
 
-KoalaNap helps you take the right nap at the right time. Tell it when you usually wake up and go to bed, and each day it suggests a nap window, the stretch of the afternoon when a short nap fits best, and keeps you clear of naps too close to bedtime. No account is needed and your entries stay on your device.
+Napoala helps you take a nap at the right time and wake up ready for the rest of your day. Tell it when you usually get up and go to bed: it looks for your afternoon dip, suggests a nap window every day and keeps naps away from bedtime. No account is needed and your entries stay on your device.
 
 Page: https://ergunsu.com/apps/nap-schedule/
 
 ### Features
 
-- Caffeine half-life engine: Log coffee, tea or energy drinks and see how much caffeine is still active and when to stop for the day.
-- Sleep debt and gentle wake: A soft, rising wake sound with backup alerts. Rate how you feel and KoalaNap learns your best nap length.
-- Power nap or full cycle: One tap starts 20 minutes or a full 90-minute cycle.
-- Your nap window: A daily suggestion based on when you wake up and go to bed.
-- Shift mode: Protective naps before night shifts.
-- Exam mode: Short focus breaks between study blocks.
-- Jet lag and new parents: Shift your schedule by up to an hour a day, or rest whenever the baby sleeps.
-- Coffee nap: A quick coffee right before a short nap, timed for you.
+- Smarter about caffeine: Log coffee, tea and energy drinks in seconds, and see how much caffeine is still active and when your daily cutoff is.
+- A gentle wake-up: A soft sound that slowly gets louder while the app is open, with notifications as backup. Then rate how groggy you feel.
+- The right nap, in one tap: A 20-minute power nap, a 90-minute full cycle or your own length.
+- Your nap window: A daily suggestion for your afternoon dip, away from bedtime.
+- Know your energy: See your estimated sleep debt and find out when you peak.
+- Shift, exam and jet lag modes: Plans for night shifts, study weeks and new time zones.
+- Parent mode: Rest whenever the baby sleeps. Included without a subscription.
+- Coffee nap: Drink a coffee, then nap for 25 minutes or less.
 
 ### Questions and answers
 
-Q: When is KoalaNap coming out?
-A: KoalaNap is in development for iPhone and Android. The store buttons on this page will work as soon as it is live.
+Q: When is Napoala coming out?
+A: Napoala is coming soon to iPhone and Android. The store buttons on this page will work as soon as it is live.
 
-Q: How does KoalaNap pick my nap window?
-A: It uses your usual wake-up time and bedtime to find the stretch of the afternoon when a short nap fits best, and avoids naps that are too close to bedtime.
+Q: How does Napoala pick my nap window?
+A: It uses your usual wake-up time and bedtime to find your afternoon dip, about 6 to 8 hours after waking, and keeps naps away from bedtime.
 
 Q: Where are my entries stored?
-A: On your device. There is no account, and you can delete your entries at any time. Usage statistics are only sent if you allow it.
+A: On your device. There is no account, and you can delete your entries at any time. Usage statistics are only sent if you agree.
 
-Q: What does KoalaNap Pro include?
-A: Pro adds nap windows that account for active caffeine, nap lengths that adapt to you, calendar conflict checks, shift, exam and jet lag modes, 30- and 90-day insights, your full history, PDF reports and data export.
+Q: What does Napoala Plus include?
+A: The daily nap window, the timer, caffeine and energy logging, parent mode and 7-day insights are included without a subscription. Plus adds a nap window that accounts for active caffeine, nap lengths that adapt to how you wake up, shift, exam and jet lag modes, calendar conflict checks, 30- and 90-day insights, your full history, a PDF report and data export.
 
-Q: Is KoalaNap medical advice?
-A: No. KoalaNap is a wellness tool. If you have ongoing tiredness, heavy snoring, pauses in breathing during sleep, or fall asleep without meaning to, talk to a healthcare professional.
+Q: Is Napoala medical advice?
+A: No. Napoala is a wellness tool. Nap windows, caffeine and sleep debt are estimates. If you are tired all the time or fall asleep without meaning to, talk to a healthcare professional.
 
 ## Strength Tracker (Coming soon)
 
