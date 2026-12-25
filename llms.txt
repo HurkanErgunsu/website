@@ -18,7 +18,7 @@ The site is available in English, German and Turkish. App pages are at /apps/{ap
 ## Türkçe (Turkish)
 
 - [Ana sayfa](https://ergunsu.com/tr/): Turan Hürkan Ergünsu, Hannover'da bağımsız mobil uygulama geliştiricisi: iOS ve Android için Planly, File2PDF, Precise Bubble Level ve daha fazlası.
-- [Planly: Cute Daily Planner](https://ergunsu.com/tr/apps/planner/): Rutinlerin, alışkanlıkların ve yapılacakların için sevimli bir planlayıcı. Sincap Hazel hep yanında.
+- [Planly: Sevimli Planlayıcı](https://ergunsu.com/tr/apps/planner/): Rutinlerin, alışkanlıkların ve yapılacakların için sevimli bir planlayıcı. Sincap Hazel hep yanında.
 - [File2PDF: PDF Converter](https://ergunsu.com/tr/apps/pdf-converter/): Fotoğrafları, taramaları, Word ve Excel dosyalarını saniyeler içinde PDF yap. %100 çevrimdışı, dosyaların telefonundan çıkmaz.
 - [Precise Bubble Level](https://ergunsu.com/tr/apps/bubble-level/): Cebinde hassas bir su terazisi: dört mod, anlık ölçüm ve tam düzlükte hafif bir titreşim. Çevrimdışı çalışır.
 - [Pandi: GLP-1 Tracker App](https://ergunsu.com/tr/apps/glp1-tracker/): Dozunu iki dokunuşla kaydet, tahmini ilaç seviyeni gör ve bir sonraki randevuna net bir özetle git. Sağlık verilerin cihazında kalır. (Çok yakında)
@@ -29,7 +29,7 @@ The site is available in English, German and Turkish. App pages are at /apps/{ap
 ## Deutsch (German)
 
 - [Startseite](https://ergunsu.com/de/): Turan Hürkan Ergünsu, unabhängiger App-Entwickler in Hannover: Planly, File2PDF, Precise Bubble Level und weitere Apps für iOS und Android.
-- [Planly: Cute Daily Planner](https://ergunsu.com/de/apps/planner/): Ein süßer Tagesplaner für Routinen, Gewohnheiten und To-dos. Eichhörnchen Hazel feuert dich an.
+- [Planly: Süßer Tagesplaner](https://ergunsu.com/de/apps/planner/): Ein süßer Tagesplaner für Routinen, Gewohnheiten und To-dos. Eichhörnchen Hazel feuert dich an.
 - [File2PDF: PDF Converter](https://ergunsu.com/de/apps/pdf-converter/): Mach Fotos, Scans, Word und Excel in Sekunden zu PDFs. 100 % offline, deine Dateien verlassen nie dein Handy.
 - [Precise Bubble Level](https://ergunsu.com/de/apps/bubble-level/): Eine präzise Wasserwaage für die Hosentasche: vier Modi, Echtzeitwerte und ein sanftes Vibrieren im Lot. Offline.
 - [Pandi: GLP-1 Tracker App](https://ergunsu.com/de/apps/glp1-tracker/): Dosis mit zwei Tipps eintragen, geschätzten Medikamentenspiegel sehen, klare Übersicht zum Termin mitbringen. Gesundheitsdaten bleiben auf dem Gerät. (Demnächst)

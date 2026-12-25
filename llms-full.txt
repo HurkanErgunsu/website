@@ -58,12 +58,12 @@ Google Play: https://play.google.com/store/apps/details?id=com.ergunsu.planner
 ### Features
 
 - Brain Dump: Write down everything on your mind and get a tidy plan back.
-- Grow an Oak: Every day you show up, your acorn grows into an oak. Collect stickers and celebrate perfect days.
-- Plan Your Day: Add tasks with time, duration, color and emoji, and see your whole week at a glance.
+- Grow an Oak: Every day you show up, your acorn grows into an oak, and after 100 days in a row into a treehouse. Collect stickers and celebrate perfect days.
+- Plan Your Day: Add tasks with time, duration, color and emoji, and see your whole week at a glance. On iPhone, your Apple Calendar events appear next to your tasks, and you can import from Reminders.
 - Mood & Water: Log your mood and your water in one tap.
 - Routines That Feel Like Self-Care: Start from cozy templates for morning, evening, self-care and study. Check off steps and build gentle habits.
 - Share Your Week: Turn your week into a pretty recap card for your Stories.
-- Make It Yours: Add Home Screen widgets in cute styles and choose a Hazel app icon.
+- Make It Yours: Add Home Screen widgets in cute styles and, on iPhone, choose a Hazel app icon.
 - Private by Design: Your plans stay on your device, with no account needed. On iPhone, back them up to iCloud Drive anytime.
 
 ### Questions and answers
@@ -72,10 +72,10 @@ Q: What is Planly?
 A: Planly is a cute daily planner for your routines, habits and to-do list. Hazel, a little squirrel, cheers you on while your acorn grows into an oak.
 
 Q: What is the 2027 New Year Reset?
-A: It is a set of seven small steps for a calm January. You add it to your planner in one tap and begin gently.
+A: It is a gentle event with one tiny step a day, from January 1 to 21, 2027. Finish 7 days and you earn the Hello 2027 sticker. Skipped days are fine, and it is free.
 
 Q: What is the difference between free and Plus?
-A: The free plan includes 8 tasks a day and planning up to 10 days ahead. Planly Plus removes these limits.
+A: The free plan includes 8 tasks a day, planning up to 10 days ahead, 3 habits, 3 custom categories and 3 Brain Dump plans a week. Planly Plus removes these limits.
 
 Q: How can I pay for Planly Plus?
 A: Plus comes as a monthly or yearly subscription, or as a one-time lifetime purchase that never renews. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the period. You can manage or cancel them anytime in your account settings.
@@ -87,7 +87,7 @@ Q: How does Brain Dump work?
 A: You write down everything on your mind and Planly turns it into a tidy plan. You review it before anything is added.
 
 Q: Are there Home Screen widgets?
-A: Yes. Planly has Home Screen widgets in several cute styles, and you can choose a Hazel app icon to match.
+A: Yes. Planly has Home Screen widgets in several cute styles. On iPhone, you can also choose a Hazel app icon to match.
 
 Q: How can I contact support?
 A: Email us at ergunsu.apps@gmail.com with your device model and a description of the issue.
