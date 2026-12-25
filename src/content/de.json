@@ -661,44 +661,44 @@
       "note": "Pandi ist ein Tracking-Tool, kein Medizinprodukt, und bietet keine medizinische Beratung. Folge immer den Anweisungen deiner Arztpraxis."
     },
     "nap-schedule": {
-      "name": "KoalaNap: Powernap-Timer",
-      "shortName": "KoalaNap",
+      "name": "Napoala: Powernap-Timer",
+      "shortName": "Napoala",
       "tag": "Nap-Planer",
-      "headline": "Smarte Nickerchen, die in deinen Tag passen.",
-      "slogan": "KoalaNap findet dein bestes Nap-Zeitfenster, weckt dich sanft und behält dein Koffein im Blick. Einträge bleiben auf dem Handy.",
-      "whatIs": "KoalaNap hilft dir, zur richtigen Zeit das richtige Nickerchen zu machen. Sag der App, wann du normalerweise aufstehst und schlafen gehst: Jeden Tag schlägt sie dir das Zeitfenster am Nachmittag vor, in das ein kurzes Nickerchen am besten passt, und bewahrt dich vor Nickerchen zu kurz vor dem Schlafengehen. Kein Konto nötig, deine Einträge bleiben auf deinem Gerät.",
+      "headline": "Kurz schlafen, fit aufwachen.",
+      "slogan": "Napoala schlägt dir jeden Tag ein Nap-Fenster vor, stoppt die Zeit und weckt dich sanft. Deine Einträge bleiben auf deinem Gerät.",
+      "whatIs": "Napoala hilft dir, zur richtigen Zeit ein Nickerchen zu machen und fit in den Rest des Tages zu starten. Gib an, wann du normalerweise aufstehst und schlafen gehst: Die App sucht dein Nachmittagstief, schlägt dir jeden Tag ein Nap-Fenster vor und hält Abstand zur Schlafenszeit. Kein Konto nötig, deine Einträge bleiben auf deinem Gerät.",
       "features": [
         {
-          "title": "Koffein-Halbwertszeit",
-          "text": "Trag Kaffee, Tee oder Energydrinks ein und sieh, wie viel Koffein noch wirkt und wann für heute Schluss sein sollte."
+          "title": "Koffein im Blick",
+          "text": "Trag Kaffee, Tee und Energydrinks in Sekunden ein und sieh, wie viel Koffein noch aktiv ist und wann dein Koffein-Stopp kommt."
         },
         {
-          "title": "Schlafdefizit und sanftes Wecken",
-          "text": "Ein sanft ansteigender Weckton mit Backup-Alarmen. Bewerte, wie du dich fühlst, und KoalaNap lernt deine beste Nap-Dauer."
+          "title": "Sanft geweckt",
+          "text": "Ein leiser Weckton, der bei geöffneter App langsam lauter wird, dazu Mitteilungen als Absicherung. Danach bewertest du, wie benommen du dich fühlst."
         },
         {
-          "title": "Powernap oder voller Zyklus",
-          "text": "Ein Tipp startet 20 Minuten oder einen vollen 90-Minuten-Zyklus."
+          "title": "Powernap mit einem Tipp",
+          "text": "20 Minuten, ein voller Zyklus von 90 Minuten oder deine eigene Dauer."
         },
         {
-          "title": "Dein Nap-Zeitfenster",
-          "text": "Ein täglicher Vorschlag passend zu deinen Aufsteh- und Schlafenszeiten."
+          "title": "Dein Nap-Fenster",
+          "text": "Ein täglicher Vorschlag für dein Nachmittagstief, mit Abstand zur Schlafenszeit."
         },
         {
-          "title": "Schichtmodus",
-          "text": "Vorbeugende Nickerchen vor Nachtschichten."
+          "title": "Deine Energie verstehen",
+          "text": "Sieh deine geschätzte Schlafschuld und finde heraus, wann du in Form bist."
         },
         {
-          "title": "Prüfungsmodus",
-          "text": "Kurze Fokuspausen zwischen den Lernblöcken."
+          "title": "Modi für Schicht, Prüfung und Jetlag",
+          "text": "Pläne für Nachtschichten, Prüfungsphasen und neue Zeitzonen."
         },
         {
-          "title": "Jetlag und junge Eltern",
-          "text": "Verschiebe deinen Rhythmus um bis zu eine Stunde pro Tag oder ruh dich aus, wenn das Baby schläft."
+          "title": "Elternmodus",
+          "text": "Ruh dich aus, wenn das Baby schläft. Ohne Abo dabei."
         },
         {
-          "title": "Coffee Nap",
-          "text": "Ein schneller Kaffee direkt vor einem kurzen Nickerchen, passend getimt."
+          "title": "Kaffee-Nickerchen",
+          "text": "Erst Kaffee, dann höchstens 25 Minuten schlafen."
         }
       ],
       "demo": {
@@ -715,43 +715,46 @@
           "text": "Gib ein, wann du normalerweise aufstehst und schlafen gehst."
         },
         {
-          "title": "Im Zeitfenster schlafen",
-          "text": "Starte mit einem Tipp einen Powernap oder vollen Zyklus."
+          "title": "Im Nap-Fenster schlafen",
+          "text": "Starte mit einem Tipp einen Powernap, einen vollen Zyklus oder deine eigene Dauer."
         },
         {
           "title": "Aufwachen und bewerten",
-          "text": "Nach ein paar Bewertungen kennt KoalaNap die Dauer, die dir guttut."
+          "text": "Bewerte, wie benommen du dich fühlst. Mit Plus passt sich die Nap-Dauer deinem Aufwachen an."
         }
       ],
       "faq": [
         {
-          "question": "Wann erscheint KoalaNap?",
-          "answer": "KoalaNap wird für iPhone und Android entwickelt. Die Store-Buttons auf dieser Seite funktionieren, sobald die App live ist."
+          "question": "Wann erscheint Napoala?",
+          "answer": "Napoala kommt bald für iPhone und Android. Die Store-Buttons auf dieser Seite funktionieren, sobald die App live ist."
         },
         {
-          "question": "Wie wählt KoalaNap mein Nap-Zeitfenster?",
-          "answer": "Aus deinen üblichen Aufsteh- und Schlafenszeiten ergibt sich die Phase am Nachmittag, in die ein kurzes Nickerchen am besten passt. Nickerchen kurz vor dem Schlafengehen werden vermieden."
+          "question": "Wie wählt Napoala mein Nap-Fenster?",
+          "answer": "Aus deinen üblichen Aufsteh- und Schlafenszeiten ergibt sich dein Nachmittagstief, etwa 6 bis 8 Stunden nach dem Aufwachen. Zur Schlafenszeit hält Napoala Abstand."
         },
         {
           "question": "Wo werden meine Einträge gespeichert?",
-          "answer": "Auf deinem Gerät. Es gibt kein Konto, und du kannst deine Einträge jederzeit löschen. Nutzungsstatistiken werden nur gesendet, wenn du es erlaubst."
+          "answer": "Auf deinem Gerät. Es gibt kein Konto, und du kannst deine Einträge jederzeit löschen. Nutzungsstatistiken gibt es nur mit deiner Zustimmung."
         },
         {
-          "question": "Was enthält KoalaNap Pro?",
-          "answer": "Pro ergänzt Zeitfenster, die aktives Koffein berücksichtigen, angepasste Nap-Dauern, die Prüfung auf Kalenderkonflikte, Modi für Schicht, Prüfung und Jetlag, Auswertungen über 30 und 90 Tage, den gesamten Verlauf, PDF-Berichte und Datenexport."
+          "question": "Was enthält Napoala Plus?",
+          "answer": "Das tägliche Nap-Fenster, der Timer, Koffein- und Energieeinträge, der Elternmodus und die Einblicke für 7 Tage sind ohne Abo dabei. Plus ergänzt ein Nap-Fenster, das aktives Koffein berücksichtigt, eine Nap-Dauer, die sich deinem Aufwachen anpasst, Modi für Schichtarbeit, Prüfung und Jetlag, den Abgleich mit deinem Kalender, Einblicke für 30 und 90 Tage, den vollständigen Verlauf, einen PDF-Bericht und den Datenexport."
         },
         {
-          "question": "Ist KoalaNap eine medizinische Beratung?",
-          "answer": "Nein. KoalaNap ist ein Wellness-Tool. Wenn du ständig müde bist, stark schnarchst, im Schlaf Atemaussetzer hast oder ungewollt einschläfst, sprich mit einer medizinischen Fachkraft."
+          "question": "Ist Napoala eine medizinische Beratung?",
+          "answer": "Nein. Napoala ist ein Wellness-Tool. Nap-Fenster, Koffein und Schlafschuld sind Schätzungen. Wenn du ständig müde bist oder ungewollt einschläfst, sprich mit medizinischem Fachpersonal."
         }
       ],
       "screenshotLabels": [
-        "Heute und dein Zeitfenster",
-        "Nap-Timer",
-        "Aktives Koffein",
-        "Modi für Schicht und Prüfung"
+        "Kurz schlafen, fit aufwachen",
+        "Wann passt dein Nickerchen?",
+        "Erst Kaffee, dann Nickerchen",
+        "Entspannt dösen, sanft aufwachen",
+        "Nickerchen, die sich dir anpassen",
+        "Bereit für Schicht und Jetlag",
+        "Sieh, wann du voll Energie bist"
       ],
-      "note": "KoalaNap ist ein Wellness-Tool und keine medizinische Beratung."
+      "note": "Napoala ist ein Wellness-Tool und keine medizinische Beratung."
     },
     "strength-tracker": {
       "name": "Strength Tracker",

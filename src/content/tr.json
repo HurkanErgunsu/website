@@ -661,44 +661,44 @@
       "note": "Pandi bir takip aracıdır; tıbbi cihaz değildir ve tıbbi tavsiye vermez. Her zaman hekiminin talimatlarına uy."
     },
     "nap-schedule": {
-      "name": "KoalaNap: Şekerleme Alarmı",
-      "shortName": "KoalaNap",
+      "name": "Napoala: Power Nap Alarmı",
+      "shortName": "Napoala",
       "tag": "Şekerleme planlayıcı",
-      "headline": "Gününe uyan akıllı şekerlemeler.",
-      "slogan": "KoalaNap en iyi şekerleme aralığını bulur, seni nazikçe uyandırır ve kafeinini takip eder. Kayıtların telefonunda kalır.",
-      "whatIs": "KoalaNap, doğru zamanda doğru şekerlemeyi yapmana yardımcı olur. Genellikle ne zaman uyandığını ve yattığını söyle; her gün sana öğleden sonra kısa bir uykunun en iyi oturduğu aralığı önerir ve yatma saatine çok yakın şekerlemelerden uzak tutar. Hesap gerekmez ve kayıtların cihazında kalır.",
+      "headline": "Akıllı şekerleme, dinç uyanış.",
+      "slogan": "Napoala her gün sana bir şekerleme penceresi önerir, süreyi tutar ve seni nazikçe uyandırır. Kayıtların cihazında kalır.",
+      "whatIs": "Napoala, doğru saatte şekerleme yapıp günün geri kalanına dinç başlamana yardımcı olur. Genelde kaçta kalkıp kaçta yattığını söyle: uygulama öğleden sonraki enerji düşüşünü bulur, her gün bir şekerleme penceresi önerir ve şekerlemeyi yatma saatinden uzak tutar. Hesap gerekmez ve kayıtların cihazında kalır.",
       "features": [
         {
-          "title": "Kafein yarı ömür motoru",
-          "text": "Kahve, çay ya da enerji içeceğini kaydet; ne kadar kafeinin hâlâ etkili olduğunu ve gün için ne zaman bırakman gerektiğini gör."
+          "title": "Kafeinde daha akıllı",
+          "text": "Kahve, çay ve enerji içeceklerini saniyeler içinde kaydet; ne kadar kafeinin hâlâ etkin olduğunu ve günlük kafein sınırını gör."
         },
         {
-          "title": "Uyku borcu ve nazik uyanış",
-          "text": "Yavaşça yükselen yumuşak bir ses ve yedek alarmlar. Nasıl hissettiğini puanla, KoalaNap sana en uygun süreyi öğrensin."
+          "title": "Nazik uyanış",
+          "text": "Uygulama açıkken yavaşça yükselen yumuşak bir ses, yedek olarak da bildirimler. Sonra ne kadar sersem hissettiğini puanla."
         },
         {
-          "title": "Power nap ya da tam döngü",
-          "text": "Tek dokunuşla 20 dakika ya da tam 90 dakikalık bir döngü."
+          "title": "Doğru şekerleme, tek dokunuşla",
+          "text": "20 dakikalık power nap, 90 dakikalık tam döngü ya da kendi süren."
         },
         {
-          "title": "Şekerleme aralığın",
-          "text": "Uyanma ve yatma saatine göre her gün bir öneri."
+          "title": "Şekerleme penceren",
+          "text": "Öğleden sonraki enerji düşüşüne göre, yatma saatinden uzak bir günlük öneri."
         },
         {
-          "title": "Vardiya modu",
-          "text": "Gece vardiyalarından önce koruyucu şekerlemeler."
+          "title": "Enerjini tanı",
+          "text": "Tahmini uyku borcunu gör, günün en verimli saatlerini keşfet."
         },
         {
-          "title": "Sınav modu",
-          "text": "Ders blokları arasında kısa odak molaları."
+          "title": "Vardiya, sınav ve jet lag modları",
+          "text": "Gece vardiyaları, sınav haftaları ve yeni saat dilimleri için planlar."
         },
         {
-          "title": "Jet lag ve yeni ebeveynler",
-          "text": "Programını günde bir saate kadar kaydır ya da bebek uyudukça dinlen."
+          "title": "Ebeveyn modu",
+          "text": "Bebek uyudukça sen de dinlen. Abonelik gerekmez."
         },
         {
           "title": "Kahve şekerlemesi",
-          "text": "Kısa bir uykudan hemen önce hızlı bir kahve, zamanlaması hazır."
+          "text": "Önce kahve, sonra en fazla 25 dakika uyku."
         }
       ],
       "demo": {
@@ -712,46 +712,49 @@
       "steps": [
         {
           "title": "Ritmini söyle",
-          "text": "Genellikle ne zaman uyandığını ve yattığını gir."
+          "text": "Genelde kaçta kalkıp kaçta yattığını gir."
         },
         {
-          "title": "Aralıkta şekerleme yap",
-          "text": "Tek dokunuşla power nap ya da tam döngü başlat."
+          "title": "Pencerede şekerleme yap",
+          "text": "Tek dokunuşla power nap, tam döngü ya da kendi süreni başlat."
         },
         {
           "title": "Uyan ve puanla",
-          "text": "Birkaç puandan sonra KoalaNap sana uyan süreyi bilir."
+          "text": "Ne kadar sersem hissettiğini puanla. Plus ile şekerleme süresi nasıl uyandığına göre ayarlanır."
         }
       ],
       "faq": [
         {
-          "question": "KoalaNap ne zaman çıkıyor?",
-          "answer": "KoalaNap, iPhone ve Android için geliştiriliyor. Uygulama yayına girdiğinde bu sayfadaki mağaza düğmeleri çalışacak."
+          "question": "Napoala ne zaman çıkıyor?",
+          "answer": "Napoala yakında iPhone ve Android için geliyor. Uygulama yayına girdiğinde bu sayfadaki mağaza düğmeleri çalışacak."
         },
         {
-          "question": "KoalaNap şekerleme aralığımı nasıl seçiyor?",
-          "answer": "Genel uyanma ve yatma saatini kullanarak öğleden sonra kısa bir uykunun en iyi oturduğu aralığı bulur ve yatma saatine çok yakın şekerlemelerden kaçınır."
+          "question": "Napoala şekerleme penceremi nasıl seçiyor?",
+          "answer": "Genel uyanma ve yatma saatini kullanarak, uyandıktan yaklaşık 6–8 saat sonraki enerji düşüşünü bulur ve şekerlemeyi yatma saatinden uzak tutar."
         },
         {
           "question": "Kayıtlarım nerede saklanıyor?",
           "answer": "Cihazında. Hesap yok ve kayıtlarını istediğin zaman silebilirsin. Kullanım istatistikleri yalnızca izin verirsen gönderilir."
         },
         {
-          "question": "KoalaNap Pro neler içeriyor?",
-          "answer": "Pro; etkin kafeini hesaba katan şekerleme aralıklarını, sana uyum sağlayan süreleri, takvim çakışması kontrolünü, vardiya, sınav ve jet lag modlarını, 30 ve 90 günlük içgörüleri, tüm geçmişini, PDF raporlarını ve veri dışa aktarmayı ekler."
+          "question": "Napoala Plus neler içeriyor?",
+          "answer": "Günlük şekerleme penceresi, zamanlayıcı, kafein ve enerji kayıtları, ebeveyn modu ve 7 günlük içgörüler abonelik olmadan kullanılır. Plus; etkin kafeini hesaba katan pencereyi, nasıl uyandığına göre ayarlanan şekerleme süresini, vardiya, sınav ve jet lag modlarını, takvim çakışması kontrolünü, 30 ve 90 günlük içgörüleri, tüm geçmişi, PDF raporunu ve veri dışa aktarmayı ekler."
         },
         {
-          "question": "KoalaNap tıbbi tavsiye verir mi?",
-          "answer": "Hayır. KoalaNap bir sağlıklı yaşam aracıdır. Sürekli yorgunluk, şiddetli horlama, uyku sırasında nefes durmaları yaşıyorsan ya da istemeden uyuyakalıyorsan bir sağlık uzmanıyla görüş."
+          "question": "Napoala tıbbi tavsiye verir mi?",
+          "answer": "Hayır. Napoala bir iyi yaşam aracıdır. Şekerleme penceresi, kafein ve uyku borcu tahminidir. Sürekli yorgunsan ya da istemeden uyuyakalıyorsan bir sağlık uzmanına danış."
         }
       ],
       "screenshotLabels": [
-        "Bugün ve şekerleme aralığın",
-        "Şekerleme zamanlayıcı",
-        "Etkin kafein",
-        "Vardiya ve sınav modları"
+        "Akıllı şekerleme, dinç uyanış",
+        "Şekerleme için doğru zamanı bil",
+        "Önce kahve, sonra şekerleme",
+        "Rahatça dal, nazikçe uyan",
+        "Sana uyum sağlayan şekerlemeler",
+        "Vardiyaya ve jet lag’e hazır",
+        "Enerjinin zirve saatlerini gör"
       ],
-      "note": "KoalaNap bir sağlıklı yaşam aracıdır, tıbbi tavsiye değildir."
+      "note": "Napoala bir iyi yaşam aracıdır, tıbbi tavsiye değildir."
     },
     "strength-tracker": {
       "name": "Strength Tracker",

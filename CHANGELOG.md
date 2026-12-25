@@ -1,5 +1,13 @@
 # Changelog
 
+## Napoala: Power Nap Timer (2026-12-25)
+- KoalaNap is now Napoala: name, texts and FAQ from the store listing and the seven store screenshots in EN/DE/TR.
+- Privacy policy and terms at `/apps/nap-schedule/{privacy|terms}/`: Napoala Plus with a lifetime purchase, adding naps to the calendar, and what the opt-in statistics contain.
+- House number added to the imprint and the privacy policies.
+
+## Planly privacy policy (2026-12-25)
+- `/apps/planner/privacy/` in EN/DE/TR: usage events go to Mixpanel (EU) from version 2.1.0 and to TelemetryDeck up to 2.0.0; template text about registration, marketing and device IDs removed.
+
 ## Planly: Cute Daily Planner (2026-12-23)
 - New name, Hazel app icon, purple theme colours, feature cards, FAQ and "What is" text in EN/DE/TR, from the App Store text.
 - Google Play badge is active: the listing is live.

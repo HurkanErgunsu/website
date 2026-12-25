@@ -32,7 +32,7 @@ export const APPS: Record<AppId, AppConfig> = {
   },
   // TODO(owner): add the store links below when each app goes live; its badges switch on by themselves.
   'glp1-tracker': { category: 'HealthApplication', appStore: '', playStore: '' },
-  'nap-schedule': { category: 'HealthApplication', appStore: '', playStore: '', rawScreens: true },
+  'nap-schedule': { category: 'HealthApplication', appStore: '', playStore: '' },
   'strength-tracker': { category: 'SportsApplication', appStore: '', playStore: '', rawScreens: true },
   'water-tracker': { category: 'HealthApplication', appStore: '', playStore: '' },
 }

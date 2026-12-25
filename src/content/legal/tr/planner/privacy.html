@@ -5,17 +5,20 @@
         (bundan sonra "Uygulama" olarak anılacaktır) için geçerlidir. Bu hizmet "OLDUĞU GİBİ" sunulmaktadır.</p>
 <strong>Uygulama
         hangi bilgileri edinir ve bu bilgiler nasıl kullanılır?</strong>
-    <p>Uygulama, Uygulamayı indirip kaydolduğunuzda sağladığınız bilgileri edinir. Hizmet Sağlayıcıya kayıt olmak
-        zorunlu değildir. Ancak kayıt olmadığınız takdirde Uygulamanın sunduğu bazı özelliklerden yararlanamayabileceğinizi
-        göz önünde bulundurunuz.</p>
-    <p>Hizmet Sağlayıcı, sağladığınız bilgileri size önemli bilgiler, gerekli bildirimler ve pazarlama tanıtımları
-        iletmek amacıyla zaman zaman sizinle iletişime geçmek için de kullanabilir.</p>
+    <p>Uygulamada hesap ve kayıt yoktur. Uygulamanın işlediği bilgiler aşağıdaki bölümlerde açıklanmaktadır.</p>
 <strong>Uygulama hangi bilgileri
         otomatik olarak toplar?</strong>
-    <p>Ayrıca Uygulama, bunlarla sınırlı olmamak üzere, kullandığınız mobil cihazın türü, mobil cihazınızın benzersiz
-        cihaz kimliği, mobil cihazınızın IP adresi, mobil işletim sisteminiz, kullandığınız mobil internet
-        tarayıcılarının türü ve Uygulamayı kullanma biçiminize ilişkin bilgiler dahil olmak üzere belirli bilgileri
-        otomatik olarak toplayabilir.</p>
+    <p>Uygulama, kullanım olaylarını otomatik olarak toplar. Bir olay şunları içerir:</p>
+    <ul>
+        <li>kurulumda oluşturulan rastgele bir kimlik (cihazınızdan veya kimliğinizden türetilmez)</li>
+        <li>rastgele bir oturum kimliği</li>
+        <li>uygulama sürümü</li>
+        <li>işletim sistemi ve sürümü</li>
+        <li>uygulama dili</li>
+        <li>eylemin adı ve bir sayı, başlangıçta seçilen bir hedef veya bir tema adı gibi küçük ayrıntılar</li>
+    </ul>
+    <p>Sunucular, teknik nedenlerle her istekte cihazınızın IP adresini alır. IP adresi konumunuzu belirlemek için
+        kullanılmaz.</p>
 <strong>Uygulama, cihazın gerçek zamanlı ve kesin konum bilgisini topluyor
         mu?</strong>
     <p>Bu Uygulama, mobil cihazınızın konumuna ilişkin kesin bilgi toplamaz.</p>
@@ -43,16 +46,18 @@
             erişimi yoktur.</li>
     </ul>
 <strong>Uygulama kullanım istatistiği topluyor mu?</strong>
-    <p>Evet, anonim olarak. Uygulama, hangi özelliklerin kullanıldığını anlamak ve sorunları gidermek için
-        TelemetryDeck'e anonim kullanım sinyalleri gönderir. Bir sinyal; kurulumda oluşturulan rastgele bir kimlik
-        (cihazınızdan veya kimliğinizden türetilmez), uygulama ve işletim sistemi sürümü, uygulama dili ve eylemin adını
-        (örneğin "görev eklendi") içerir. Görevlerinizi, alışkanlıklarınızı, notlarınızı, takvim verilerinizi veya
-        yazdığınız herhangi bir metni asla içermez. Uygulamada reklam ve diğer uygulama veya web siteleri arasında takip
-        yoktur.</p><!---->
+    <p>Evet, takma adlı (psödonim) olarak. Uygulama, 2.1.0 sürümünden itibaren kullanım olaylarını Mixpanel'e gönderir;
+        bu veriler AB'de saklanır. 2.0.0'a kadar olan sürümler (2.0.0 dahil) bunları hâlâ TelemetryDeck'e gönderir. Bir
+        olay; kurulumda oluşturulan rastgele bir kimlik (cihazınızdan veya kimliğinizden türetilmez), rastgele bir oturum
+        kimliği, uygulama sürümü, işletim sistemi ve sürümü, uygulama dili, eylemin adı ve bir sayı, başlangıçta seçilen
+        bir hedef veya bir tema adı gibi küçük ayrıntılar içerir. Görev başlıkları, alışkanlık adları, notlar, takvim
+        verileri ve yazdığınız herhangi bir metin asla gönderilmez. IP adresi konumunuzu belirlemek için kullanılmaz.
+        Uygulamada reklam ve diğer uygulama veya web siteleri arasında takip yoktur.</p><!---->
 <strong>Uygulama tarafından edinilen bilgileri üçüncü taraflar görebilir ve/veya bunlara erişebilir mi?</strong>
-    <p>Hizmet Sağlayıcının Uygulamayı ve hizmetini geliştirmesine yardımcı olmak amacıyla yalnızca toplulaştırılmış,
-        anonimleştirilmiş veriler düzenli aralıklarla harici hizmetlere aktarılır. Hizmet Sağlayıcı, bilgilerinizi bu
-        gizlilik beyanında açıklanan şekillerde üçüncü taraflarla paylaşabilir.</p>
+    <p>Evet, aşağıdaki hizmet sağlayıcılar. Mixpanel (2.1.0 sürümünden itibaren) ve TelemetryDeck (2.0.0 sürümüne kadar)
+        yukarıda açıklanan takma adlı kullanım olaylarını alır; RevenueCat ise satın alma işlemlerini anonim bir kimlikle
+        işler. Hizmet Sağlayıcı, bilgilerinizi bu gizlilik beyanında açıklanan şekillerde üçüncü taraflarla
+        paylaşabilir.</p>
     <div>
 
         <p>Uygulamanın, verilerin işlenmesine ilişkin kendi Gizlilik Politikaları bulunan üçüncü taraf hizmetlerden
@@ -62,7 +67,8 @@
             <li><a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
             <li><a href="https://expo.io/privacy" target="_blank" rel="noopener noreferrer">Expo</a></li>
             <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat</a></li>
-            <li><a href="https://telemetrydeck.com/privacy/" target="_blank" rel="noopener noreferrer">TelemetryDeck</a></li>
+            <li><a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Mixpanel</a></li>
+            <li><a href="https://telemetrydeck.com/privacy/" target="_blank" rel="noopener noreferrer">TelemetryDeck</a> (2.0.0 sürümüne kadar)</li>
             <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple (iCloud, Apple Intelligence, App Store)</a></li>
         </ul>
     </div>
@@ -112,7 +118,7 @@
         kullanılmaya devam edilmesi tüm değişikliklerin onaylandığı anlamına geldiğinden, değişiklikler için bu Gizlilik
         Politikasını düzenli olarak incelemeniz tavsiye edilir.</p>
 
-    <p>Bu Gizlilik Politikası 21.12.2026 tarihinden itibaren geçerlidir.</p>
+    <p>Bu Gizlilik Politikası 25.12.2026 tarihinden itibaren geçerlidir.</p>
 <strong>Onayınızı nasıl verirsiniz?</strong>
     <p>Uygulamayı kullanarak, bilgilerinizin Hizmet Sağlayıcı tarafından bu Gizlilik Politikasının mevcut hali ve
         tarafımızca değiştirilmiş hali uyarınca işlenmesine onay vermiş olursunuz. "İşleme", bir bilgisayarda/el
