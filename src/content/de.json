@@ -256,12 +256,12 @@
   },
   "apps": {
     "planner": {
-      "name": "Planly: Cute Daily Planner",
+      "name": "Planly: Süßer Tagesplaner",
       "shortName": "Planly",
       "tag": "Tagesplaner",
       "headline": "Plane deinen Tag, ganz sanft.",
       "slogan": "Ein süßer Tagesplaner für Routinen, Gewohnheiten und To-dos. Eichhörnchen Hazel feuert dich an.",
-      "whatIs": "Planly: Cute Daily Planner ist eine App für deine Routinen, Gewohnheiten und To-dos – mit Hazel, einem kleinen Eichhörnchen, das dich anfeuert. Plane Aufgaben mit Uhrzeit, Farbe und Emoji, starte mit gemütlichen Routine-Vorlagen und lass Tag für Tag eine Eiche wachsen. Deine Pläne bleiben auf deinem Gerät, und du brauchst kein Konto.",
+      "whatIs": "Planly: Süßer Tagesplaner ist eine App für deine Routinen, Gewohnheiten und To-dos – mit Hazel, einem kleinen Eichhörnchen, das dich anfeuert. Plane Aufgaben mit Uhrzeit, Farbe und Emoji, starte mit gemütlichen Routine-Vorlagen und lass Tag für Tag eine Eiche wachsen. Deine Pläne bleiben auf deinem Gerät, und du brauchst kein Konto.",
       "features": [
         {
           "title": "Brain Dump",
@@ -269,11 +269,11 @@
         },
         {
           "title": "Lass eine Eiche wachsen",
-          "text": "Mit jedem Tag, an dem du dabei bist, wächst deine Eichel zur Eiche heran. Sammle Sticker und feiere perfekte Tage."
+          "text": "Mit jedem Tag, an dem du dabei bist, wächst deine Eichel zur Eiche heran und nach 100 Tagen in Folge zum Baumhaus. Sammle Sticker und feiere perfekte Tage."
         },
         {
           "title": "Plane deinen Tag",
-          "text": "Füge Aufgaben mit Uhrzeit, Dauer, Farbe und Emoji hinzu und sieh deine ganze Woche auf einen Blick."
+          "text": "Füge Aufgaben mit Uhrzeit, Dauer, Farbe und Emoji hinzu und sieh deine ganze Woche auf einen Blick. Auf dem iPhone stehen deine Apple-Kalender-Termine neben deinen Aufgaben, und du kannst aus Erinnerungen importieren."
         },
         {
           "title": "Stimmung & Wasser",
@@ -289,7 +289,7 @@
         },
         {
           "title": "Ganz nach deinem Geschmack",
-          "text": "Nutze Homescreen-Widgets in süßen Designs und wähle ein App-Symbol mit Hazel."
+          "text": "Nutze Homescreen-Widgets in süßen Designs und wähle auf dem iPhone ein App-Symbol mit Hazel."
         },
         {
           "title": "Von Grund auf privat",
@@ -304,7 +304,9 @@
         "acorn": "Eichel",
         "sprout": "Keimling",
         "sapling": "Setzling",
-        "oak": "Eiche"
+        "youngTree": "Junger Baum",
+        "oak": "Eiche",
+        "treehouse": "Baumhaus"
       },
       "steps": [
         {
@@ -327,11 +329,11 @@
         },
         {
           "question": "Was ist der Neujahrs-Reset 2027?",
-          "answer": "Das sind sieben kleine Schritte für einen ruhigen Januar. Du fügst sie mit einem Tipp zu deinem Planer hinzu und startest ganz sanft."
+          "answer": "Das ist ein sanftes Event mit einem kleinen Schritt pro Tag, vom 1. bis 21. Januar 2027. Schaffst du 7 Tage, bekommst du den Sticker „Hallo 2027“. Pausen sind okay, und es ist kostenlos."
         },
         {
           "question": "Was ist der Unterschied zwischen der kostenlosen Version und Plus?",
-          "answer": "Die kostenlose Version umfasst 8 Aufgaben pro Tag und eine Planung bis zu 10 Tage im Voraus. Planly Plus hebt diese Grenzen auf."
+          "answer": "Die kostenlose Version umfasst 8 Aufgaben pro Tag, Planung bis zu 10 Tage im Voraus, 3 Gewohnheiten, 3 eigene Kategorien und 3 Brain-Dump-Pläne pro Woche. Planly Plus hebt diese Grenzen auf."
         },
         {
           "question": "Wie kann ich Planly Plus bezahlen?",
@@ -347,7 +349,7 @@
         },
         {
           "question": "Gibt es Homescreen-Widgets?",
-          "answer": "Ja. Planly bietet Homescreen-Widgets in mehreren süßen Designs, und du kannst ein passendes App-Symbol mit Hazel wählen."
+          "answer": "Ja. Planly bietet Homescreen-Widgets in mehreren süßen Designs. Auf dem iPhone kannst du auch ein passendes App-Symbol mit Hazel wählen."
         },
         {
           "question": "Wie erreiche ich den Support?",
@@ -355,14 +357,14 @@
         }
       ],
       "screenshotLabels": [
-        "Dein süßer Tagesroutine-Planer",
-        "Plane deinen ganzen Tag an einem Ort",
+        "Dein süßer Routine-Planer",
+        "Dein ganzer Tag an einem Ort",
         "Teile deine Woche mit Stil",
-        "Routinen, die sich wie Selbstfürsorge anfühlen",
-        "Lass mit jeder Serie eine Eiche wachsen",
-        "Alles aufschreiben, Plan bekommen",
-        "Dein Tag auf deinem Homescreen",
-        "Mach sie ganz zu deiner"
+        "Routinen voller Self-Care",
+        "Lass eine Eiche wachsen",
+        "Kopf leeren. Plan bekommen.",
+        "Dein Tag auf dem Home-Bildschirm",
+        "Mach es ganz zu deinem"
       ],
       "note": ""
     },

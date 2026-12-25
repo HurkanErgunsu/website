@@ -4,7 +4,9 @@ import { caffeineLeft, clock, drinkingWindows, longestRested, oakStage, platesPe
 import acorn from './art/acorn.svg'
 import sprout from './art/sprout.svg'
 import sapling from './art/sapling.svg'
+import youngTree from './art/youngTree.svg'
 import oak from './art/oak.svg'
+import treehouse from './art/treehouse.svg'
 
 /* One small working model per app: the thing it does, not a picture of it. All rules match the apps. */
 
@@ -33,15 +35,15 @@ function Slider(props: { label: string; value: number; valueText: string; min: n
   )
 }
 
-const OAK_ART = { acorn, sprout, sapling, oak }
+const OAK_ART = { acorn, sprout, sapling, youngTree, oak, treehouse }
 
 function OakDemo() {
   const { demo: t } = usePage().apps.planner
   const [days, setDays] = useState(7)
   const stage = oakStage(days)
   return (
-    <Stage title={t.title} text={t.text} control={<Slider label={t.label} value={days} valueText={fmt(t.value, { n: days })} min={1} max={34} step={1} onChange={setDays} />}>
-      <img src={OAK_ART[stage]} alt="" className="h-64 w-auto origin-bottom transition-transform duration-300 ease-settle" style={{ transform: `scale(${0.7 + days / 110})` }} />
+    <Stage title={t.title} text={t.text} control={<Slider label={t.label} value={days} valueText={fmt(t.value, { n: days })} min={1} max={100} step={1} onChange={setDays} />}>
+      <img src={OAK_ART[stage]} alt="" className="h-64 w-auto origin-bottom transition-transform duration-300 ease-settle" style={{ transform: `scale(${0.75 + days / 400})` }} />
       <p className="mt-4 text-heading" aria-live="polite">{t[stage]}</p>
     </Stage>
   )

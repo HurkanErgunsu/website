@@ -1,7 +1,8 @@
 // The rules behind the demos, copied from the apps so the page never shows something the app would not.
 
 /** planner: streak-stage-id.ts */
-export const oakStage = (days: number) => (days >= 30 ? 'oak' : days >= 7 ? 'sapling' : days >= 3 ? 'sprout' : 'acorn')
+export const oakStage = (days: number) =>
+  days >= 100 ? 'treehouse' : days >= 30 ? 'oak' : days >= 14 ? 'youngTree' : days >= 7 ? 'sapling' : days >= 3 ? 'sprout' : 'acorn'
 
 /** nap-schedule: caffeine.ts, with its default half-life of 5 hours */
 export const caffeineLeft = (mg: number, hours: number) => mg * 0.5 ** (hours / 5)

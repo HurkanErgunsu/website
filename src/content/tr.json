@@ -256,24 +256,24 @@
   },
   "apps": {
     "planner": {
-      "name": "Planly: Cute Daily Planner",
+      "name": "Planly: Sevimli Planlayıcı",
       "shortName": "Planly",
       "tag": "Günlük planlayıcı",
       "headline": "Gününü nazikçe planla.",
       "slogan": "Rutinlerin, alışkanlıkların ve yapılacakların için sevimli bir planlayıcı. Sincap Hazel hep yanında.",
-      "whatIs": "Planly: Cute Daily Planner; rutinlerin, alışkanlıkların ve yapılacaklar listen için bir uygulamadır. Minik sincap Hazel sana hep destek olur. Görevlerini saat, renk ve emojiyle planla, sıcacık rutin şablonlarıyla başla ve her gün meşe ağacını biraz daha büyüt. Planların cihazında kalır ve hesap açman gerekmez.",
+      "whatIs": "Planly: Sevimli Planlayıcı; rutinlerin, alışkanlıkların ve yapılacaklar listen için bir uygulamadır. Minik sincap Hazel sana hep destek olur. Görevlerini saat, renk ve emojiyle planla, sıcacık rutin şablonlarıyla başla ve her gün meşe ağacını biraz daha büyüt. Planların cihazında kalır ve hesap açman gerekmez.",
       "features": [
         {
-          "title": "Brain Dump",
+          "title": "Kafanı Boşalt",
           "text": "Aklındaki her şeyi yaz, karşılığında derli toplu bir plan al."
         },
         {
           "title": "Bir Meşe Büyüt",
-          "text": "Geldiğin her gün meşe palamudun büyüyüp bir meşeye dönüşür. Çıkartmalar topla, mükemmel günleri kutla."
+          "text": "Geldiğin her gün meşe palamudun büyüyüp bir meşeye, üst üste 100 günden sonra da bir ağaç eve dönüşür. Çıkartmalar topla, mükemmel günleri kutla."
         },
         {
           "title": "Gününü Planla",
-          "text": "Saat, süre, renk ve emojiyle görev ekle, tüm haftanı bir bakışta gör."
+          "text": "Saat, süre, renk ve emojiyle görev ekle, tüm haftanı bir bakışta gör. iPhone'da Apple Takvim etkinliklerin görevlerinin yanında görünür, Anımsatıcılar'dan da içe aktarabilirsin."
         },
         {
           "title": "Ruh Hali ve Su",
@@ -289,7 +289,7 @@
         },
         {
           "title": "Kendine Göre Ayarla",
-          "text": "Sevimli tarzlardaki ana ekran widget'larını kullan ve Hazel'lı bir uygulama simgesi seç."
+          "text": "Sevimli tarzlardaki ana ekran widget'larını kullan, iPhone'da Hazel'lı bir uygulama simgesi seç."
         },
         {
           "title": "Gizlilik Odaklı",
@@ -304,7 +304,9 @@
         "acorn": "Palamut",
         "sprout": "Filiz",
         "sapling": "Fidan",
-        "oak": "Meşe"
+        "youngTree": "Genç ağaç",
+        "oak": "Meşe",
+        "treehouse": "Ağaç ev"
       },
       "steps": [
         {
@@ -326,12 +328,12 @@
           "answer": "Planly; rutinlerin, alışkanlıkların ve yapılacaklar listen için sevimli bir günlük planlayıcıdır. Meşe palamudun büyüyüp meşeye dönüşürken minik sincap Hazel sana destek olur."
         },
         {
-          "question": "2027 Yeni Yıl Başlangıcı nedir?",
-          "answer": "Sakin bir ocak ayı için yedi küçük adımdır. Tek dokunuşla planlayıcına ekler ve yavaşça başlarsın."
+          "question": "2027 Yeni Yıl Sıfırlaması nedir?",
+          "answer": "1-21 Ocak 2027 arasında her gün tek minik adım attığın sakin bir etkinliktir. 7 gün tamamlayınca Merhaba 2027 çıkartmasını kazanırsın. Ara vermek serbest ve etkinlik ücretsiz."
         },
         {
           "question": "Ücretsiz sürüm ile Plus arasındaki fark nedir?",
-          "answer": "Ücretsiz sürümde günde 8 görev ekleyebilir ve 10 gün sonrasına kadar plan yapabilirsin. Planly Plus bu sınırları kaldırır."
+          "answer": "Ücretsiz sürüm günde 8 görev, 10 gün ileriye planlama, 3 alışkanlık, 3 özel kategori ve haftada 3 Kafanı Boşalt planı içerir. Planly Plus bu sınırları kaldırır."
         },
         {
           "question": "Planly Plus için nasıl ödeme yapabilirim?",
@@ -342,12 +344,12 @@
           "answer": "Planların cihazında kalır ve hesap açman gerekmez. iPhone'da istediğin zaman iCloud Drive'a yedekleyebilirsin."
         },
         {
-          "question": "Brain Dump nasıl çalışıyor?",
+          "question": "Kafanı Boşalt nasıl çalışıyor?",
           "answer": "Aklındaki her şeyi yazarsın, Planly bunu derli toplu bir plana dönüştürür. Hiçbir şey eklenmeden önce planı gözden geçirirsin."
         },
         {
           "question": "Ana ekran widget'ları var mı?",
-          "answer": "Evet. Planly'de farklı sevimli tarzlarda ana ekran widget'ları bulunur. Bunlara uygun, Hazel'lı bir uygulama simgesi de seçebilirsin."
+          "answer": "Evet. Planly'de farklı sevimli tarzlarda ana ekran widget'ları bulunur. iPhone'da bunlara uygun, Hazel'lı bir uygulama simgesi de seçebilirsin."
         },
         {
           "question": "Destek ekibine nasıl ulaşabilirim?",
@@ -356,13 +358,13 @@
       ],
       "screenshotLabels": [
         "Sevimli günlük rutin planlayıcın",
-        "Tüm gününü tek yerde planla",
+        "Tüm günün tek bir yerde",
         "Haftanı tarzınla paylaş",
-        "Kendine bakım gibi hissettiren rutinler",
-        "Her seriyle bir meşe ağacı büyüt",
-        "Aklındakileri dök, planını al",
-        "Günün ana ekranında",
-        "Tamamen sana özel yap"
+        "Kendine iyi gelen rutinler",
+        "Her seriyle bir meşe büyüt",
+        "Kafanı boşalt. Planını al.",
+        "Günün Ana Ekranında",
+        "Tamamen sana özel"
       ],
       "note": ""
     },

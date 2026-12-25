@@ -269,11 +269,11 @@
         },
         {
           "title": "Grow an Oak",
-          "text": "Every day you show up, your acorn grows into an oak. Collect stickers and celebrate perfect days."
+          "text": "Every day you show up, your acorn grows into an oak, and after 100 days in a row into a treehouse. Collect stickers and celebrate perfect days."
         },
         {
           "title": "Plan Your Day",
-          "text": "Add tasks with time, duration, color and emoji, and see your whole week at a glance."
+          "text": "Add tasks with time, duration, color and emoji, and see your whole week at a glance. On iPhone, your Apple Calendar events appear next to your tasks, and you can import from Reminders."
         },
         {
           "title": "Mood & Water",
@@ -289,7 +289,7 @@
         },
         {
           "title": "Make It Yours",
-          "text": "Add Home Screen widgets in cute styles and choose a Hazel app icon."
+          "text": "Add Home Screen widgets in cute styles and, on iPhone, choose a Hazel app icon."
         },
         {
           "title": "Private by Design",
@@ -304,7 +304,9 @@
         "acorn": "Acorn",
         "sprout": "Sprout",
         "sapling": "Sapling",
-        "oak": "Oak"
+        "youngTree": "Young tree",
+        "oak": "Oak",
+        "treehouse": "Treehouse"
       },
       "steps": [
         {
@@ -327,11 +329,11 @@
         },
         {
           "question": "What is the 2027 New Year Reset?",
-          "answer": "It is a set of seven small steps for a calm January. You add it to your planner in one tap and begin gently."
+          "answer": "It is a gentle event with one tiny step a day, from January 1 to 21, 2027. Finish 7 days and you earn the Hello 2027 sticker. Skipped days are fine, and it is free."
         },
         {
           "question": "What is the difference between free and Plus?",
-          "answer": "The free plan includes 8 tasks a day and planning up to 10 days ahead. Planly Plus removes these limits."
+          "answer": "The free plan includes 8 tasks a day, planning up to 10 days ahead, 3 habits, 3 custom categories and 3 Brain Dump plans a week. Planly Plus removes these limits."
         },
         {
           "question": "How can I pay for Planly Plus?",
@@ -347,7 +349,7 @@
         },
         {
           "question": "Are there Home Screen widgets?",
-          "answer": "Yes. Planly has Home Screen widgets in several cute styles, and you can choose a Hazel app icon to match."
+          "answer": "Yes. Planly has Home Screen widgets in several cute styles. On iPhone, you can also choose a Hazel app icon to match."
         },
         {
           "question": "How can I contact support?",

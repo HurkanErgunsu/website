@@ -1,5 +1,10 @@
 # Changelog
 
+## Planly 2.1.0 (2026-12-25)
+- New Hazel app icon and mascot, the eight new store screenshots in EN/TR/DE, texts and FAQ from the 2.1.0 store listing, localized names in TR and DE.
+- Oak demo follows the app's six stages, up to the treehouse at 100 days.
+- Privacy policy and terms: the "Share usage data" switch, and five sentences that contradicted how the app handles data corrected.
+
 ## Napoala: Power Nap Timer (2026-12-25)
 - KoalaNap is now Napoala: name, texts and FAQ from the store listing and the seven store screenshots in EN/DE/TR.
 - Privacy policy and terms at `/apps/nap-schedule/{privacy|terms}/`: Napoala Plus with a lifetime purchase, adding naps to the calendar, and what the opt-in statistics contain.
