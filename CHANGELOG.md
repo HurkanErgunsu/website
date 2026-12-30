@@ -1,5 +1,9 @@
 # Changelog
 
+## Napoala legal texts (2026-12-30)
+- Privacy policy at `/apps/nap-schedule/privacy/` in EN/DE/TR: Apple Health section, what export and backup files contain, the chosen Plus option in the opt-in statistics, and naps that stay in Apple Health and the calendar after deletion.
+- Terms at `/apps/nap-schedule/terms/` in EN/DE/TR: alarms and reminders section.
+
 ## Planly 2.1.0 (2026-12-25)
 - New Hazel app icon and mascot, the eight new store screenshots in EN/TR/DE, texts and FAQ from the 2.1.0 store listing, localized names in TR and DE.
 - Image addresses carry a version (`?v=`), so a replaced picture shows at once instead of the browser's cached old one.
