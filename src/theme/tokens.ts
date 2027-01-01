@@ -13,7 +13,7 @@ export const APP_THEMES: Record<AppId, AppTheme> = {
   'pdf-converter': { ground: '#2be5a3', ink: '#0b1a2b', accent: '#0a7350', accentDark: '#2be5a3' },
   'bubble-level': { ground: '#16191f', ink: '#f1f5f2', accent: '#177f3d', accentDark: '#4ade80' },
   'glp1-tracker': { ground: '#b83c24', ink: '#fff6ec', accent: '#b0381f', accentDark: '#ff9a7d' },
-  'nap-schedule': { ground: '#2b3467', ink: '#eeeaff', accent: '#4450a0', accentDark: '#aab4ff' },
+  'nap-schedule': { ground: '#3d2896', ink: '#f4f1ff', accent: '#6a45db', accentDark: '#bba5ff' },
   'strength-tracker': { ground: '#f4b04a', ink: '#2b1a0f', accent: '#8d4f0a', accentDark: '#f4b04a' },
   'water-tracker': { ground: '#1463d2', ink: '#ffffff', accent: '#1463d2', accentDark: '#7db4ff' },
 }

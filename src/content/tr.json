@@ -666,21 +666,21 @@
       "name": "Napoala: Power Nap Alarmı",
       "shortName": "Napoala",
       "tag": "Şekerleme planlayıcı",
-      "headline": "Akıllı şekerleme, dinç uyanış.",
+      "headline": "Şekerleme için doğru zamanı bil.",
       "slogan": "Napoala her gün sana bir şekerleme penceresi önerir, süreyi tutar ve seni nazikçe uyandırır. Kayıtların cihazında kalır.",
       "whatIs": "Napoala, doğru saatte şekerleme yapıp günün geri kalanına dinç başlamana yardımcı olur. Genelde kaçta kalkıp kaçta yattığını söyle: uygulama öğleden sonraki enerji düşüşünü bulur, her gün bir şekerleme penceresi önerir ve şekerlemeyi yatma saatinden uzak tutar. Hesap gerekmez ve kayıtların cihazında kalır.",
       "features": [
         {
           "title": "Kafeinde daha akıllı",
-          "text": "Kahve, çay ve enerji içeceklerini saniyeler içinde kaydet; ne kadar kafeinin hâlâ etkin olduğunu ve günlük kafein sınırını gör."
+          "text": "Kahve, çay ve enerji içeceklerini saniyeler içinde kaydet. Ne kadar kafeinin hâlâ etkin olduğunu ve günlük kafein sınırını gör."
         },
         {
           "title": "Nazik uyanış",
-          "text": "Uygulama açıkken yavaşça yükselen yumuşak bir ses, yedek olarak da bildirimler. Sonra ne kadar sersem hissettiğini puanla."
+          "text": "iOS 26 ve üzerinde alarm, iPhone kilitliyken veya sessizdeyken de çalar. Daha eski sürümlerde ve Android’de uygulama açıkken yumuşak bir ses yavaşça yükselir, bildirimler de yedek olur."
         },
         {
           "title": "Doğru şekerleme, tek dokunuşla",
-          "text": "20 dakikalık power nap, 90 dakikalık tam döngü ya da kendi süren."
+          "text": "20 dakikalık power nap, 90 dakikalık tam döngü ya da kendi süren. Vaktin mi az? Kaçta dönmen gerektiğini söyle, molana sığan süreyi bulsun."
         },
         {
           "title": "Şekerleme penceren",
@@ -688,7 +688,7 @@
         },
         {
           "title": "Enerjini tanı",
-          "text": "Tahmini uyku borcunu gör, günün en verimli saatlerini keşfet."
+          "text": "Gecelerini kaydet, tahmini uyku borcunu gör, günün en verimli saatlerini keşfet."
         },
         {
           "title": "Vardiya, sınav ve jet lag modları",
@@ -701,6 +701,18 @@
         {
           "title": "Kahve şekerlemesi",
           "text": "Önce kahve, sonra en fazla 25 dakika uyku."
+        },
+        {
+          "title": "Sesle uykuya dal",
+          "text": "Yağmur sesi ya da beyaz gürültü; alarmdan önce yavaşça kısılır."
+        },
+        {
+          "title": "Kilitli ekranında",
+          "text": "iPhone’da geri sayım kilitli ekranda ve Dynamic Island’da, sıradaki şekerleme penceren widget’ta."
+        },
+        {
+          "title": "Apple Sağlık, izin verirsen",
+          "text": "iPhone’da Napoala uykunu Apple Sağlık’tan okur, şekerlemelerini oraya kaydeder. Asla reklam için kullanılmaz."
         }
       ],
       "demo": {
@@ -735,12 +747,20 @@
           "answer": "Genel uyanma ve yatma saatini kullanarak, uyandıktan yaklaşık 6–8 saat sonraki enerji düşüşünü bulur ve şekerlemeyi yatma saatinden uzak tutar."
         },
         {
+          "question": "Telefonum sessizdeyken alarm çalar mı?",
+          "answer": "iOS 26 ve üzerinde, alarma izin verirsen evet: iPhone kilitliyken veya sessizdeyken de çalar. Daha eski sürümlerde ve Android’de Napoala bildirim kullanır; bunlar örneğin Sessiz modda veya Rahatsız Etmeyin açıkken sessiz kalabilir. Zamanında uyanman önemliyse ikinci bir alarm kur."
+        },
+        {
+          "question": "Napoala, Apple Sağlık ile çalışıyor mu?",
+          "answer": "Evet, iPhone’da ve yalnızca izin verirsen. Uykunu okumak ve şekerlemelerini kaydetmek iki ayrı anahtardır. Sağlık verilerin bize gönderilmez ve asla reklam için kullanılmaz."
+        },
+        {
           "question": "Kayıtlarım nerede saklanıyor?",
           "answer": "Cihazında. Hesap yok ve kayıtlarını istediğin zaman silebilirsin. Kullanım istatistikleri yalnızca izin verirsen gönderilir."
         },
         {
           "question": "Napoala Plus neler içeriyor?",
-          "answer": "Günlük şekerleme penceresi, zamanlayıcı, kafein ve enerji kayıtları, ebeveyn modu ve 7 günlük içgörüler abonelik olmadan kullanılır. Plus; etkin kafeini hesaba katan pencereyi, nasıl uyandığına göre ayarlanan şekerleme süresini, vardiya, sınav ve jet lag modlarını, takvim çakışması kontrolünü, 30 ve 90 günlük içgörüleri, tüm geçmişi, PDF raporunu ve veri dışa aktarmayı ekler."
+          "answer": "Günlük şekerleme penceresi, zamanlayıcı, kafein ve enerji kayıtları, ebeveyn modu, 7 günlük içgörüler, son 14 günün geçmişi ve yedekleme abonelik olmadan kullanılır. Plus; etkin kafeini hesaba katan pencereyi, nasıl uyandığına göre ayarlanan şekerleme süresini, vardiya, sınav ve jet lag modlarını, takvim çakışması kontrolünü ve takvime şekerleme eklemeyi, 30 ve 90 günlük içgörüleri, tüm geçmişi, PDF raporunu, CSV dışa aktarmayı, tüm uyku ve alarm seslerini ekler. Aylık veya yıllık abonelik ya da tek seferlik ömür boyu satın alma olarak sunulur."
         },
         {
           "question": "Napoala tıbbi tavsiye verir mi?",
@@ -748,13 +768,13 @@
         }
       ],
       "screenshotLabels": [
-        "Akıllı şekerleme, dinç uyanış",
         "Şekerleme için doğru zamanı bil",
-        "Önce kahve, sonra şekerleme",
-        "Rahatça dal, nazikçe uyan",
-        "Sana uyum sağlayan şekerlemeler",
-        "Vardiyaya ve jet lag’e hazır",
-        "Enerjinin zirve saatlerini gör"
+        "Nazikçe uyan, tam zamanında",
+        "Uyku borcunun azaldığını gör",
+        "Kahve şimdi mi, yoksa geç mi?",
+        "Vardiyaya da jet lag’e de hazır",
+        "Sana iyi gelen şekerlemeyi bul",
+        "Tüm haftan tek bakışta"
       ],
       "note": "Napoala bir iyi yaşam aracıdır, tıbbi tavsiye değildir."
     },

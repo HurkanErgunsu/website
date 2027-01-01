@@ -666,21 +666,21 @@
       "name": "Napoala: Power Nap Timer",
       "shortName": "Napoala",
       "tag": "Nap planner",
-      "headline": "Nap smarter, wake up fresh.",
+      "headline": "Know when to nap.",
       "slogan": "Napoala suggests a nap window every day, times your nap and wakes you gently. Your entries stay on your device.",
       "whatIs": "Napoala helps you take a nap at the right time and wake up ready for the rest of your day. Tell it when you usually get up and go to bed: it looks for your afternoon dip, suggests a nap window every day and keeps naps away from bedtime. No account is needed and your entries stay on your device.",
       "features": [
         {
           "title": "Smarter about caffeine",
-          "text": "Log coffee, tea and energy drinks in seconds, and see how much caffeine is still active and when your daily cutoff is."
+          "text": "Log coffee, tea and energy drinks in seconds. See how much caffeine is still active and when your daily cutoff is."
         },
         {
           "title": "A gentle wake-up",
-          "text": "A soft sound that slowly gets louder while the app is open, with notifications as backup. Then rate how groggy you feel."
+          "text": "On iOS 26 and later, the alarm also rings when your iPhone is locked or silent. On earlier versions and on Android, a soft sound slowly gets louder while the app is open, backed up by notifications."
         },
         {
           "title": "The right nap, in one tap",
-          "text": "A 20-minute power nap, a 90-minute full cycle or your own length."
+          "text": "A 20-minute power nap, a 90-minute full cycle or your own length. Short on time? Say when you have to be back and get a nap length that fits."
         },
         {
           "title": "Your nap window",
@@ -688,7 +688,7 @@
         },
         {
           "title": "Know your energy",
-          "text": "See your estimated sleep debt and find out when you peak."
+          "text": "Log your nights, see your estimated sleep debt and find out when you peak."
         },
         {
           "title": "Shift, exam and jet lag modes",
@@ -701,6 +701,18 @@
         {
           "title": "Coffee nap",
           "text": "Drink a coffee, then nap for 25 minutes or less."
+        },
+        {
+          "title": "Fall asleep to sound",
+          "text": "Rain or white noise that fades out before the alarm."
+        },
+        {
+          "title": "On your Lock Screen",
+          "text": "On iPhone: the countdown on the Lock Screen and in the Dynamic Island, and your next nap window in a widget."
+        },
+        {
+          "title": "Apple Health, if you allow it",
+          "text": "On iPhone, Napoala reads your sleep from Apple Health and saves your naps there. Never used for ads."
         }
       ],
       "demo": {
@@ -735,12 +747,20 @@
           "answer": "It uses your usual wake-up time and bedtime to find your afternoon dip, about 6 to 8 hours after waking, and keeps naps away from bedtime."
         },
         {
+          "question": "Does the alarm ring when my phone is silent?",
+          "answer": "On iOS 26 and later, yes, if you allow the alarm: it also rings when your iPhone is locked or silent. On earlier versions and on Android, Napoala uses notifications, which can stay silent, for example in Silent mode or while Do Not Disturb is on. If waking up on time matters, set a second alarm."
+        },
+        {
+          "question": "Does Napoala work with Apple Health?",
+          "answer": "Yes, on iPhone and only if you allow it. Reading your sleep and saving your naps are two separate switches. Your health data is not sent to us and is never used for ads."
+        },
+        {
           "question": "Where are my entries stored?",
           "answer": "On your device. There is no account, and you can delete your entries at any time. Usage statistics are only sent if you agree."
         },
         {
           "question": "What does Napoala Plus include?",
-          "answer": "The daily nap window, the timer, caffeine and energy logging, parent mode and 7-day insights are included without a subscription. Plus adds a nap window that accounts for active caffeine, nap lengths that adapt to how you wake up, shift, exam and jet lag modes, calendar conflict checks, 30- and 90-day insights, your full history, a PDF report and data export."
+          "answer": "The daily nap window, the timer, caffeine and energy logging, parent mode and 7-day insights, 14 days of history and backups are included without a subscription. Plus adds a nap window that accounts for active caffeine, nap lengths that adapt to how you wake up, shift, exam and jet lag modes, calendar conflict checks and adding naps to your calendar, 30- and 90-day insights, your full history, a PDF report, CSV export, and all sleep and alarm sounds. It is available as a monthly or yearly subscription, or as a one-time lifetime purchase."
         },
         {
           "question": "Is Napoala medical advice?",
@@ -748,13 +768,13 @@
         }
       ],
       "screenshotLabels": [
-        "Nap smarter, wake up fresh",
-        "Know your best time to nap",
-        "Coffee first, then nap",
-        "Drift off, wake up gently",
-        "Naps that adapt to how you wake",
+        "Know when to nap",
+        "Wake up gently, right on time",
+        "Watch your sleep debt shrink",
+        "Coffee now, or too late?",
         "Ready for shifts and jet lag",
-        "See when your energy peaks"
+        "Learn which naps refresh you",
+        "Your whole week at a glance"
       ],
       "note": "Napoala is a wellness tool, not medical advice."
     },
