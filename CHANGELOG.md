@@ -1,5 +1,8 @@
 # Changelog
 
+## Napoala (2027-01-01)
+- New purple app icon and theme colours, new koala mascot, the seven new store screenshots in EN/TR/DE, texts and FAQ from the 1.0.0 store listing (iOS 26 alarm, Apple Health, widgets, sleep sounds).
+
 ## Planly 2.1.0 (2026-12-25)
 - New Hazel app icon and mascot, the eight new store screenshots in EN/TR/DE, texts and FAQ from the 2.1.0 store listing, localized names in TR and DE.
 - Image addresses carry a version (`?v=`), so a replaced picture shows at once instead of the browser's cached old one.
